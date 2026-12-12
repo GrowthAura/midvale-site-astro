@@ -9191,8 +9191,8 @@
   {
    "tab": 36,
    "slug": "/areas/west-jordan/",
-   "seo_title": "Water Damage Restoration in West Jordan, UT | 24/7 Local Crew",
-   "meta_description": "Basement water near the Jordan River, a burst pipe or storm flooding in West Jordan? Our crew is just across the river in Midvale. Call (385) 488-1110.",
+   "seo_title": "Water Damage Restoration West Jordan, UT | Basements & Pipes",
+   "meta_description": "Groundwater near the Jordan River, a failed sump pump or a burst pipe in West Jordan? Our crew is just across the river in Midvale. Call (385) 488-1110.",
    "schema": "Service (areaServed: West Jordan, UT) + FAQPage",
    "blocks": [
     {
@@ -9203,7 +9203,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Our Midvale crew handles water damage across West Jordan 24/7: groundwater in basements, storm flooding, burst pipes, water heater leaks, sewage backups and mold. Call (385) 488-1110."
+       "t": "Groundwater seeping into the basement near the river, a sump pump that quit, or a burst line in a newer west-side home? Call (385) 488-1110. Our crew is just across the Jordan River in Midvale and covers all of West Jordan 24/7."
       }
      ]
     },
@@ -9217,46 +9217,55 @@
      ]
     },
     {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Just across the river, on call 24/7"
+       }
+      ],
+      [
+       {
+        "t": "IICRC-certified technicians"
+       }
+      ],
+      [
+       {
+        "t": "Older homes and new builds"
+       }
+      ],
+      [
+       {
+        "t": "Daily moisture readings until dry"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Water Damage Restoration in West Jordan: Two Kinds of Homes"
+    },
+    {
      "type": "p",
      "segments": [
       {
-       "t": "Quick answer: West Jordan has older neighborhoods with aging plumbing near the Jordan River, and newer subdivisions to the west with tightly sealed, finished basements. Homes in lower areas near the river and Bingham Creek can see groundwater seepage in high-water years, and summer storms have flooded streets and basements in parts of the city."
+       "t": "West Jordan has older neighborhoods near the Jordan River and Gardner Village with aging plumbing, and newer subdivisions to the west with finished basements from day one. They get water damage differently, so they get dried differently."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Fast Help From Midvale to West Jordan"
+     "text": "Older Homes Near the River"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "West Jordan sits just across the Jordan River from Midvale. We cover the whole city, from the neighborhoods along the river and Gardner Village to Jordan Landing, Bangerter Highway and the newer areas to the west, in ZIP codes 84081, 84084 and 84088."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Water Problems We See in West Jordan Homes"
-    },
-    {
-     "type": "h3",
-     "text": "Groundwater near the Jordan River and Bingham Creek",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "In high-water years, the Jordan River has run high enough to close trail sections under 7800 South. Lower-lying homes near the river corridor and Bingham Creek can see seasonal groundwater seep into basements, which is why some rely on sump pumps. See "
+       "t": "Homes from the 1970s and 1980s have copper and galvanized supply lines, water heaters and sewer laterals at the end of their life. Copper splits in a hard freeze, galvanized fails at the joints, and a frozen hose bib often splits inside the wall, so the leak shows up in the basement when the hose goes back on in spring. See "
       },
       {
-       "t": "flooded basement cleanup",
-       "href": "/areas/west-jordan/"
-      },
-      {
-       "t": " in West Jordan"
+       "t": "burst pipe and leak water damage",
+       "href": "/burst-pipe-water-damage/"
       },
       {
        "t": "."
@@ -9264,18 +9273,29 @@
      ]
     },
     {
-     "type": "h3",
-     "text": "Summer storm flooding",
-     "faq": false
+     "type": "h2",
+     "text": "Newer West-Side Homes"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Heavy thunderstorms have sent water across yards and into basements in West Jordan neighborhoods, including near 7800 South and 6700 West. Storm water is cleaned and "
+       "t": "PEX handles freezing better than copper, but its fittings can crack or pull apart, often inside walls or ceilings where nobody sees it. Newer homes also have finished basements, so a failed sump pump, water heater or washer hose soaks carpet and drywall fast. We trace hidden PEX leaks with thermal imaging and protect LVP and hardwood floors while we dry."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Groundwater and Sump Pumps"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Lower-lying homes near the Jordan River corridor and Bingham Creek can see seasonal groundwater seep into the basement in high-water years. The river rarely flows straight into homes. It raises the groundwater nearby, and that water comes up through the slab and the base of the walls, which is why sump pumps matter here. A pump that keeps running can mean high groundwater, a stuck float or an undersized pump. Have it checked before it fails. See "
       },
       {
-       "t": "sanitized, not just dried",
+       "t": "flood and basement flooding cleanup",
        "href": "/flood-damage-restoration/"
       },
       {
@@ -9284,200 +9304,27 @@
      ]
     },
     {
-     "type": "h3",
-     "text": "Aging plumbing in older neighborhoods",
-     "faq": false
+     "type": "h2",
+     "text": "Summer Storms"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Homes from the 1970s and 1980s have supply lines, water heaters and sewer laterals reaching the end of their life. See "
-      },
-      {
-       "t": "burst pipe water damage",
-       "href": "/areas/west-jordan/"
-      },
-      {
-       "t": " in West Jordan"
-      },
-      {
-       "t": "."
+       "t": "Heavy thunderstorms send water across yards and into basements and window wells. Storm water is cleaned and sanitized, not just dried."
       }
      ]
     },
     {
-     "type": "h3",
-     "text": "New homes, new risks",
-     "faq": false
+     "type": "h2",
+     "text": "West Jordan Areas We Serve"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Newer homes in the west side often have finished basements from day one. A failed sump pump, "
-      },
-      {
-       "t": "water heater or washer hose",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": " can soak carpet and drywall fast"
-      },
-      {
-       "t": "."
+       "t": "All of West Jordan, from the neighborhoods along the river and Gardner Village to Jordan Landing, Bangerter Highway and the newer areas to the west, in ZIP codes 84081, 84084 and 84088. We also serve retail around Jordan Landing and offices along Bangerter Highway."
       }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "West Jordan Water Risks by Season"
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "Season"
-        }
-       ],
-       [
-        {
-         "t": "What we see in West Jordan"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Dec to Feb"
-        }
-       ],
-       [
-        {
-         "t": "Frozen pipes, hose bibs and sprinkler lines"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Mar to Jul"
-        }
-       ],
-       [
-        {
-         "t": "High river flows and groundwater seepage"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Jul to Sep"
-        }
-       ],
-       [
-        {
-         "t": "Thunderstorms and street flooding"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "All year"
-        }
-       ],
-       [
-        {
-         "t": "Water heater, sump pump and appliance failures"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
-    },
-    {
-     "type": "h2",
-     "text": "Water Damage Services in West Jordan"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Emergency water removal",
-        "href": "/emergency-water-removal/"
-       }
-      ],
-      [
-       {
-        "t": "Flooded basement cleanup"
-       },
-       {
-        "t": " in West Jordan"
-       }
-      ],
-      [
-       {
-        "t": "Burst pipe cleanup in West Jordan"
-       }
-      ],
-      [
-       {
-        "t": "Structural drying",
-        "href": "/structural-drying/"
-       }
-      ],
-      [
-       {
-        "t": "Sewage cleanup",
-        "href": "/sewage-cleanup/"
-       }
-      ],
-      [
-       {
-        "t": "Mold remediation",
-        "href": "/mold-remediation/"
-       }
-      ],
-      [
-       {
-        "t": "Water damage repair",
-        "href": "/water-damage-repair/"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Why West Jordan Homeowners Call Us"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Just across the river in Midvale, on call 24/7"
-       }
-      ],
-      [
-       {
-        "t": "Groundwater and sump pump floods handled as outside water"
-       }
-      ],
-      [
-       {
-        "t": "Older homes and new builds both, with the right drying for each"
-       }
-      ],
-      [
-       {
-        "t": "One team from water removal to finished basement"
-       }
-      ]
      ]
     },
     {
@@ -9499,19 +9346,6 @@
     },
     {
      "type": "h3",
-     "text": "Why does my West Jordan basement get water in spring?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "In high-water years, groundwater can rise in lower areas near the Jordan River and Bingham Creek and push into basements."
-      }
-     ]
-    },
-    {
-     "type": "h3",
      "text": "My sump pump failed. What now?",
      "faq": true
     },
@@ -9519,7 +9353,20 @@
      "type": "p",
      "segments": [
       {
-       "t": "Stop using water, keep out of the wet area if outlets are near it, and call. Sump water is treated as gray water and needs cleaning and drying."
+       "t": "Keep out of the wet area if outlets are near it, take photos and call. Sump water is treated as gray water and needs cleaning and drying."
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Can a slow water heater drip damage my basement?",
+     "faq": true
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Yes. A small drip can soak the carpet pad and the bottom of the drywall for days before anyone notices. Check around the heater every few months."
       }
      ]
     },
@@ -9532,89 +9379,23 @@
      "type": "p",
      "segments": [
       {
-       "t": "Usually not under a standard homeowners policy. "
-      },
-      {
-       "t": "Burst pipes and water heater failures",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": " usually are"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you serve businesses in West Jordan?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes, including retail around Jordan Landing and "
-      },
-      {
-       "t": "offices along Bangerter Highway",
-       "href": "/emergency-water-removal/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Can a slow water heater drip damage a West Jordan basement?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. A small drip from the tank or valve can soak carpet pad and the bottom of the drywall for days before anyone notices damp carpet. Check "
-      },
-      {
-       "t": "around the heater every few months",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": ", and call if the carpet feels wet"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you serve the older neighborhoods near Gardner Village?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. We cover the older homes near Gardner Village and the Jordan River as well as the newer subdivisions west of Bangerter Highway."
+       "t": "Usually not under a standard homeowners policy. Burst pipes and water heater failures usually are."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Water Damage in West Jordan? Call 24/7"
+     "text": "Water Damage in West Jordan? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110. Our Midvale crew covers all of West Jordan. "
+       "t": "The crew is on call 24/7. See also "
       },
       {
-       "t": "See all areas",
-       "href": "/service-areas/"
+       "t": "water damage restoration in Midvale",
+       "href": "/"
       },
       {
        "t": "."
@@ -9622,87 +9403,26 @@
      ]
     }
    ],
-   "copy_words": 666,
-   "annotations": 15,
+   "copy_words": 554,
+   "annotations": 3,
    "body_links": [
     {
-     "anchor": "flooded basement cleanup",
-     "href": "/areas/west-jordan/",
-     "method": "consolidation"
+     "anchor": "burst pipe and leak water damage",
+     "href": "/burst-pipe-water-damage/",
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "sanitized, not just dried",
+     "anchor": "flood and basement flooding cleanup",
      "href": "/flood-damage-restoration/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "burst pipe water damage",
-     "href": "/areas/west-jordan/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "water heater or washer hose",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Emergency water removal",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Structural drying",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sewage cleanup",
-     "href": "/sewage-cleanup/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Mold remediation",
-     "href": "/mold-remediation/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Water damage repair",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Burst pipes and water heater failures",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "offices along Bangerter Highway",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "around the heater every few months",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "See all areas",
-     "href": "/service-areas/",
-     "method": "consolidation"
+     "anchor": "water damage restoration in Midvale",
+     "href": "/",
+     "method": "paste-2026-12"
     }
    ],
-   "log": [
-    {
-     "type": "duplicate",
-     "href": "/areas/west-jordan/basement-flooding-cleanup/",
-     "anchor": "Flooded basement cleanup"
-    },
-    {
-     "type": "duplicate",
-     "href": "/areas/west-jordan/burst-pipe-water-damage/",
-     "anchor": "Burst pipe cleanup in West Jordan"
-    }
-   ],
+   "log": [],
    "lastmod": "2026-12-12"
   },
   {
