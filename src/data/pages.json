@@ -3,19 +3,19 @@
   {
    "tab": 1,
    "slug": "/",
-   "seo_title": "Water Damage Restoration Midvale, UT | 24/7 Local Crew",
-   "meta_description": "Water in your home? Our Midvale crew pumps it out, dries walls and floors, stops mold and rebuilds. Call 24/7: (385) 488-1110.",
+   "seo_title": "Water Damage Restoration Midvale, UT | 24/7 Mitigation",
+   "meta_description": "Burst pipe, flooded basement or sewage backup in Midvale, UT? We remove the water, dry your home, stop mold and rebuild. Call (385) 488-1110, 24/7.",
    "schema": "HomeAndConstructionBusiness + LocalBusiness (openingHours 24/7, areaServed) + FAQPage",
    "blocks": [
     {
      "type": "h1",
-     "text": "24/7 Water Damage Restoration in Midvale, Utah"
+     "text": "Water Damage Restoration in Midvale, Utah"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Water Damage Restoration Midvale removes water, dries your home to a measured dry standard, stops mold and repairs the damage for homes and businesses in Midvale and nearby Salt Lake County cities. A crew is sent out as soon as you call, day or night: (385) 488-1110."
+       "t": "Water on the floor, a basement filling up, or a ceiling stain spreading under the swamp cooler? Call (385) 488-1110. A local crew answers day or night, removes the water, dries your home to measured readings and repairs the damage."
       }
      ]
     },
@@ -25,18 +25,6 @@
       {
        "label": "(385) 488-1110",
        "tel": "tel:+13854881110"
-      },
-      {
-       "label": "Send Photos of the Damage",
-       "href": "/contact/"
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Quick facts"
       }
      ]
     },
@@ -45,71 +33,76 @@
      "items": [
       [
        {
-        "t": "Open: 24 hours a day, 7 days a week, holidays included"
+        "t": "Open 24/7, holidays included"
        }
       ],
       [
        {
-        "t": "We handle: burst pipes, flooded basements, sewage backups, ceiling leaks, mold, storm and snowmelt water"
+        "t": "IICRC-certified technicians"
        }
       ],
       [
        {
-        "t": "How we work: to the IICRC S500 water damage standard and the IICRC S520 mold standard"
+        "t": "Moisture maps and photos for your adjuster"
        }
       ],
       [
        {
-        "t": "Insurance: we photograph, measure and document every room for your adjuster"
-       }
-      ],
-      [
-       {
-        "t": "Service area: Midvale (84047), Murray, Sandy, Cottonwood Heights, West Jordan, Taylorsville and South Jordan"
+        "t": "One team from water removal to final paint"
        }
       ]
      ]
     },
     {
+     "type": "h2",
+     "text": "Water Damage Restoration in Midvale: What Happens After You Call"
+    },
+    {
      "type": "p",
      "segments": [
       {
-       "t": "Water type decides the job: Category 1 is clean water from a supply line, Category 2 is gray water from appliances, and Category 3 is black water from "
-      },
-      {
-       "t": "sewage or outside flooding",
-       "href": "/sewage-cleanup/"
-      },
-      {
-       "t": ". We test and tell you which one you have before any work starts."
+       "t": "Water damage restoration means four things: removing the water, drying the structure, stopping mold and rebuilding what was lost. In Midvale the first hours matter most. Water wicks up drywall and into carpet pad within the first hour, and mold can start in 24 to 48 hours. Utah's dry air does not dry a wall cavity or a cold basement on its own."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Water Damage in Midvale Right Now? Do These 4 Things First"
+     "text": "Water in Your Home Right Now? Do These 4 Things"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Stop the water. Turn the main shut-off valve clockwise. In most Midvale homes it sits in the basement or utility room near the water heater."
+        "t": "Stop the water.",
+        "b": true
+       },
+       {
+        "t": " Turn the main shut-off clockwise. In most Midvale homes it is in the basement or utility room near the water heater."
        }
       ],
       [
        {
-        "t": "Cut the power to wet rooms. Switch them off at the breaker only if you can reach it without standing in water."
+        "t": "Cut power to wet rooms",
+        "b": true
+       },
+       {
+        "t": " at the breaker, only if you can reach it without standing in water."
        }
       ],
       [
        {
-        "t": "Take photos and video of every wet room before you move anything. Your insurance claim starts here."
+        "t": "Take photos and video",
+        "b": true
+       },
+       {
+        "t": " of every wet room before moving anything. Your insurance claim starts here."
        }
       ],
       [
        {
-        "t": "Call (385) 488-1110. The longer water sits, the further it wicks into drywall, wood and carpet pad."
+        "t": "Call (385) 488-1110.",
+        "b": true
        }
       ]
      ]
@@ -118,10 +111,10 @@
      "type": "p",
      "segments": [
       {
-       "t": "Not sure what to do first? "
+       "t": "More detail: "
       },
       {
-       "t": "Follow our full burst pipe checklist",
+       "t": "what to do when a pipe bursts",
        "href": "/blog/what-to-do-when-a-pipe-bursts/"
       },
       {
@@ -131,15 +124,7 @@
     },
     {
      "type": "h2",
-     "text": "Water Damage Restoration Services in Midvale, UT"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Every job has the same goal: find all the water, remove it, and prove the structure is dry."
-      }
-     ]
+     "text": "Our Water Damage Services in Midvale"
     },
     {
      "type": "ul",
@@ -147,144 +132,238 @@
       [
        {
         "t": "Emergency water removal",
-        "href": "/emergency-water-removal/"
+        "href": "/emergency-water-removal/",
+        "b": true
        },
        {
-        "t": ": truck-mounted and portable extraction for standing water."
+        "t": ":",
+        "b": true
+       },
+       {
+        "t": " Truck-mounted and portable extraction for standing water, in homes and businesses."
        }
       ],
       [
        {
-        "t": "Structural drying",
-        "href": "/structural-drying/"
+        "t": "Burst pipe, leak and ceiling water damage",
+        "href": "/burst-pipe-water-damage/",
+        "b": true
        },
        {
-        "t": ": dehumidifiers, air movers and daily moisture readings inside walls and floors."
+        "t": ":",
+        "b": true
+       },
+       {
+        "t": " Frozen pipes, hidden leaks, ice dams, swamp coolers, water heaters and appliances."
        }
       ],
       [
        {
-        "t": "Burst pipe water damage",
-        "href": "/burst-pipe-water-damage/"
+        "t": "Flood and basement flooding cleanup",
+        "href": "/flood-damage-restoration/",
+        "b": true
        },
        {
-        "t": ": fast cleanup after frozen or broken pipes."
+        "t": ":",
+        "b": true
+       },
+       {
+        "t": " Snowmelt, window wells, sump pump failures and storm water."
        }
       ],
       [
        {
-        "t": "Flooded basement cleanup",
-        "href": "/flood-damage-restoration/"
+        "t": "Sewage cleanup",
+        "href": "/sewage-cleanup/",
+        "b": true
        },
        {
-        "t": ": finished and unfinished basements, sump pump failures."
-       }
-      ],
-      [
-       {
-        "t": "Flood damage restoration",
-        "href": "/flood-damage-restoration/"
+        "t": ":",
+        "b": true
        },
        {
-        "t": ": storm water, flash floods and spring runoff."
-       }
-      ],
-      [
-       {
-        "t": "Sewage cleanup"
-       },
-       {
-        "t": ": safe removal and sanitizing of Category 3 black water."
+        "t": " Safe removal and disinfection after a sewer backup."
        }
       ],
       [
        {
         "t": "Mold remediation",
-        "href": "/mold-remediation/"
+        "href": "/mold-remediation/",
+        "b": true
        },
        {
-        "t": ": containment, HEPA filtration and removal after water damage."
+        "t": ":",
+        "b": true
+       },
+       {
+        "t": " Containment, HEPA filtration and removal after water damage."
        }
       ],
       [
        {
-        "t": "Ceiling water damage",
-        "href": "/burst-pipe-water-damage/"
+        "t": "Water damage drying",
+        "href": "/structural-drying/",
+        "b": true
        },
        {
-        "t": ": sagging, stained or dripping ceilings."
+        "t": ":",
+        "b": true
+       },
+       {
+        "t": " Walls, wet carpet, hardwood and subfloors, dried and measured daily."
        }
       ],
       [
        {
-        "t": "Water heater leak cleanup",
-        "href": "/burst-pipe-water-damage/"
+        "t": "Water damage repair and insurance help",
+        "href": "/water-damage-repair/",
+        "b": true
        },
        {
-        "t": " and "
+        "t": ":",
+        "b": true
        },
        {
-        "t": "appliance leaks",
-        "href": "/burst-pipe-water-damage/"
-       },
-       {
-        "t": ": washers, dishwashers, ice makers."
-       }
-      ],
-      [
-       {
-        "t": "Wet carpet drying",
-        "href": "/structural-drying/"
-       },
-       {
-        "t": " and "
-       },
-       {
-        "t": "hardwood floor drying",
-        "href": "/structural-drying/"
-       },
-       {
-        "t": "."
-       }
-      ],
-      [
-       {
-        "t": "Hidden leak detection",
-        "href": "/burst-pipe-water-damage/"
-       },
-       {
-        "t": ": thermal imaging and moisture mapping, no guesswork."
-       }
-      ],
-      [
-       {
-        "t": "Water damage repair",
-        "href": "/water-damage-repair/"
-       },
-       {
-        "t": ": drywall, flooring, cabinets and paint, so one team finishes the job."
-       }
-      ],
-      [
-       {
-        "t": "Commercial water damage",
-        "href": "/emergency-water-removal/"
-       },
-       {
-        "t": ": offices, retail and multi-unit buildings."
+        "t": " Drywall, flooring, cabinets and paint, plus documentation for your claim."
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Salt Lake Valley Water Problems Most Companies Miss"
+     "text": "Water Problems Salt Lake Valley Homes Have"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Salt Lake Valley homes have water risks you will not read about on national websites. We handle each one as its own service."
+       "t": "Swamp cooler leaks.",
+       "b": true
+      },
+      {
+       "t": " A stuck float valve or a frozen supply line sends water through the roof opening and into the ceiling under the cooler."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Window well flooding.",
+       "b": true
+      },
+      {
+       "t": " Snow and rain collect in basement window wells, then pour in around the window frame."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Ice dams.",
+       "b": true
+      },
+      {
+       "t": " Melting snow refreezes at the roof edge and backs up under the shingles into walls and ceilings."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Thaw bursts.",
+       "b": true
+      },
+      {
+       "t": " A pipe splits while it's frozen and starts leaking only when the cold snap ends, often in February."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Snowmelt seepage.",
+       "b": true
+      },
+      {
+       "t": " From March to May, saturated clay soil pushes water through basement walls and floor joints."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "How We Restore a Water-Damaged Home"
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Inspect and map moisture",
+        "b": true
+       },
+       {
+        "t": " with meters and a thermal camera, so we know where the water went, including inside walls."
+       }
+      ],
+      [
+       {
+        "t": "Remove the water",
+        "b": true
+       },
+       {
+        "t": " from carpets, floors and hard surfaces."
+       }
+      ],
+      [
+       {
+        "t": "Dry the structure",
+        "b": true
+       },
+       {
+        "t": " with dehumidifiers and air movers, logging readings every day until materials reach a dry standard."
+       }
+      ],
+      [
+       {
+        "t": "Clean and protect",
+        "b": true
+       },
+       {
+        "t": " with antimicrobial treatment and odor control."
+       }
+      ],
+      [
+       {
+        "t": "Repair and rebuild",
+        "b": true
+       },
+       {
+        "t": " drywall, floors and finishes."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Drywall and floors come out only when the readings show they can't be saved."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Why Midvale Homes Get Water Damage"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Much of Midvale's housing was built between the 1970s and 1990s. Supply lines, water heaters and pipe joints from those years are reaching the end of their life. Many homes have finished basements with egress window wells, and some still run rooftop swamp coolers."
       }
      ]
     },
@@ -293,88 +372,111 @@
      "items": [
       [
        {
-        "t": "Swamp cooler leaks",
-        "href": "/burst-pipe-water-damage/"
+        "t": "December to February:",
+        "b": true
        },
        {
-        "t": ": a stuck float valve or a frozen supply line sends water through the roof and into the ceiling under the cooler."
+        "t": " Frozen pipes and ice dams"
        }
       ],
       [
        {
-        "t": "Window well flooding",
-        "href": "/flood-damage-restoration/"
+        "t": "February to March:",
+        "b": true
        },
        {
-        "t": ": snow and rain collect in basement window wells, then pour in around the window frame."
+        "t": " Pipes that burst when the thaw comes"
        }
       ],
       [
        {
-        "t": "Ice dam leaks",
-        "href": "/burst-pipe-water-damage/"
+        "t": "March to May:",
+        "b": true
        },
        {
-        "t": ": melted snow refreezes at the roof edge and backs up under the shingles into walls and ceilings."
+        "t": " Snowmelt in window wells and through basement walls"
        }
       ],
       [
        {
-        "t": "Fire sprinkler discharge",
-        "href": "/emergency-water-removal/"
+        "t": "July to September:",
+        "b": true
        },
        {
-        "t": ": one sprinkler head can release about 20 gallons a minute of dirty, stagnant water."
+        "t": " Monsoon cloudbursts and swamp cooler overflows"
+       }
+      ],
+      [
+       {
+        "t": "All year:",
+        "b": true
+       },
+       {
+        "t": " Water heaters, appliances and sewer backups"
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "How Water Damage Restoration Works: Our 5-Step Midvale Process"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Arrive and inspect: we find the source, check safety and map moisture with meters and a thermal camera."
-       }
-      ],
-      [
-       {
-        "t": "Remove the water: extraction from carpets, floors and hard surfaces."
-       }
-      ],
-      [
-       {
-        "t": "Dry the structure: dehumidifiers and air movers, with readings logged every day until materials reach a dry standard."
-       }
-      ],
-      [
-       {
-        "t": "Clean and protect: antimicrobial treatment, odor control and mold prevention."
-       }
-      ],
-      [
-       {
-        "t": "Repair and rebuild: drywall, floors and finishes put back the way they were."
-       }
-      ]
-     ]
+     "text": "Help With Your Insurance Claim"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "See every step in detail on our "
+       "t": "Most homeowners policies cover sudden water damage, like a burst pipe. Many exclude slow leaks and outside flood water. We document every room with photos, moisture readings and daily drying logs, and share them with your adjuster. You choose who restores your home, not the insurance company."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Areas We Serve"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "All of Midvale (84047), including Union, Fort Union, East Midvale, Bingham Junction and the Main Street area. Nearby, we serve "
       },
       {
-       "t": "restoration process",
-       "href": "/"
+       "t": "Murray",
+       "href": "/areas/murray/"
       },
       {
-       "t": " page"
+       "t": ", "
+      },
+      {
+       "t": "Sandy",
+       "href": "/areas/sandy/"
+      },
+      {
+       "t": ", "
+      },
+      {
+       "t": "Cottonwood Heights",
+       "href": "/areas/cottonwood-heights/"
+      },
+      {
+       "t": ", "
+      },
+      {
+       "t": "West Jordan",
+       "href": "/areas/west-jordan/"
+      },
+      {
+       "t": ", "
+      },
+      {
+       "t": "Taylorsville",
+       "href": "/areas/taylorsville/"
+      },
+      {
+       "t": " and "
+      },
+      {
+       "t": "South Jordan",
+       "href": "/areas/south-jordan/"
       },
       {
        "t": "."
@@ -383,251 +485,7 @@
     },
     {
      "type": "h2",
-     "text": "Why Midvale Homeowners Call Us"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Midvale is our home base, so it is the area we reach fastest."
-       }
-      ],
-      [
-       {
-        "t": "One team from first call to final paint. No handing your home between three companies."
-       }
-      ],
-      [
-       {
-        "t": "Proof, not guesses. You get moisture maps, daily drying logs and photos."
-       }
-      ],
-      [
-       {
-        "t": "We dry before we tear out. Drywall and floors are removed only when readings show they cannot be saved."
-       }
-      ],
-      [
-       {
-        "t": "Clear answers on insurance. We explain what is usually covered and document the loss for your adjuster."
-       }
-      ]
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Why Midvale Homes Get Water Damage, Season by Season"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Much of Midvale's housing was built between 1970 and 1999. Supply lines, water heaters and pipe joints from those years are now reaching the end of their life. Many homes also have basements with window wells, and some still run rooftop swamp coolers."
-      }
-     ]
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "Season"
-        }
-       ],
-       [
-        {
-         "t": "Main risk in Midvale"
-        }
-       ],
-       [
-        {
-         "t": "What to watch for"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Dec to Feb"
-        }
-       ],
-       [
-        {
-         "t": "Frozen pipes, ice dams"
-        }
-       ],
-       [
-        {
-         "t": "Pipes on exterior walls, ceiling stains under the roof edge"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Feb to Mar"
-        }
-       ],
-       [
-        {
-         "t": "Thaw bursts"
-        }
-       ],
-       [
-        {
-         "t": "Leaks that show up when the cold snap ends"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Mar to May"
-        }
-       ],
-       [
-        {
-         "t": "Snowmelt runoff"
-        }
-       ],
-       [
-        {
-         "t": "Water in window wells and through basement walls"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Jul to Sep"
-        }
-       ],
-       [
-        {
-         "t": "Monsoon storms, swamp coolers"
-        }
-       ],
-       [
-        {
-         "t": "Flash flooding, drips under the cooler vent"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "All year"
-        }
-       ],
-       [
-        {
-         "t": "Water heaters, appliances, sewage backups"
-        }
-       ],
-       [
-        {
-         "t": "Puddles in utility rooms, musty smells"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
-    },
-    {
-     "type": "h2",
-     "text": "Help With Your Utah Water Damage Insurance Claim"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Most homeowners policies cover sudden and accidental water damage, like a burst pipe. They often exclude slow leaks and outside flood water. We document each room with photos, moisture readings and drying logs, then share them with your adjuster. Learn more about our "
-      },
-      {
-       "t": "insurance claim help",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Areas We Serve Near Midvale, Utah"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "We cover all of Midvale, including Union, Fort Union, East Midvale, Bingham Junction and the Main Street area, plus these nearby cities:"
-      }
-     ]
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Murray",
-        "href": "/areas/murray/"
-       }
-      ],
-      [
-       {
-        "t": "Sandy",
-        "href": "/areas/sandy/"
-       }
-      ],
-      [
-       {
-        "t": "Cottonwood Heights",
-        "href": "/areas/cottonwood-heights/"
-       }
-      ],
-      [
-       {
-        "t": "West Jordan",
-        "href": "/areas/west-jordan/"
-       }
-      ],
-      [
-       {
-        "t": "Taylorsville",
-        "href": "/areas/taylorsville/"
-       }
-      ],
-      [
-       {
-        "t": "South Jordan",
-        "href": "/areas/south-jordan/"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "See the full map on our "
-      },
-      {
-       "t": "service areas",
-       "href": "/service-areas/"
-      },
-      {
-       "t": " page"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Water Damage Restoration FAQs for Midvale Homeowners"
+     "text": "Water Damage FAQs"
     },
     {
      "type": "h3",
@@ -638,98 +496,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "We send a crew as soon as you call, 24/7. Midvale is our home base, so it is the area we reach fastest."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "What should I do while I wait for you?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Shut off the main water valve, turn off power to wet rooms if it is safe, and take photos. Move small furniture and rugs off wet floors."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "How long does it take to dry a house after water damage?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Most rooms dry in 3 to 5 days with professional equipment. We confirm dry with moisture readings, not by touch."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you work with my insurance company?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. We document the loss in detail and can talk with your adjuster. You choose who restores your home, not the insurance company."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Will I get mold after water damage?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Mold can start growing within 24 to 48 hours on wet materials. Fast extraction and drying is the best way to stop it."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Is it safe to stay in my house?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Usually, for clean water in one or two rooms. Sewage, flood water or a sagging wet ceiling are reasons to keep people out of that area."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you also do the repairs?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. After drying, we replace drywall, flooring and trim, so you deal with one team from start to finish."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "What does a water damage restoration company do?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "It stops further damage and returns your home to how it was. That means removing the water, drying the structure to measured readings, cleaning and preventing mold, and rebuilding drywall, floors and trim."
+       "t": "We send a crew as soon as you call, 24/7. Midvale is our home base, so it's the area we reach fastest."
       }
      ]
     },
@@ -742,13 +509,40 @@
      "type": "p",
      "segments": [
       {
-       "t": "Mitigation is the emergency part: extraction, removing what cannot be saved and drying. Restoration is the rebuild that follows. We handle both, so there is "
+       "t": "Mitigation is the emergency part: extraction, removing what can't be saved, and drying. Restoration is the rebuild that follows. We do both, so there's no gap between them."
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "How long does it take to dry a house after water damage?",
+     "faq": true
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Most rooms dry in 3 to 5 days with professional equipment. We confirm it with moisture readings, not by touch. More in "
       },
       {
-       "t": "no gap between the two"
+       "t": "how long water damage takes to dry",
+       "href": "/blog/how-long-does-water-damage-take-to-dry/"
       },
       {
        "t": "."
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Is it safe to stay in my house?",
+     "faq": true
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Usually, if it's clean water in one or two rooms. Sewage, flood water or a sagging wet ceiling are reasons to keep people out of that area."
       }
      ]
     },
@@ -761,195 +555,116 @@
      "type": "p",
      "segments": [
       {
-       "t": "Yes. After a monsoon cloudburst or a heavy snowmelt, we dry the attic, ceilings and basement, and protect open areas "
-      },
-      {
-       "t": "until roof repairs are done"
-      },
-      {
-       "t": "."
+       "t": "Yes. After a monsoon cloudburst or heavy snowmelt, we dry the attic, ceilings and basement and protect open areas until the roof is repaired."
       }
      ]
     },
     {
-     "type": "h2",
-     "text": "Need Water Damage Restoration in Midvale Today?"
+     "type": "h3",
+     "text": "Do you work with my insurance company?",
+     "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110 now, any hour, for water damage restoration in Midvale, Utah."
+       "t": "Yes. We document the loss in detail and can talk with your adjuster."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Water Damage in Midvale Right Now? Call (385) 488-1110"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Any hour, any day. The longer water sits, the more of your home it reaches."
       }
      ]
     }
    ],
-   "copy_words": 1308,
-   "annotations": 33,
+   "copy_words": 916,
+   "annotations": 15,
    "body_links": [
     {
-     "anchor": "sewage or outside flooding",
-     "href": "/sewage-cleanup/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Follow our full burst pipe checklist",
+     "anchor": "what to do when a pipe bursts",
      "href": "/blog/what-to-do-when-a-pipe-bursts/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Emergency water removal",
      "href": "/emergency-water-removal/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Structural drying",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Burst pipe water damage",
+     "anchor": "Burst pipe, leak and ceiling water damage",
      "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Flooded basement cleanup",
+     "anchor": "Flood and basement flooding cleanup",
      "href": "/flood-damage-restoration/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Flood damage restoration",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
+     "anchor": "Sewage cleanup",
+     "href": "/sewage-cleanup/",
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Mold remediation",
      "href": "/mold-remediation/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Ceiling water damage",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Water heater leak cleanup",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "appliance leaks",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Wet carpet drying",
+     "anchor": "Water damage drying",
      "href": "/structural-drying/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "hardwood floor drying",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Hidden leak detection",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Water damage repair",
+     "anchor": "Water damage repair and insurance help",
      "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Commercial water damage",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Swamp cooler leaks",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Window well flooding",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Ice dam leaks",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Fire sprinkler discharge",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "restoration process",
-     "href": "/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "insurance claim help",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Murray",
      "href": "/areas/murray/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Sandy",
      "href": "/areas/sandy/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Cottonwood Heights",
      "href": "/areas/cottonwood-heights/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "West Jordan",
      "href": "/areas/west-jordan/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Taylorsville",
      "href": "/areas/taylorsville/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "South Jordan",
      "href": "/areas/south-jordan/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "service areas",
-     "href": "/service-areas/",
-     "method": "consolidation"
+     "anchor": "how long water damage takes to dry",
+     "href": "/blog/how-long-does-water-damage-take-to-dry/",
+     "method": "paste-2026-12"
     }
    ],
-   "log": [
-    {
-     "type": "duplicate",
-     "href": "/sewage-cleanup/",
-     "anchor": "Sewage cleanup"
-    },
-    {
-     "type": "duplicate",
-     "href": "/restoration-process/",
-     "anchor": "no gap between the two"
-    },
-    {
-     "type": "duplicate",
-     "href": "/flood-damage-restoration/",
-     "anchor": "until roof repairs are done"
-    }
-   ],
+   "log": [],
    "lastmod": "2026-12-12"
   },
   {
