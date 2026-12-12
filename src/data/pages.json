@@ -1268,19 +1268,19 @@
   {
    "tab": 3,
    "slug": "/emergency-water-removal/",
-   "seo_title": "Emergency Water Removal in Midvale, UT | Fast Extraction 24/7",
-   "meta_description": "Standing water in your home or business? We pump it out fast with truck-mounted extractors, then dry what you can't see. Call (385) 488-1110.",
+   "seo_title": "Emergency Water Removal Midvale, UT | 24/7 Water Extraction",
+   "meta_description": "Standing water in your home or business in Midvale, UT? We extract it fast with truck-mounted equipment and find what's hidden. Call (385) 488-1110, 24/7.",
    "schema": "Service (areaServed: Midvale, UT) + HowTo (before we arrive) + FAQPage",
    "blocks": [
     {
      "type": "h1",
-     "text": "24/7 Emergency Water Removal in Midvale"
+     "text": "Emergency Water Removal in Midvale, UT"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Our Midvale crew removes standing water from homes and businesses 24/7 with truck-mounted and portable extractors, then measures where the water went so nothing stays wet behind walls or under floors. Call (385) 488-1110."
+       "t": "Standing water in the basement, the kitchen or your office? Call (385) 488-1110. We pull it out with truck-mounted and portable extractors, day or night, then measure where the water went so nothing stays wet behind walls or under floors."
       }
      ]
     },
@@ -1294,170 +1294,150 @@
      ]
     },
     {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Dispatched the moment you call, 24/7"
+       }
+      ],
+      [
+       {
+        "t": "IICRC-certified technicians"
+       }
+      ],
+      [
+       {
+        "t": "Homes, condos and businesses"
+       }
+      ],
+      [
+       {
+        "t": "Moisture readings before we leave"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Emergency Water Extraction in Midvale: Why Every Hour Counts"
+    },
+    {
      "type": "p",
      "segments": [
       {
-       "t": "Quick answer: Water removal is the first and most important step of water damage restoration. Every hour water sits, more of it soaks into drywall, wood, carpet pad and insulation. Removing it fast keeps the drying shorter and the repairs smaller."
+       "t": "Water removal is the first and most important step of any water damage job. Every hour water sits, more of it soaks into drywall, wood, carpet pad and insulation, and clean water can turn into gray water within 24 to 48 hours. Getting it out fast keeps the drying shorter and the repairs smaller."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Before Our Midvale Crew Arrives: 4 Safe Steps"
+     "text": "Before the Crew Arrives"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Stop the source. Close the main water shut-off valve, or the valve to the leaking fixture."
-       }
-      ],
-      [
-       {
-        "t": "Stay safe around power. Do not walk through water near outlets, cords or appliances. Turn off the breaker for wet rooms if you can reach it from a dry spot."
-       }
-      ],
-      [
-       {
-        "t": "Lift what you can. Put rugs, electronics, papers and photos up high. Place foil or wood blocks under furniture legs."
-       }
-      ],
-      [
-       {
-        "t": "Take photos and video before you clean anything. "
+        "t": "Stop the source.",
+        "b": true
        },
        {
-        "t": "This helps your insurance claim",
-        "href": "/water-damage-repair/"
+        "t": " Close the main shut-off, or the valve to the leaking fixture."
+       }
+      ],
+      [
+       {
+        "t": "Stay clear of power.",
+        "b": true
        },
        {
-        "t": "."
+        "t": " Don't walk through water near outlets, cords or appliances. Turn off the breaker from a dry spot."
+       }
+      ],
+      [
+       {
+        "t": "Lift what you can.",
+        "b": true
+       },
+       {
+        "t": " Put rugs, electronics, papers and photos up high. Set furniture legs on foil or wood blocks."
+       }
+      ],
+      [
+       {
+        "t": "Take photos and video",
+        "b": true
+       },
+       {
+        "t": " before you clean anything."
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "How Water Extraction Works in Midvale Homes"
+     "text": "How We Get the Water Out"
     },
     {
-     "type": "table",
-     "rows": [
+     "type": "ul",
+     "items": [
       [
-       [
-        {
-         "t": "Tool"
-        }
-       ],
-       [
-        {
-         "t": "What it does"
-        }
-       ],
-       [
-        {
-         "t": "When we use it"
-        }
-       ]
+       {
+        "t": "Truck-mounted extractor:",
+        "b": true
+       },
+       {
+        "t": " Strong suction, with the water sent to a tank outside. Used for basements and multi-room losses."
+       }
       ],
       [
-       [
-        {
-         "t": "Truck-mounted extractor"
-        }
-       ],
-       [
-        {
-         "t": "Powerful suction, water goes to a tank outside your home"
-        }
-       ],
-       [
-        {
-         "t": "Large losses, basements, multiple rooms"
-        }
-       ]
+       {
+        "t": "Portable extractor:",
+        "b": true
+       },
+       {
+        "t": " Carried inside for upper floors, condos and tight spaces."
+       }
       ],
       [
-       [
-        {
-         "t": "Portable extractor"
-        }
-       ],
-       [
-        {
-         "t": "Smaller unit carried inside"
-        }
-       ],
-       [
-        {
-         "t": "Upper floors, condos, tight spaces"
-        }
-       ]
+       {
+        "t": "Submersible pump:",
+        "b": true
+       },
+       {
+        "t": " Empties deep water from flooded basements and window wells."
+       }
       ],
       [
-       [
-        {
-         "t": "Submersible pump"
-        }
-       ],
-       [
-        {
-         "t": "Pumps out deep standing water"
-        }
-       ],
-       [
-        {
-         "t": "More than an inch or two of water, flooded basements"
-        }
-       ]
+       {
+        "t": "Weighted extraction tool:",
+        "b": true
+       },
+       {
+        "t": " Presses water out of carpet and pad we plan to save."
+       }
       ],
       [
-       [
-        {
-         "t": "Weighted extraction tool"
-        }
-       ],
-       [
-        {
-         "t": "Presses water out of carpet and pad"
-        }
-       ],
-       [
-        {
-         "t": "Wet carpet we plan to save"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Moisture meter + thermal camera"
-        }
-       ],
-       [
-        {
-         "t": "Finds water that soaked into walls and floors"
-        }
-       ],
-       [
-        {
-         "t": "Every job, before and after extraction"
-        }
-       ]
+       {
+        "t": "Moisture meter and thermal camera:",
+        "b": true
+       },
+       {
+        "t": " Find the water that soaked into walls and floors, before and after extraction."
+       }
       ]
-     ],
-     "has_header": true
+     ]
     },
     {
      "type": "h2",
-     "text": "Clean, Gray or Black Water? Why It Changes the Cleanup"
+     "text": "Clean, Gray or Black Water?"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "The type of water decides what can be saved. Restorers follow the IICRC S500 standard, which sorts water into three categories."
+       "t": "The type of water decides what can be saved."
       }
      ]
     },
@@ -1466,20 +1446,32 @@
      "items": [
       [
        {
-        "t": "Category 1, clean water: a broken supply line or burst pipe. Most materials can be dried and saved if we act fast."
-       }
-      ],
-      [
-       {
-        "t": "Category 2, gray water: washing machine, dishwasher or toilet overflow without waste. Needs cleaning and antimicrobial treatment."
-       }
-      ],
-      [
-       {
-        "t": "Category 3, black water: sewage, outside flood water or water that sat for days. Porous materials like carpet and pad are removed. "
+        "t": "Clean water",
+        "b": true
        },
        {
-        "t": "See sewage cleanup",
+        "t": " from a supply line or burst pipe: Most materials can be dried and saved if we act fast."
+       }
+      ],
+      [
+       {
+        "t": "Gray water",
+        "b": true
+       },
+       {
+        "t": " from a washer, dishwasher or toilet overflow without waste: Needs cleaning and antimicrobial treatment."
+       }
+      ],
+      [
+       {
+        "t": "Black water",
+        "b": true
+       },
+       {
+        "t": " from sewage or outside flooding: Carpet, pad and other porous materials come out. See "
+       },
+       {
+        "t": "sewage cleanup",
         "href": "/sewage-cleanup/"
        },
        {
@@ -1492,105 +1484,98 @@
      "type": "p",
      "segments": [
       {
-       "t": "Clean water does not stay clean. After 24 to 48 hours it can turn into Category 2 as bacteria grow."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Protecting Your Belongings"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "When many rooms are wet, we move furniture, rugs and boxes out of the work area or block them up off the floor. Items that need cleaning are photographed and listed for your insurance claim."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "What Happens to Your Home in the First 48 Hours"
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "Time after the leak"
-        }
-       ],
-       [
-        {
-         "t": "What the water does"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "First hour"
-        }
-       ],
-       [
-        {
-         "t": "Spreads across floors, wicks into carpet pad and the bottom of drywall"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "1 to 24 hours"
-        }
-       ],
-       [
-        {
-         "t": "Drywall softens, furniture can stain carpet, odors start"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "24 to 48 hours"
-        }
-       ],
-       [
-        {
-         "t": "Wood swells, clean water starts turning into gray water"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "After 48 hours"
-        }
-       ],
-       [
-        {
-         "t": "Mold can start, hardwood may cup, repairs grow bigger",
-         "href": "/mold-remediation/"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
-    },
-    {
-     "type": "h2",
-     "text": "After Water Extraction: Drying What You Can't See"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Extraction removes the standing water. Drying removes the water you cannot see. We set dehumidifiers and air movers, then take readings every day until each material is dry. "
+       "t": "More detail: "
       },
       {
-       "t": "Read how structural drying works",
+       "t": "water damage categories and classes",
+       "href": "/blog/water-damage-categories-classes/"
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "What the Water Does in the First 48 Hours"
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "First hour:",
+        "b": true
+       },
+       {
+        "t": " Spreads across the floor and wicks into carpet pad and the bottom of the drywall."
+       }
+      ],
+      [
+       {
+        "t": "1 to 24 hours:",
+        "b": true
+       },
+       {
+        "t": " Drywall softens, furniture can stain the carpet, and odors start."
+       }
+      ],
+      [
+       {
+        "t": "24 to 48 hours:",
+        "b": true
+       },
+       {
+        "t": " Wood swells, and clean water starts turning into gray water."
+       }
+      ],
+      [
+       {
+        "t": "After 48 hours:",
+        "b": true
+       },
+       {
+        "t": " Mold can start, hardwood may cup, and the repairs get bigger."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Water Removal for Businesses"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Offices, shops, restaurants and apartment buildings get the same 24/7 response. We work after hours when that keeps you open, contain the wet area so the rest of the space stays usable, and log readings for each suite or unit. Owners, tenants and adjusters get photos, moisture maps and a unit-by-unit scope."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Fire sprinkler discharge:",
+       "b": true
+      },
+      {
+       "t": " One sprinkler head can release about 20 gallons a minute. The water has been sitting in the pipes for years, so it's dirty, not clean. Stop the flow through your fire protection company, keep people out, and call. We extract it, remove soaked ceiling tiles and carpet pad, clean the affected surfaces and dry the building before the water reaches the floors below."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "After the Water Is Out"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Extraction removes the standing water. Drying removes the water you can't see. We set dehumidifiers and air movers, then take readings every day until each material is dry. See "
+      },
+      {
+       "t": "water damage drying",
        "href": "/structural-drying/"
       },
       {
@@ -1600,120 +1585,31 @@
     },
     {
      "type": "h2",
-     "text": "Common Reasons Midvale Homeowners Call Us"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Burst or frozen pipes",
-        "href": "/burst-pipe-water-damage/"
-       }
-      ],
-      [
-       {
-        "t": "Flooded basements and failed sump pumps",
-        "href": "/flood-damage-restoration/"
-       }
-      ],
-      [
-       {
-        "t": "Water heater leaks",
-        "href": "/burst-pipe-water-damage/"
-       }
-      ],
-      [
-       {
-        "t": "Washer, dishwasher and ice maker leaks",
-        "href": "/burst-pipe-water-damage/"
-       }
-      ],
-      [
-       {
-        "t": "Snow and rain in window wells",
-        "href": "/flood-damage-restoration/"
-       }
-      ],
-      [
-       {
-        "t": "Fire sprinkler discharge in businesses",
-        "href": "/emergency-water-removal/"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Two Utah causes many homeowners miss: a "
-      },
-      {
-       "t": "swamp cooler",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": " overflow from a stuck float valve can soak the attic and ceiling for days before a stain shows"
-      },
-      {
-       "t": ", and "
-      },
-      {
-       "t": "ice dams",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": " push snowmelt into outside walls during freeze-thaw weeks"
-      },
-      {
-       "t": ". Spring snowmelt and summer monsoon cloudbursts are the other peak seasons for flooded Midvale basements."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Why Midvale Homeowners Call Us for Water Removal"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "24/7 crew based in Midvale, so we reach you fast"
-       }
-      ],
-      [
-       {
-        "t": "Truck-mounted power for big losses, portable units for upstairs and condos"
-       }
-      ],
-      [
-       {
-        "t": "We measure before we leave, so no hidden water is left behind"
-       }
-      ],
-      [
-       {
-        "t": "One team for extraction, drying and repairs"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "h2",
      "text": "Emergency Water Removal FAQs"
     },
     {
      "type": "h3",
-     "text": "How fast can you remove the water?",
+     "text": "How long does water extraction take?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "We dispatch a crew the moment you call. Once we arrive, extracting the standing water from a typical home takes about 2 to 6 hours, depending on how much water there is and how many rooms it reached. Drying the structure after that usually takes 3 to 5 days."
+       "t": "Extracting the standing water from a typical home takes about 2 to 6 hours, depending on how much water there is and how many rooms it reached. Drying the structure after that usually takes 3 to 5 days."
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Can someone come out today?",
+     "faq": true
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Yes. We dispatch as soon as you call, day or night, across Midvale and nearby South Jordan, Sandy, Murray and the rest of the south Salt Lake Valley."
       }
      ]
     },
@@ -1726,93 +1622,33 @@
      "type": "p",
      "segments": [
       {
-       "t": "For a small, clean spill, yes. A shop vac cannot pull water out of carpet pad, subfloors or wall cavities, which is where hidden damage starts."
+       "t": "For a small, clean spill, yes. A shop vac can't pull water out of carpet pad, subfloors or wall cavities, which is where hidden damage starts."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Is standing water dangerous?",
+     "text": "Will Utah's dry air dry the house on its own?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "It can be. Water near outlets is an electrical risk, and sewage or flood water carries bacteria. Keep children and pets out."
+       "t": "No. Dry outdoor air does little for water trapped inside a wall, under a subfloor or in attic insulation, and winter inversions hold cold, damp air in the valley."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Can my wet carpet be saved?",
+     "text": "What's the difference between water removal and water mitigation?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Carpet wet with clean water can often be dried in place. The pad usually needs to be replaced. "
-      },
-      {
-       "t": "See wet carpet drying",
-       "href": "/structural-drying/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you remove water from businesses too?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. We handle offices, retail and multi-unit buildings. "
-      },
-      {
-       "t": "See commercial water damage",
-       "href": "/emergency-water-removal/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Will Utah's dry air dry my house on its own?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "No. Dry outdoor air does little for water trapped inside a wall cavity, under a subfloor or in attic insulation. Winter inversions also hold cold, damp air in the Salt Lake Valley. Controlled drying with dehumidifiers is what gets materials back to a dry reading."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "What is the difference between water removal and water mitigation?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Water removal (extraction) pulls out the standing water. Water mitigation is the full first response: extraction, removing what cannot be saved, setting drying equipment and stopping mold. "
-      },
-      {
-       "t": "Restoration is the repair work that follows",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
+       "t": "Water removal pulls out the standing water. Mitigation is the full first response: extraction, removing what can't be saved, setting drying equipment and preventing mold."
       }
      ]
     },
@@ -1825,195 +1661,43 @@
      "type": "p",
      "segments": [
       {
-       "t": "Most homeowners policies pay for removal and drying after a sudden leak, such as a burst pipe or appliance failure. Flooding from outside usually needs separate flood coverage. We send your adjuster photos, moisture "
-      },
-      {
-       "t": "maps and daily drying logs"
-      },
-      {
-       "t": "."
+       "t": "Most homeowners policies cover removal and drying after a sudden leak, like a burst pipe or appliance failure. Flooding from outside usually needs separate flood coverage."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Standing Water in Your Midvale Home? Call Now"
+     "text": "Standing Water Right Now? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110. Our Midvale crew is on call 24 hours a day, 7 days a week."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Serving Midvale and nearby: all of Midvale (84047), including Union, Fort Union, East Midvale, Bingham Junction and the Main Street area, plus "
-      },
-      {
-       "t": "Murray",
-       "href": "/areas/murray/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Sandy",
-       "href": "/areas/sandy/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Cottonwood Heights",
-       "href": "/areas/cottonwood-heights/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "West Jordan",
-       "href": "/areas/west-jordan/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Taylorsville",
-       "href": "/areas/taylorsville/"
-      },
-      {
-       "t": " and "
-      },
-      {
-       "t": "South Jordan",
-       "href": "/areas/south-jordan/"
-      },
-      {
-       "t": "."
+       "t": "The crew is on call 24 hours a day, 7 days a week."
       }
      ]
     }
    ],
-   "copy_words": 1033,
-   "annotations": 22,
+   "copy_words": 813,
+   "annotations": 3,
    "body_links": [
     {
-     "anchor": "This helps your insurance claim",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "See sewage cleanup",
+     "anchor": "sewage cleanup",
      "href": "/sewage-cleanup/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Mold can start, hardwood may cup, repairs grow bigger",
-     "href": "/mold-remediation/",
-     "method": "consolidation"
+     "anchor": "water damage categories and classes",
+     "href": "/blog/water-damage-categories-classes/",
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Read how structural drying works",
+     "anchor": "water damage drying",
      "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Burst or frozen pipes",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Flooded basements and failed sump pumps",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Water heater leaks",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Washer, dishwasher and ice maker leaks",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Snow and rain in window wells",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Fire sprinkler discharge in businesses",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "swamp cooler",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "ice dams",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "See wet carpet drying",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "See commercial water damage",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Restoration is the repair work that follows",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Murray",
-     "href": "/areas/murray/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sandy",
-     "href": "/areas/sandy/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Cottonwood Heights",
-     "href": "/areas/cottonwood-heights/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "West Jordan",
-     "href": "/areas/west-jordan/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Taylorsville",
-     "href": "/areas/taylorsville/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "South Jordan",
-     "href": "/areas/south-jordan/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     }
    ],
-   "log": [
-    {
-     "type": "duplicate",
-     "href": "/insurance-claims-help/",
-     "anchor": "maps and daily drying logs"
-    }
-   ],
+   "log": [],
    "lastmod": "2026-12-12"
   },
   {
