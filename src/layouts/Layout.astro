@@ -18,10 +18,10 @@ const hero = heroes[page.slug];
 const canonical = canonicalFor(page.slug);
 const ld = jsonLd(page);
 const current = page.slug;
-/** Footer Services lists ONLY the services NOT in the header dropdown
- *  (headerServices = first 10 of servicePages), so no service is listed
- *  in both places. */
-const footerServices = servicePages.filter((s) => !headerServices.includes(s));
+/** Consolidation round 2026-12-12: 7 kept services. The header dropdown
+ *  and the footer Services column both list all 7 (the old 10+10
+ *  zero-overlap split no longer applies at this count). */
+const footerServices = servicePages;
 ---
 
 <!doctype html>
@@ -72,7 +72,7 @@ const footerServices = servicePages.filter((s) => !headerServices.includes(s));
               </ul>
             </li>
             <li class="has-drop">
-              <a href="/restoration-process/" aria-haspopup="true">Guides</a>
+              <a href="/blog/what-to-do-when-a-pipe-bursts/" aria-haspopup="true">Guides</a>
               <ul class="drop">
                 {guidePages.map((s) => (
                   <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>

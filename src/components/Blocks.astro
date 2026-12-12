@@ -26,10 +26,12 @@ function h2Class(t) {
 }
 
 /** A list item becomes a card iff it leads with exactly one link and the
- *  rest (if any) is a single ": ..." description segment. The anchor text
- *  is the card title, the description is the card line, the href is the
- *  card link — words and links unchanged. Two-link items, plain-text
- *  items and self-links stay plain list items. */
+ *  rest (if any) is a ": ..." description. The anchor text is the card
+ *  title, the description is the card line, the href is the card link —
+ *  words and links unchanged. Two-link items, plain-text items and
+ *  self-links stay plain list items. (2026-12 pastes write the item as
+ *  "**[Title](url):** description", so the colon may be its own bold
+ *  segment — the check runs on the concatenated rest text.) */
 function cardData(item) {
   const links = item.filter((s) => s.href);
   if (links.length !== 1) return null;
@@ -38,8 +40,10 @@ function cardData(item) {
   if (href === slug) return null;
   const rest = item.slice(1);
   if (rest.length === 0) return { href, title: links[0].t, desc: null };
-  if (rest.length === 1 && !rest[0].href && rest[0].t.startsWith(':')) {
-    return { href, title: links[0].t, desc: rest[0].t.replace(/^:\s*/, '') };
+  if (rest.some((s) => s.href)) return null;
+  const restText = rest.map((s) => s.t).join('');
+  if (restText.startsWith(':')) {
+    return { href, title: links[0].t, desc: restText.replace(/^:\s*/, '') };
   }
   return null;
 }
@@ -62,16 +66,15 @@ blocks.forEach((b, i) => {
 
 // ---------- heavy closing section (text + closing round) ----------
 // The trailing call block: the page's LAST H2 plus every paragraph
-// after it, provided the first such paragraph holds the doc phone
-// "(385) 488-1110" as plain text. That pattern is the closing on 43 of
-// 44 pages (home, all 20 services, both guides, all 7 blogs, the areas
-// hub, all 6 area pages, all 6 area-service pages, About). /contact/ is
-// the one exception — its last H2 is "Contact FAQs", followed by FAQ
-// H3s, not paragraphs — so it never matches and renders unchanged.
-// Words and links stay doc-verbatim: the phone number appears exactly
-// ONCE, rendered as the big gold tel: button in its original position
-// in the sentence (never duplicated, never dropped), and every link
-// keeps its exact anchor text and href. No new words are added.
+// after it, provided the phone "(385) 488-1110" appears as plain text
+// in the first such paragraph (2026-11 doc pattern) OR in the H2
+// itself (2026-12 consolidation pastes end "...? Call (385) 488-1110"
+// as the H2). Words and links stay paste-verbatim: the phone appears
+// exactly ONCE, rendered as the big gold tel: button in its original
+// position (never duplicated, never dropped), and every link keeps
+// its exact anchor text and href. No new words are added. /contact/
+// never matches (its last H2 has no phone and neither does the first
+// paragraph after it) and renders unchanged.
 const PHONE = '(385) 488-1110';
 const PHONE_TEL = 'tel:+13854881110';
 let closingStart = -1;
@@ -85,11 +88,27 @@ let closingStart = -1;
     const tail = blocks.slice(last + 1);
     if (
       tail.every((b) => b.type === 'p') &&
-      tail[0].segments.some((s) => !s.href && s.t.includes(PHONE))
+      (blocks[last].text.includes(PHONE) ||
+        tail[0].segments.some((s) => !s.href && s.t.includes(PHONE)))
     ) {
       closingStart = last;
     }
   }
+}
+/** Split a closing H2's text so the phone becomes a tel: link in
+ *  place (2026-12 pattern); token-for-token identical to the paste. */
+function closingH2Units(text) {
+  const out = [];
+  let rest = text;
+  let idx = rest.indexOf(PHONE);
+  while (idx >= 0) {
+    if (idx > 0) out.push({ kind: 'text', t: rest.slice(0, idx) });
+    out.push({ kind: 'phone', t: PHONE });
+    rest = rest.slice(idx + PHONE.length);
+    idx = rest.indexOf(PHONE);
+  }
+  if (rest) out.push({ kind: 'text', t: rest });
+  return out;
 }
 /** Split a closing paragraph's segments so the doc phone becomes a
  *  tel: link (kind 'phone') in place; plain text and doc links pass
@@ -159,7 +178,17 @@ function closingUnits(p) {
       const tail = blocks.slice(closingStart + 1);
       return (
         <section class="closing">
-          <h2 class={h2Class(b.text)}>{b.text}</h2>
+          <h2 class={h2Class(b.text)}>
+            {closingH2Units(b.text).map((s) =>
+              s.kind === 'phone' ? (
+                <a class="closing-phone" href={PHONE_TEL}>
+                  {s.t}
+                </a>
+              ) : (
+                <span>{s.t}</span>
+              ),
+            )}
+          </h2>
           {tail.map((p) => (
             <p class={closingClass(p)}>
               {closingUnits(p).map((s) =>

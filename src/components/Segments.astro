@@ -1,14 +1,21 @@
 ---
-// Renders a paragraph's inline segments verbatim: plain text spans and
-// doc-annotation links only. No rel="nofollow" — all internal links are
-// plain dofollow.
+// Renders a paragraph's inline segments verbatim: plain text spans,
+// bold spans (2026-12 consolidation pastes use **lead-ins**) and
+// paste-annotation links only. No rel="nofollow" — all internal links
+// are plain dofollow. Words unchanged; <strong> is presentation.
 const { segments } = Astro.props;
 ---
 
 <>
   {segments.map((s) =>
     s.href ? (
-      <a href={s.href}>{s.t}</a>
+      s.b ? (
+        <a href={s.href}><strong>{s.t}</strong></a>
+      ) : (
+        <a href={s.href}>{s.t}</a>
+      )
+    ) : s.b ? (
+      <strong>{s.t}</strong>
     ) : (
       <span>{s.t}</span>
     ),

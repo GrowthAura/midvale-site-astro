@@ -33,36 +33,67 @@ const CITY = {
   'south-jordan': 'South Jordan',
 };
 
-/** Short chrome label for a page, derived from its slug (no invented words). */
+/** Short chrome label for a page. Service labels follow the pages' own
+ *  names from the 2026-12 consolidation pastes; area labels derive from
+ *  the slug (no invented words). */
+const LABELS = {
+  '/': 'Home',
+  '/about/': 'About',
+  '/contact/': 'Contact',
+  '/service-areas/': 'All Service Areas',
+  '/emergency-water-removal/': 'Emergency Water Removal',
+  '/burst-pipe-water-damage/': 'Burst Pipe Water Damage',
+  '/flood-damage-restoration/': 'Flood and Basement Flooding Cleanup',
+  '/sewage-cleanup/': 'Sewage Cleanup',
+  '/mold-remediation/': 'Mold Remediation',
+  '/structural-drying/': 'Water Damage Drying',
+  '/water-damage-repair/': 'Water Damage Repair',
+};
 export function labelFor(page) {
   const slug = page.slug;
-  if (slug === '/') return 'Home';
-  if (slug === '/about/') return 'About';
-  if (slug === '/contact/') return 'Contact';
-  if (slug === '/service-areas/') return 'All Service Areas';
+  if (LABELS[slug]) return LABELS[slug];
   const parts = slug.split('/').filter(Boolean);
   if (parts[0] === 'areas' && parts.length === 2) {
     return `Water Damage Restoration in ${CITY[parts[1]] ?? titleCase(parts[1])}`;
   }
-  if (parts[0] === 'areas' && parts.length === 3) {
-    return `${titleCase(parts[2])} in ${CITY[parts[1]] ?? titleCase(parts[1])}`;
-  }
   return titleCase(parts[parts.length - 1]);
 }
 
-const at = (n) => pages[n - 1]; // tab number -> page (tabs are 1-based, in order)
+const pick = (slugs) => slugs.map((s) => bySlug.get(s)).filter(Boolean);
 
-/** 20 service pages, tabs 02-21, in doc order. */
-export const servicePages = pages.slice(1, 21);
-/** Header dropdown: first 10 service pages only. */
-export const headerServices = servicePages.slice(0, 10);
-/** 6 area pages, tabs 33-38. */
-export const areaPages = pages.slice(32, 38);
-/** 7 blog pages, tabs 25-31. */
-export const blogPages = pages.slice(24, 31);
-/** Guide pages: restoration process + insurance help + blogs. */
-export const guidePages = [at(21), at(22), ...blogPages];
-export const companyPages = [at(1), at(23), at(24)];
+/** Consolidation round 2026-12-12: 44 pages -> 21 kept. Selection is
+ *  slug-based (index slices broke when 23 pages were redirected away).
+ *  Service order follows the new homepage paste. */
+export const servicePages = pick([
+  '/emergency-water-removal/',
+  '/burst-pipe-water-damage/',
+  '/flood-damage-restoration/',
+  '/sewage-cleanup/',
+  '/mold-remediation/',
+  '/structural-drying/',
+  '/water-damage-repair/',
+]);
+/** Header dropdown: all 7 kept services. */
+export const headerServices = servicePages;
+/** 6 area pages. */
+export const areaPages = pick([
+  '/areas/murray/',
+  '/areas/sandy/',
+  '/areas/cottonwood-heights/',
+  '/areas/west-jordan/',
+  '/areas/taylorsville/',
+  '/areas/south-jordan/',
+]);
+/** 4 kept blog pages (3 blogs consolidated away 2026-12-12). */
+export const blogPages = pick([
+  '/blog/what-to-do-when-a-pipe-bursts/',
+  '/blog/water-damage-categories-classes/',
+  '/blog/how-long-does-water-damage-take-to-dry/',
+  '/blog/hidden-water-damage-signs/',
+]);
+/** Guide pages: the kept blogs. */
+export const guidePages = blogPages;
+export const companyPages = pick(['/', '/about/', '/contact/']);
 
 export const AREA_CITIES = [
   'Midvale',
@@ -131,15 +162,9 @@ function localBusiness(areaServed) {
 function howToSteps(page) {
   const headingMatch = {
     '/burst-pipe-water-damage/': /first 5 minutes/i,
-    '/emergency-water-removal/': /before our .* crew arrives/i,
+    '/emergency-water-removal/': /before the crew arrives/i,
     '/structural-drying/': /how we prove your home is dry/i,
-    '/water-heater-leak-cleanup/': /shut it down safely/i,
-    '/leak-detection/': /water meter test/i,
-    '/restoration-process/': /5 steps at a glance/i,
-    '/blog/prevent-frozen-pipes/': /10 steps to take before the cold snap/i,
     '/blog/what-to-do-when-a-pipe-bursts/': /7-step burst pipe checklist/i,
-    '/blog/winterize-swamp-cooler/': /step-by-step swamp cooler shutdown/i,
-    '/blog/spring-snowmelt-basement-flooding/': /spring prep list/i,
   }[page.slug];
   if (!headingMatch) return null;
   const blocks = page.blocks;
