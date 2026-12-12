@@ -7834,19 +7834,19 @@
   {
    "tab": 32,
    "slug": "/service-areas/",
-   "seo_title": "Water Damage Restoration Near Midvale | Areas We Serve",
-   "meta_description": "24/7 water damage help across Midvale, Murray, Sandy, Cottonwood Heights, West Jordan, Taylorsville and South Jordan. See local risks for your city.",
-   "schema": "CollectionPage + LocalBusiness (areaServed: list of cities)",
+   "seo_title": "Water Damage Restoration Near Midvale, UT | Areas We Serve",
+   "meta_description": "24/7 water damage help across Midvale, Murray, Sandy, Cottonwood Heights, West Jordan, Taylorsville and South Jordan. See what each city faces.",
+   "schema": "CollectionPage + LocalBusiness (areaServed: list of cities) + FAQPage",
    "blocks": [
     {
      "type": "h1",
-     "text": "Water Damage Restoration Areas We Serve Near Midvale"
+     "text": "Areas We Serve Near Midvale, Utah"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Our crew is based in Midvale and handles water damage across the south and central Salt Lake Valley, 24/7. Pick your city below to see the water problems we see most there and the services available. Call (385) 488-1110."
+       "t": "Our crew is based in Midvale, in the middle of the south and central Salt Lake Valley, so most homes we serve are a short drive away. Pick your city to see the water problems we see most there. Call (385) 488-1110, 24/7."
       }
      ]
     },
@@ -7861,387 +7861,125 @@
     },
     {
      "type": "h2",
-     "text": "Cities We Serve"
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "City"
-        }
-       ],
-       [
-        {
-         "t": "Direction from Midvale"
-        }
-       ],
-       [
-        {
-         "t": "Top local water risks"
-        }
-       ],
-       [
-        {
-         "t": "City page"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Midvale (base)"
-        }
-       ],
-       [
-        {
-         "t": "Home base"
-        }
-       ],
-       [
-        {
-         "t": "Burst pipes in 1970s to 1990s homes, window wells, swamp coolers"
-        }
-       ],
-       [
-        {
-         "t": "Homepage",
-         "href": "/"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Murray"
-        }
-       ],
-       [
-        {
-         "t": "North"
-        }
-       ],
-       [
-        {
-         "t": "Creek-side groundwater along Little Cottonwood and Big Cottonwood Creeks, older plumbing"
-        }
-       ],
-       [
-        {
-         "t": "Murray",
-         "href": "/areas/murray/"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Sandy"
-        }
-       ],
-       [
-        {
-         "t": "South"
-        }
-       ],
-       [
-        {
-         "t": "Monsoon storms overloading storm drains, window wells, deep basements"
-        }
-       ],
-       [
-        {
-         "t": "Sandy",
-         "href": "/areas/sandy/"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Cottonwood Heights"
-        }
-       ],
-       [
-        {
-         "t": "East"
-        }
-       ],
-       [
-        {
-         "t": "Heavy snow, ice dams, split-level homes on slopes"
-        }
-       ],
-       [
-        {
-         "t": "Cottonwood Heights",
-         "href": "/areas/cottonwood-heights/"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "West Jordan"
-        }
-       ],
-       [
-        {
-         "t": "West"
-        }
-       ],
-       [
-        {
-         "t": "Groundwater near the Jordan River and Bingham Creek, summer storms"
-        }
-       ],
-       [
-        {
-         "t": "West Jordan",
-         "href": "/areas/west-jordan/"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Taylorsville"
-        }
-       ],
-       [
-        {
-         "t": "Northwest"
-        }
-       ],
-       [
-        {
-         "t": "Older supply lines and water heaters, multi-unit buildings"
-        }
-       ],
-       [
-        {
-         "t": "Taylorsville",
-         "href": "/areas/taylorsville/"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "South Jordan"
-        }
-       ],
-       [
-        {
-         "t": "Southwest"
-        }
-       ],
-       [
-        {
-         "t": "Finished basements, sump pits, groundwater near the Jordan River"
-        }
-       ],
-       [
-        {
-         "t": "South Jordan",
-         "href": "/areas/south-jordan/"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
-    },
-    {
-     "type": "h2",
-     "text": "Midvale Neighborhoods We Cover"
+     "text": "Midvale, Our Home Base"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Union, Fort Union, East Midvale, Bingham Junction, Jordan Bluffs and the Main Street area, all within ZIP code 84047."
+       "t": "All of Midvale (84047), including Union, Fort Union, East Midvale, Bingham Junction, Jordan Bluffs and the Main Street area. Most homes here are from the 1970s to the 1990s, with finished basements, window wells and some rooftop swamp coolers. See "
+      },
+      {
+       "t": "water damage restoration in Midvale",
+       "href": "/"
+      },
+      {
+       "t": "."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "ZIP Codes We Serve"
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "City"
-        }
-       ],
-       [
-        {
-         "t": "ZIP codes"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Midvale"
-        }
-       ],
-       [
-        {
-         "t": "84047"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Murray"
-        }
-       ],
-       [
-        {
-         "t": "84107, 84117, 84121, 84123"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Sandy"
-        }
-       ],
-       [
-        {
-         "t": "84070, 84092, 84093, 84094"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Cottonwood Heights"
-        }
-       ],
-       [
-        {
-         "t": "84121, 84093"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "West Jordan"
-        }
-       ],
-       [
-        {
-         "t": "84081, 84084, 84088"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Taylorsville"
-        }
-       ],
-       [
-        {
-         "t": "84118, 84123, 84129"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "South Jordan"
-        }
-       ],
-       [
-        {
-         "t": "84009, 84095"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
-    },
-    {
-     "type": "h2",
-     "text": "Services Available in Every Area"
+     "text": "Nearby Cities"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Emergency water removal",
-        "href": "/emergency-water-removal/"
+        "t": "Murray",
+        "href": "/areas/murray/",
+        "b": true
+       },
+       {
+        "t": ", north (84107, 84117, 84121, 84123):",
+        "b": true
+       },
+       {
+        "t": " Groundwater near Little Cottonwood and Big Cottonwood Creeks, and older plumbing and sewer laterals."
        }
       ],
       [
        {
-        "t": "Structural drying",
-        "href": "/structural-drying/"
+        "t": "Sandy",
+        "href": "/areas/sandy/",
+        "b": true
+       },
+       {
+        "t": ", south (84070, 84092, 84093, 84094):",
+        "b": true
+       },
+       {
+        "t": " Summer storms filling window wells, deep finished basements, and frozen pipes on the bench."
        }
       ],
       [
        {
-        "t": "Burst pipe water damage",
-        "href": "/burst-pipe-water-damage/"
+        "t": "Cottonwood Heights",
+        "href": "/areas/cottonwood-heights/",
+        "b": true
+       },
+       {
+        "t": ", east (84121, 84093):",
+        "b": true
+       },
+       {
+        "t": " Heavy snow, ice dams, and split-level homes on slopes."
        }
       ],
       [
        {
-        "t": "Flooded basement cleanup",
-        "href": "/flood-damage-restoration/"
+        "t": "West Jordan",
+        "href": "/areas/west-jordan/",
+        "b": true
+       },
+       {
+        "t": ", west (84081, 84084, 84088):",
+        "b": true
+       },
+       {
+        "t": " Groundwater near the Jordan River and Bingham Creek, and PEX leaks in newer homes."
        }
       ],
       [
        {
-        "t": "Sewage cleanup",
-        "href": "/sewage-cleanup/"
+        "t": "Taylorsville",
+        "href": "/areas/taylorsville/",
+        "b": true
+       },
+       {
+        "t": ", northwest (84118, 84123, 84129):",
+        "b": true
+       },
+       {
+        "t": " Leaks between condo units, older water heaters, and manufactured homes."
        }
       ],
       [
        {
-        "t": "Mold remediation",
-        "href": "/mold-remediation/"
-       }
-      ],
-      [
+        "t": "South Jordan",
+        "href": "/areas/south-jordan/",
+        "b": true
+       },
        {
-        "t": "Ceiling, swamp cooler and ice dam leaks",
-        "href": "/burst-pipe-water-damage/"
-       }
-      ],
-      [
+        "t": ", southwest (84009, 84095):",
+        "b": true
+       },
        {
-        "t": "Water damage repair",
-        "href": "/water-damage-repair/"
-       }
-      ],
-      [
-       {
-        "t": "Commercial water damage",
-        "href": "/emergency-water-removal/"
+        "t": " Sump pits under finished basements, and upstairs laundry leaks."
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Why Salt Lake Valley Homes Share the Same Risks"
+     "text": "Why the Valley Shares the Same Seasons"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "The whole valley deals with the same seasons: winter freeze-thaw that bursts pipes, ice dams on snowy roofs, spring snowmelt that raises groundwater near the Jordan River and the canyon creeks, and summer monsoon storms that overload storm drains. What changes from city to city is the age of the homes, how close they sit to a river or creek, and whether they have basements and window wells."
+       "t": "Every city here deals with the same calendar: winter freeze-thaw that bursts pipes, ice dams on snowy roofs, spring snowmelt that raises groundwater near the river and the canyon creeks, and summer monsoon storms that overload storm drains. What changes from city to city is the age of the homes, how close they sit to a river or creek, and whether they have basements and window wells."
       }
      ]
     },
@@ -8251,20 +7989,20 @@
     },
     {
      "type": "h3",
-     "text": "Do you serve cities that are not on this list?",
+     "text": "Do you serve cities that aren't listed?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Often, yes. If you are near Midvale, call (385) 488-1110 and we will tell you right away whether we can reach you."
+       "t": "Often, yes. If you're near Midvale, call (385) 488-1110 and we'll tell you right away whether we can reach you."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Is response the same at night and on weekends?",
+     "text": "Is the response the same at night and on weekends?",
      "faq": true
     },
     {
@@ -8284,10 +8022,11 @@
      "type": "p",
      "segments": [
       {
-       "t": "Yes. "
+       "t": "Yes, including offices, retail and apartment buildings. See "
       },
       {
-       "t": "See commercial water damage"
+       "t": "emergency water removal",
+       "href": "/emergency-water-removal/"
       },
       {
        "t": "."
@@ -8295,139 +8034,63 @@
      ]
     },
     {
-     "type": "h3",
-     "text": "Why does it matter that your crew is based in Midvale?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Midvale sits in the middle of these cities, so most homes we serve are a short drive away. That means water removal can start sooner, which keeps the damage, and the repairs, smaller."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Are water risks different from city to city?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. Creek-side Murray and river-side West Jordan see more groundwater, east-bench Cottonwood Heights sees more ice dams, Sandy sees storm-filled window wells, and newer South Jordan homes see more sump pump and upstairs laundry leaks. Each city page covers its own risks."
-      }
-     ]
-    },
-    {
      "type": "h2",
-     "text": "Water Damage Near Midvale? Call 24/7"
+     "text": "Water Damage Near Midvale? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110, any hour."
+       "t": "Any hour, any city on this page."
       }
      ]
     }
    ],
-   "copy_words": 499,
-   "annotations": 17,
+   "copy_words": 360,
+   "annotations": 8,
    "body_links": [
     {
-     "anchor": "Homepage",
+     "anchor": "water damage restoration in Midvale",
      "href": "/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Murray",
      "href": "/areas/murray/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Sandy",
      "href": "/areas/sandy/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Cottonwood Heights",
      "href": "/areas/cottonwood-heights/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "West Jordan",
      "href": "/areas/west-jordan/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Taylorsville",
      "href": "/areas/taylorsville/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "South Jordan",
      "href": "/areas/south-jordan/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Emergency water removal",
+     "anchor": "emergency water removal",
      "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Structural drying",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Burst pipe water damage",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Flooded basement cleanup",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sewage cleanup",
-     "href": "/sewage-cleanup/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Mold remediation",
-     "href": "/mold-remediation/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Ceiling, swamp cooler and ice dam leaks",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Water damage repair",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Commercial water damage",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     }
    ],
-   "log": [
-    {
-     "type": "placeholder-line-dropped",
-     "text": "[Embed a service-area map with pins for each city below]"
-    },
-    {
-     "type": "duplicate",
-     "href": "/commercial-water-damage/",
-     "anchor": "See commercial water damage"
-    }
-   ],
+   "log": [],
    "lastmod": "2026-12-12"
   },
   {
