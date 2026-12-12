@@ -4700,19 +4700,23 @@
   {
    "tab": 24,
    "slug": "/contact/",
-   "seo_title": "Contact Water Damage Restoration Midvale | Call 24/7",
-   "meta_description": "Water damage right now? Call (385) 488-1110 any hour, or send photos of the damage. Local Midvale crew serving Salt Lake County.",
+   "seo_title": "Contact Us | 24/7 Water Damage Help in Midvale, UT",
+   "meta_description": "Call (385) 488-1110 any hour for water damage in Midvale and nearby cities, or send photos of the damage. A crew is dispatched as soon as you call.",
    "schema": "ContactPage + LocalBusiness (NAP, geo, openingHours 24/7, areaServed)",
    "blocks": [
     {
      "type": "h1",
-     "text": "Call 24/7 for Water Damage Help in Midvale"
+     "text": "Contact Water Damage Restoration Midvale"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "For water damage happening right now, call (385) 488-1110. A crew is sent out as soon as you call, day or night, including weekends and holidays."
+       "t": "Water in your home right now? Call (385) 488-1110.",
+       "b": true
+      },
+      {
+       "t": " Calling is the fastest way to get a crew dispatched, day or night."
       }
      ]
     },
@@ -4726,492 +4730,136 @@
      ]
     },
     {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Phone:",
+        "b": true
+       },
+       {
+        "t": " (385) 488-1110"
+       }
+      ],
+      [
+       {
+        "t": "Hours:",
+        "b": true
+       },
+       {
+        "t": " 24 hours a day, 7 days a week, holidays included"
+       }
+      ],
+      [
+       {
+        "t": "Service area:",
+        "b": true
+       },
+       {
+        "t": " Midvale (84047), Murray, Sandy, Cottonwood Heights, West Jordan, Taylorsville and South Jordan"
+       }
+      ]
+     ]
+    },
+    {
      "type": "h2",
-     "text": "Is Water Still Coming In? Do This While You Call"
+     "text": "Before You Call: Do This First"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Shut off the main water valve, usually in the basement or utility room near the water heater."
+        "t": "Shut off the main water valve. In most Midvale homes it's in the basement or utility room near the water heater."
        }
       ],
       [
        {
-        "t": "Turn off power to wet rooms at the breaker if you can reach it from a dry spot."
+        "t": "Turn off power to wet rooms at the breaker, only from a dry spot."
        }
       ],
       [
        {
-        "t": "Stay out of sewage or flood water."
-       }
-      ],
-      [
-       {
-        "t": "Take photos of the water and the source."
+        "t": "Take photos and video of every wet area."
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Send Us Photos of the Damage"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Not an emergency, or want us to look first? Send photos and a short note with the form below, and we will call you back."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Form fields: Name \u00b7 Phone \u00b7 Address or ZIP code \u00b7 What happened (burst pipe, basement, ceiling leak, sewage, mold, other) \u00b7 Is water still coming in? (yes or no) \u00b7 Upload photos \u00b7 Best time to call"
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Our Midvale Contact Details"
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "Business"
-        }
-       ],
-       [
-        {
-         "t": "Water Damage Restoration Midvale"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Phone"
-        }
-       ],
-       [
-        {
-         "t": "(385) 488-1110"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Hours"
-        }
-       ],
-       [
-        {
-         "t": "Open 24 hours, 7 days a week"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Service area"
-        }
-       ],
-       [
-        {
-         "t": "Midvale, Murray, Sandy, Cottonwood Heights, West Jordan, Taylorsville, South Jordan"
-        }
-       ]
-      ]
-     ],
-     "has_header": false
-    },
-    {
-     "type": "h2",
-     "text": "Areas We Serve From Midvale"
+     "text": "What We'll Ask You"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Midvale: Union, Fort Union, East Midvale, Bingham Junction and the Main Street area"
+        "t": "Where the water is coming from, and whether it's still running"
        }
       ],
       [
        {
-        "t": "Murray",
-        "href": "/areas/murray/"
+        "t": "Which rooms and floors are wet"
        }
       ],
       [
        {
-        "t": "Sandy",
-        "href": "/areas/sandy/"
+        "t": "Whether it's clean water, appliance water or sewage"
        }
       ],
       [
        {
-        "t": "Cottonwood Heights",
-        "href": "/areas/cottonwood-heights/"
+        "t": "Your address and the best number to reach you"
        }
       ],
       [
        {
-        "t": "West Jordan",
-        "href": "/areas/west-jordan/"
-       }
-      ],
-      [
-       {
-        "t": "Taylorsville",
-        "href": "/areas/taylorsville/"
-       }
-      ],
-      [
-       {
-        "t": "South Jordan",
-        "href": "/areas/south-jordan/"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "See all areas on our "
-      },
-      {
-       "t": "service areas",
-       "href": "/service-areas/"
-      },
-      {
-       "t": " page"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "What Happens After You Call"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "We ask a few quick questions and help you stop the water."
-       }
-      ],
-      [
-       {
-        "t": "We send a crew to your home or business."
-       }
-      ],
-      [
-       {
-        "t": "We inspect, map the moisture and explain the plan."
-       }
-      ],
-      [
-       {
-        "t": "Water removal and drying start the same visit when possible."
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "See every step on our "
-      },
-      {
-       "t": "restoration process",
-       "href": "/"
-      },
-      {
-       "t": " page"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "What We Can Help With"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Burst and frozen pipes",
-        "href": "/burst-pipe-water-damage/"
-       }
-      ],
-      [
-       {
-        "t": "Flooded basements and window wells",
-        "href": "/flood-damage-restoration/"
-       }
-      ],
-      [
-       {
-        "t": "Ceiling leaks, ice dams and swamp cooler leaks",
-        "href": "/burst-pipe-water-damage/"
-       }
-      ],
-      [
-       {
-        "t": "Sewage backups",
-        "href": "/sewage-cleanup/"
-       }
-      ],
-      [
-       {
-        "t": "Mold after water damage",
-        "href": "/mold-remediation/"
-       }
-      ],
-      [
-       {
-        "t": "Business and apartment water damage",
-        "href": "/emergency-water-removal/"
+        "t": "Whether you plan to file an insurance claim"
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Contact FAQs"
-    },
-    {
-     "type": "h3",
-     "text": "Do you answer the phone at night?",
-     "faq": true
+     "text": "Send Photos of the Damage"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Yes. Call (385) 488-1110 any hour, including weekends and holidays."
+       "t": "Not sure how serious it is? Send a few photos of the wet area and the source, and we'll tell you honestly whether it needs drying or can be handled with a towel and a fan."
       }
      ]
     },
     {
-     "type": "h3",
-     "text": "Can I send photos instead of calling?",
-     "faq": true
+     "type": "h2",
+     "text": "After You Call"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Yes. Use the form above for non-urgent damage. For water that is still coming in, call right away."
+       "t": "We dispatch a crew, talk you through safety steps while they're on the way, and start with an inspection and moisture map when they arrive. Extraction and drying begin on the same visit."
       }
      ]
     },
     {
-     "type": "h3",
-     "text": "Do you serve my city?",
-     "faq": true
-    },
-    {
      "type": "p",
      "segments": [
       {
-       "t": "We serve Midvale and nearby Salt Lake County cities including Murray, Sandy, Cottonwood Heights, West Jordan, Taylorsville and South Jordan. Call if you are close by and not on the list."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "What should I have ready when I call?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Your address, what happened, whether water is still coming in, and your insurance company name if you plan to "
+       "t": "For urgent water damage, always call (385) 488-1110",
+       "b": true
       },
       {
-       "t": "file a claim",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Can I call just for advice?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. If you are not sure whether a leak needs professional drying, call and describe what you see. We will tell you honestly whether you need us."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you help businesses and property managers too?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. We handle offices, retail, restaurants and apartment buildings across Midvale and nearby cities."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "I rent my home. Can I still call you?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. Call us for the emergency, and tell your landlord or property manager right away. We can work with them and their insurer on the drying and repairs."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Can you start before my insurance company calls back?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. Your policy expects you to prevent more damage, so water removal and drying can start right away. We document everything so your adjuster "
-      },
-      {
-       "t": "sees exactly what was done"
-      },
-      {
-       "t": "."
+       "t": " instead of using the form."
       }
      ]
     }
    ],
-   "copy_words": 558,
-   "annotations": 16,
-   "body_links": [
-    {
-     "anchor": "Murray",
-     "href": "/areas/murray/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sandy",
-     "href": "/areas/sandy/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Cottonwood Heights",
-     "href": "/areas/cottonwood-heights/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "West Jordan",
-     "href": "/areas/west-jordan/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Taylorsville",
-     "href": "/areas/taylorsville/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "South Jordan",
-     "href": "/areas/south-jordan/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "service areas",
-     "href": "/service-areas/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "restoration process",
-     "href": "/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Burst and frozen pipes",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Flooded basements and window wells",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Ceiling leaks, ice dams and swamp cooler leaks",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sewage backups",
-     "href": "/sewage-cleanup/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Mold after water damage",
-     "href": "/mold-remediation/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Business and apartment water damage",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "file a claim",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    }
-   ],
-   "log": [
-    {
-     "type": "placeholder-line-dropped",
-     "text": "[Send Photos]"
-    },
-    {
-     "type": "address-row-dropped",
-     "text": "Address | [Street address], Midvale, UT 84047"
-    },
-    {
-     "type": "placeholder-line-dropped",
-     "text": "[Embed Google Map of the business location here]"
-    },
-    {
-     "type": "duplicate",
-     "href": "/insurance-claims-help/",
-     "anchor": "sees exactly what was done"
-    }
-   ],
+   "copy_words": 240,
+   "annotations": 0,
+   "body_links": [],
+   "log": [],
    "lastmod": "2026-12-12"
   },
   {
