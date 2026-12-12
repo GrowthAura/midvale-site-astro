@@ -8433,8 +8433,8 @@
   {
    "tab": 33,
    "slug": "/areas/murray/",
-   "seo_title": "Water Damage Restoration in Murray, UT | 24/7 Local Crew",
-   "meta_description": "Burst pipe, flooded basement or creek-side groundwater in Murray? Our crew is just north of Midvale and on call 24/7. Call (385) 488-1110.",
+   "seo_title": "Water Damage Restoration Murray, UT | Creek & Basement Help",
+   "meta_description": "Burst pipe, creek-side groundwater or a flooded basement in Murray, UT? Our crew is next door in Midvale, on call 24/7. Call (385) 488-1110.",
    "schema": "Service (areaServed: Murray, UT) + FAQPage",
    "blocks": [
     {
@@ -8445,7 +8445,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Our crew is based in Midvale, right next door to Murray, and handles water damage across Murray 24/7: burst pipes, flooded basements, sewage backups, ceiling leaks and mold. Call (385) 488-1110."
+       "t": "Water in a basement near the creek, an old pipe that finally gave out, or sewage at the floor drain? Call (385) 488-1110. Our crew is right next door in Midvale and handles water damage across Murray 24/7, from water removal to finished repairs."
       }
      ]
     },
@@ -8459,42 +8459,54 @@
      ]
     },
     {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Next door in Midvale, on call 24/7"
+       }
+      ],
+      [
+       {
+        "t": "IICRC-certified technicians"
+       }
+      ],
+      [
+       {
+        "t": "Older homes and creek-side basements"
+       }
+      ],
+      [
+       {
+        "t": "Daily moisture readings until dry"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Water Damage Restoration in Murray: Creeks and Older Homes"
+    },
+    {
      "type": "p",
      "segments": [
       {
-       "t": "Quick answer: Murray has many homes built in the 1970s and earlier, plus neighborhoods along Little Cottonwood Creek and Big Cottonwood Creek. That mix means two common problems: aging plumbing that fails, and groundwater that pushes into basements during spring runoff and big storms."
+       "t": "Murray has two things that shape most of its water damage. Little Cottonwood Creek runs through the middle of the city and Big Cottonwood Creek through its northeast side, so homes near them see groundwater in high-runoff years. And many Murray neighborhoods are older, with plumbing that's reaching the end of its life."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Fast Help From Midvale to Murray"
+     "text": "Creek-Side Groundwater"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Murray sits directly north of Midvale, so it is one of the areas we reach fastest. We cover the whole city, from Fashion Place and Murray Park to the neighborhoods along 5300 South, Vine Street and 900 East, in ZIP codes 84107, 84117, 84121 and 84123."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Water Problems We See in Murray Homes"
-    },
-    {
-     "type": "h3",
-     "text": "Creek-side groundwater and flooding",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Little Cottonwood Creek runs through the middle of Murray, and Big Cottonwood Creek runs through its northeast side. During high runoff years, homes near the creek have seen water surround yards and push into basements. In many cases the water comes up from the ground rather than over the bank, which is why many creek-side homes run sump pumps. "
+       "t": "During big runoff years, the ground near the creeks fills with water. In most cases it comes up from below, through the slab and the base of the basement walls, not over the creek bank. That's why many creek-side homes run sump pumps. Groundwater is outside water, so it's cleaned and sanitized before drying, not just dried. See "
       },
       {
-       "t": "See flooded basement cleanup",
+       "t": "flood and basement flooding cleanup",
        "href": "/flood-damage-restoration/"
       },
       {
@@ -8503,19 +8515,18 @@
      ]
     },
     {
-     "type": "h3",
-     "text": "Summer storms",
-     "faq": false
+     "type": "h2",
+     "text": "Older Plumbing That Fails"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Monsoon storms have pushed Little Cottonwood Creek over barriers and flooded ground-floor units and basements in Murray. Storm water is outside water, so it is "
+       "t": "Galvanized steel rusts from the inside and leaks at threaded joints. Older copper gets pinhole leaks and splits when it freezes. Original shut-off valves seize or drip when they're finally turned, and old rubber supply hoses to toilets, sinks and washers crack with age. Murray's hard water adds mineral scale on top of that. See "
       },
       {
-       "t": "cleaned and sanitized during cleanup",
-       "href": "/flood-damage-restoration/"
+       "t": "burst pipe and leak water damage",
+       "href": "/burst-pipe-water-damage/"
       },
       {
        "t": "."
@@ -8523,25 +8534,14 @@
      ]
     },
     {
-     "type": "h3",
-     "text": "Older plumbing",
-     "faq": false
+     "type": "h2",
+     "text": "Sewer Backups in Mid-Century Homes"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "The median Murray home was built in the late 1970s. Galvanized and copper supply lines, water heaters and clay sewer laterals from those years are now at the age where they fail. See "
-      },
-      {
-       "t": "burst pipe water damage",
-       "href": "/areas/murray/"
-      },
-      {
-       "t": " in Murray"
-      },
-      {
-       "t": " and "
+       "t": "Clay sewer laterals in older Murray homes crack and fill with tree roots, and backups show up first at the basement floor drain. See "
       },
       {
        "t": "sewage cleanup",
@@ -8554,150 +8554,33 @@
     },
     {
      "type": "h2",
-     "text": "Murray Water Risks by Season"
+     "text": "Plaster Walls and Wood Floors"
     },
     {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "Season"
-        }
-       ],
-       [
-        {
-         "t": "What we see in Murray"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Dec to Feb"
-        }
-       ],
-       [
-        {
-         "t": "Frozen and burst pipes on exterior walls and in crawl spaces"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Mar to Jun"
-        }
-       ],
-       [
-        {
-         "t": "Creek-side groundwater and basement seepage during runoff"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Jul to Sep"
-        }
-       ],
-       [
-        {
-         "t": "Monsoon storms, overloaded storm drains, flooded window wells"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "All year"
-        }
-       ],
-       [
-        {
-         "t": "Water heater failures, appliance leaks, sewer backups in older laterals"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
-    },
-    {
-     "type": "h2",
-     "text": "Water Damage Services in Murray"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Emergency water removal",
-        "href": "/emergency-water-removal/"
-       }
-      ],
-      [
-       {
-        "t": "Burst pipe cleanup in Murray"
-       }
-      ],
-      [
-       {
-        "t": "Flooded basement and window well cleanup",
-        "href": "/flood-damage-restoration/"
-       }
-      ],
-      [
-       {
-        "t": "Structural drying",
-        "href": "/structural-drying/"
-       }
-      ],
-      [
-       {
-        "t": "Sewage cleanup"
-       }
-      ],
-      [
-       {
-        "t": "Mold remediation",
-        "href": "/mold-remediation/"
-       }
-      ],
-      [
-       {
-        "t": "Water damage repair",
-        "href": "/water-damage-repair/"
-       }
-      ]
+     "type": "p",
+     "segments": [
+      {
+       "t": "Older homes often have plaster and lath walls and original hardwood. Plaster holds more water than drywall and dries slower, so it needs longer, targeted drying, and saving it is usually better than tearing it out. Hardwood can often be saved with floor drying mats if drying starts quickly. See "
+      },
+      {
+       "t": "water damage drying",
+       "href": "/structural-drying/"
+      },
+      {
+       "t": "."
+      }
      ]
     },
     {
      "type": "h2",
-     "text": "Why Murray Homeowners Call Us"
+     "text": "Murray Areas We Serve"
     },
     {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Next door in Midvale, so we reach Murray fast, day or night"
-       }
-      ],
-      [
-       {
-        "t": "We know creek-side basements and treat groundwater as outside water"
-       }
-      ],
-      [
-       {
-        "t": "We dry before we tear out, with daily readings"
-       }
-      ],
-      [
-       {
-        "t": "One team from water removal to finished repairs"
-       }
-      ]
+     "type": "p",
+     "segments": [
+      {
+       "t": "All of Murray, from Fashion Place and Murray Park to the neighborhoods along 5300 South, Vine Street and 900 East, in ZIP codes 84107, 84117, 84121 and 84123. We also handle condos and townhomes near Fashion Place and along State Street, tracing water between units and documenting each one for owners and the HOA."
+      }
      ]
     },
     {
@@ -8713,13 +8596,13 @@
      "type": "p",
      "segments": [
       {
-       "t": "Murray borders Midvale, so it is one of the areas we reach fastest. We send a crew as soon as you call, 24/7."
+       "t": "Murray borders Midvale, so it's one of the areas we reach fastest. We send a crew as soon as you call, 24/7."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Why does my Murray basement get wet near the creek?",
+     "text": "Why does my basement get wet near the creek?",
      "faq": true
     },
     {
@@ -8732,14 +8615,27 @@
     },
     {
      "type": "h3",
-     "text": "Do you handle older Murray homes with galvanized pipes?",
+     "text": "Should I replace my galvanized pipes after a burst?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Yes. Older pipes fail at joints and corroded sections. We clean up and dry the damage while your plumber replaces the pipe."
+       "t": "If one section failed from corrosion, others are often close behind. Ask your plumber about repiping. We handle the drying and repairs."
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "What if a city water main break floods my home?",
+     "faq": true
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Take photos, report it to the city right away, and call us to start removing the water. Water from a main break comes in from outside, so it's cleaned and sanitized, not just dried."
       }
      ]
     },
@@ -8752,82 +8648,23 @@
      "type": "p",
      "segments": [
       {
-       "t": "Often not under a standard homeowners policy. Burst pipes usually are. "
-      },
-      {
-       "t": "See insurance claim help",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you serve businesses in Murray?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes, including "
-      },
-      {
-       "t": "offices, retail and apartment buildings",
-       "href": "/emergency-water-removal/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Can plaster walls in older Murray homes be dried?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Often, yes. Plaster and lath hold more water than drywall and dry slower, so they need longer, targeted drying. Saving original plaster is usually better than tearing it out, and we check it "
-      },
-      {
-       "t": "with moisture readings every day"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you handle condos and townhomes in Murray?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. In shared buildings near Fashion Place and along State Street, we trace water between units and document each one separately for owners and the HOA."
+       "t": "Often not under a standard homeowners policy. Burst pipes usually are."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Water Damage in Murray? Call 24/7"
+     "text": "Water Damage in Murray? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110. Our Midvale crew covers all of Murray. "
+       "t": "Day or night, from our base next door. See also "
       },
       {
-       "t": "See all areas",
-       "href": "/service-areas/"
+       "t": "water damage restoration in Midvale",
+       "href": "/"
       },
       {
        "t": "."
@@ -8835,87 +8672,36 @@
      ]
     }
    ],
-   "copy_words": 647,
-   "annotations": 15,
+   "copy_words": 587,
+   "annotations": 5,
    "body_links": [
     {
-     "anchor": "See flooded basement cleanup",
+     "anchor": "flood and basement flooding cleanup",
      "href": "/flood-damage-restoration/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "cleaned and sanitized during cleanup",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "burst pipe water damage",
-     "href": "/areas/murray/",
-     "method": "consolidation"
+     "anchor": "burst pipe and leak water damage",
+     "href": "/burst-pipe-water-damage/",
+     "method": "paste-2026-12"
     },
     {
      "anchor": "sewage cleanup",
      "href": "/sewage-cleanup/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Emergency water removal",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Flooded basement and window well cleanup",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Structural drying",
+     "anchor": "water damage drying",
      "href": "/structural-drying/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Mold remediation",
-     "href": "/mold-remediation/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Water damage repair",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "See insurance claim help",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "offices, retail and apartment buildings",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "See all areas",
-     "href": "/service-areas/",
-     "method": "consolidation"
+     "anchor": "water damage restoration in Midvale",
+     "href": "/",
+     "method": "paste-2026-12"
     }
    ],
-   "log": [
-    {
-     "type": "duplicate",
-     "href": "/areas/murray/burst-pipe-water-damage/",
-     "anchor": "Burst pipe cleanup in Murray"
-    },
-    {
-     "type": "duplicate",
-     "href": "/sewage-cleanup/",
-     "anchor": "Sewage cleanup"
-    },
-    {
-     "type": "duplicate",
-     "href": "/structural-drying/",
-     "anchor": "with moisture readings every day"
-    }
-   ],
+   "log": [],
    "lastmod": "2026-12-12"
   },
   {
