@@ -9677,8 +9677,8 @@
   {
    "tab": 38,
    "slug": "/areas/south-jordan/",
-   "seo_title": "Water Damage Restoration in South Jordan, UT | 24/7 Local Crew",
-   "meta_description": "Finished basement flooded, sump pump failed or a burst PEX line in South Jordan? Our Midvale crew is on call 24/7. Call (385) 488-1110.",
+   "seo_title": "Water Damage Restoration South Jordan, UT | Sump & Basements",
+   "meta_description": "Finished basement flooded, sump pump failed or a burst PEX line in South Jordan, UT? Our Midvale crew is on call 24/7. Call (385) 488-1110.",
    "schema": "Service (areaServed: South Jordan, UT) + FAQPage",
    "blocks": [
     {
@@ -9689,7 +9689,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Our Midvale crew handles water damage across South Jordan 24/7: flooded finished basements, sump pump failures, burst lines, upstairs laundry leaks, sewer backups and mold. Call (385) 488-1110."
+       "t": "A sump pump that quit under a finished basement, an upstairs washer that soaked the ceiling below, or a PEX fitting leaking inside a wall? Call (385) 488-1110. Our Midvale crew covers all of South Jordan 24/7, from Glenmoor to Daybreak."
       }
      ]
     },
@@ -9703,65 +9703,54 @@
      ]
     },
     {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Short drive from Midvale, on call 24/7"
+       }
+      ],
+      [
+       {
+        "t": "IICRC-certified technicians"
+       }
+      ],
+      [
+       {
+        "t": "Finished basements and two-story homes"
+       }
+      ],
+      [
+       {
+        "t": "Leak tracing without tearing out whole walls"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Water Damage Restoration in South Jordan: Newer Homes, Finished Spaces"
+    },
+    {
      "type": "p",
      "segments": [
       {
-       "t": "Quick answer: Much of South Jordan is newer construction, including Daybreak, with finished basements and upstairs laundry rooms. That means water damage usually hits finished spaces: carpet, drywall and cabinets. Homes near the Jordan River and along 1300 West can also see high groundwater in wet years."
+       "t": "Much of South Jordan is newer construction, including Daybreak, with finished basements and upstairs laundry rooms. Newer homes have fewer old-pipe failures, but a single leak can reach a lot of carpet, drywall and cabinets fast. Homes near the Jordan River and along 1300 West can also see higher groundwater after wet winters."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Fast Help From Midvale to South Jordan"
+     "text": "Sump Pits Under Finished Basements"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "South Jordan sits southwest of Midvale, across the Jordan River. We cover the whole city, from the older neighborhoods east of Bangerter Highway and along 1300 West to Daybreak, Oquirrh Lake and the newer areas to the west, in ZIP codes 84009 and 84095."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Water Problems We See in South Jordan Homes"
-    },
-    {
-     "type": "h3",
-     "text": "Finished basements and sump pumps",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Many South Jordan homes have sump pits under finished basements. When a pump fails during spring runoff or a heavy storm, water rises into carpet and drywall fast. See "
+       "t": "Many South Jordan homes have a sump pit under a finished basement. When the pump burns out, the float sticks or the power goes out during spring runoff or a heavy storm, water rises into the carpet and drywall within hours. Many pumps last about 7 to 10 years, so test yours each spring by pouring water into the pit, and add a battery backup and a high-water alarm. See "
       },
       {
-       "t": "flooded basement cleanup",
-       "href": "/areas/south-jordan/"
-      },
-      {
-       "t": " in South Jordan"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Groundwater near the Jordan River",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "South Jordan City notes that while most of the city is not prone to high groundwater, neighborhoods along 1300 West and close to the Jordan River can see high groundwater after wet winters. The city recommends checking "
-      },
-      {
-       "t": "sump pumps in those areas",
+       "t": "flood and basement flooding cleanup",
        "href": "/flood-damage-restoration/"
       },
       {
@@ -9770,52 +9759,18 @@
      ]
     },
     {
-     "type": "h3",
-     "text": "Upstairs laundry and appliance leaks",
-     "faq": false
-    },
-    {
      "type": "p",
      "segments": [
       {
-       "t": "Newer two-story homes often put the washer upstairs. A burst hose "
+       "t": "Basement bathroom ejector pump failed?",
+       "b": true
       },
       {
-       "t": "sends water through the floor",
-       "href": "/burst-pipe-water-damage/"
+       "t": " That overflow is sewage and needs full "
       },
       {
-       "t": " "
-      },
-      {
-       "t": "into the ceiling and walls below",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": " and"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Builder plumbing",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "PEX lines and fittings in newer homes can pull apart or "
-      },
-      {
-       "t": "leak at crimp fittings",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": ", often inside walls or ceilings where they are hard to see"
+       "t": "sewage cleanup",
+       "href": "/sewage-cleanup/"
       },
       {
        "t": "."
@@ -9824,153 +9779,45 @@
     },
     {
      "type": "h2",
-     "text": "South Jordan Water Risks by Season"
+     "text": "Upstairs Laundry and PEX Leaks"
     },
     {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "Season"
-        }
-       ],
-       [
-        {
-         "t": "What we see in South Jordan"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Dec to Feb"
-        }
-       ],
-       [
-        {
-         "t": "Frozen sprinkler lines, hose bibs and garage pipes"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Mar to Jun"
-        }
-       ],
-       [
-        {
-         "t": "Groundwater near the river, sump pump overload"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Jul to Sep"
-        }
-       ],
-       [
-        {
-         "t": "Thunderstorms, flooded window wells"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "All year"
-        }
-       ],
-       [
-        {
-         "t": "Upstairs laundry leaks, water heaters, PEX fitting leaks"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
-    },
-    {
-     "type": "h2",
-     "text": "Water Damage Services in South Jordan"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Emergency water removal",
-        "href": "/emergency-water-removal/"
-       }
-      ],
-      [
-       {
-        "t": "Flooded basement cleanup"
-       },
-       {
-        "t": " in South Jordan"
-       }
-      ],
-      [
-       {
-        "t": "Burst pipe cleanup",
-        "href": "/burst-pipe-water-damage/"
-       }
-      ],
-      [
-       {
-        "t": "Appliance and laundry leaks"
-       }
-      ],
-      [
-       {
-        "t": "Structural drying",
-        "href": "/structural-drying/"
-       }
-      ],
-      [
-       {
-        "t": "Mold remediation",
-        "href": "/mold-remediation/"
-       }
-      ],
-      [
-       {
-        "t": "Water damage repair",
-        "href": "/water-damage-repair/"
-       }
-      ]
+     "type": "p",
+     "segments": [
+      {
+       "t": "Newer two-story homes often put the washer upstairs. A burst hose sends water through the floor into the ceiling and walls below. PEX lines and crimp fittings can pull apart or leak inside walls and ceilings where they're hard to see. We trace both with a thermal camera and dry both floors. See "
+      },
+      {
+       "t": "burst pipe and leak water damage",
+       "href": "/burst-pipe-water-damage/"
+      },
+      {
+       "t": "."
+      }
      ]
     },
     {
      "type": "h2",
-     "text": "Why South Jordan Homeowners Call Us"
+     "text": "Groundwater Near the River"
     },
     {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Close by in Midvale, on call 24/7"
-       }
-      ],
-      [
-       {
-        "t": "Finished basement drying that saves what can be saved"
-       }
-      ],
-      [
-       {
-        "t": "Leak tracing in newer homes without tearing out whole walls"
-       }
-      ],
-      [
-       {
-        "t": "One team from water removal to finished rooms"
-       }
-      ]
+     "type": "p",
+     "segments": [
+      {
+       "t": "Most of South Jordan isn't prone to high groundwater, but neighborhoods along 1300 West and close to the Jordan River can see it after wet winters. A working sump pump with a battery backup is the best protection there."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "South Jordan Areas We Serve"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "All of South Jordan, from Glenmoor and the older neighborhoods east of Bangerter Highway and along 1300 West to Daybreak, Oquirrh Lake and the newer areas to the west, in ZIP codes 84009 and 84095. Businesses too, including commercial buildings near the Jordan River Parkway."
+      }
      ]
     },
     {
@@ -9992,102 +9839,56 @@
     },
     {
      "type": "h3",
-     "text": "My sump pump failed and the basement flooded. What now?",
+     "text": "My sump pump failed. Can the finished basement be saved?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Stay out of the water if outlets are near it, unplug what you safely can, take photos and call. Sump water is treated as gray water and needs cleaning and drying."
+       "t": "Often the framing and much of the drywall can be, if we start fast. The carpet pad is usually replaced."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Is groundwater a problem in Daybreak?",
+     "text": "Are newer homes less likely to get water damage?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Most of South Jordan is not prone to high groundwater, but lower areas and homes near the Jordan River can see it in wet years. A working sump pump with battery backup is the best protection."
+       "t": "Not really, just different damage. Finished basements, upstairs laundry rooms and PEX fittings mean one leak can reach a lot of drywall and carpet."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Can a washer leak upstairs damage the ceiling below?",
+     "text": "Does insurance cover a sump pump overflow?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Yes. Water travels through the floor and shows up as stains or a sagging ceiling below. We dry both floors."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Does insurance cover sump pump failure?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "It depends on the policy. Many need a water "
-      },
-      {
-       "t": "backup or sump overflow add-on",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you serve Glenmoor and the older east-side neighborhoods?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. We cover Glenmoor, the neighborhoods along the Jordan River Parkway and 1300 West, and the newer areas like Daybreak to the west."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Are newer South Jordan homes less likely to have water damage?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Not really, just different damage. Newer homes have fewer old pipe failures, but finished basements, upstairs laundry rooms and PEX fittings mean a single leak can reach a lot of drywall and carpet fast."
+       "t": "Often only with a water backup or sump overflow add-on to the policy."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Water Damage in South Jordan? Call 24/7"
+     "text": "Water Damage in South Jordan? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110. Our Midvale crew covers all of South Jordan. "
+       "t": "The crew is on call 24/7. See also "
       },
       {
-       "t": "See all areas",
-       "href": "/service-areas/"
+       "t": "water damage restoration in Midvale",
+       "href": "/"
       },
       {
        "t": "."
@@ -10095,82 +9896,31 @@
      ]
     }
    ],
-   "copy_words": 670,
-   "annotations": 14,
+   "copy_words": 521,
+   "annotations": 4,
    "body_links": [
     {
-     "anchor": "flooded basement cleanup",
-     "href": "/areas/south-jordan/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "sump pumps in those areas",
+     "anchor": "flood and basement flooding cleanup",
      "href": "/flood-damage-restoration/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "sends water through the floor",
+     "anchor": "sewage cleanup",
+     "href": "/sewage-cleanup/",
+     "method": "paste-2026-12"
+    },
+    {
+     "anchor": "burst pipe and leak water damage",
      "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "into the ceiling and walls below",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "leak at crimp fittings",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Emergency water removal",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Burst pipe cleanup",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Structural drying",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Mold remediation",
-     "href": "/mold-remediation/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Water damage repair",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "backup or sump overflow add-on",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "See all areas",
-     "href": "/service-areas/",
-     "method": "consolidation"
+     "anchor": "water damage restoration in Midvale",
+     "href": "/",
+     "method": "paste-2026-12"
     }
    ],
-   "log": [
-    {
-     "type": "duplicate",
-     "href": "/areas/south-jordan/basement-flooding-cleanup/",
-     "anchor": "Flooded basement cleanup"
-    },
-    {
-     "type": "duplicate",
-     "href": "/appliance-leak-water-damage/",
-     "anchor": "Appliance and laundry leaks"
-    }
-   ],
+   "log": [],
    "lastmod": "2026-12-12"
   }
  ]
