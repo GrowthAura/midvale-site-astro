@@ -426,6 +426,7 @@ tr:last-child td { border-bottom: 0; }
   margin: 0 0 2em;
 }
 .card {
+  position: relative;
   display: flex;
   flex-direction: column;
   background: var(--paper);
@@ -469,6 +470,14 @@ tr:last-child td { border-bottom: 0; }
   text-wrap: balance;
 }
 .card-desc { display: block; margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.55; }
+/* Audit fix 2026-12-12: card title is the exact source anchor; stretched
+   overlay keeps the whole card clickable without wrapping the desc. */
+.card--link .card-title { text-decoration: none; }
+.card--link .card-title::after { content: ""; position: absolute; inset: 0; }
+.card--link:focus-within {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 34px rgba(8, 46, 43, 0.16);
+}
 
 /* ---------- hot services (area pages) ----------
    User-ordered "Hot Services in [City]" section after the article.

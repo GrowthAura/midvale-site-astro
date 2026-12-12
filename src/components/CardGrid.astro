@@ -35,18 +35,24 @@ const gridClass = 'card-grid' + (cards.length === 4 ? ' card-grid--four' : '');
         />
       ) : null;
       if (!buttonLabel) {
+        // Audit fix 2026-12-12: anchor text must be EXACTLY the paste/doc
+        // anchor (the card title). The whole card stays clickable via a
+        // stretched-link overlay on the title anchor; the description is
+        // plain text outside the link, as in the source list.
         return (
-          <a class="card" href={c.href}>
+          <article class="card card--link">
             {hero ? (
               <span class="card-img">{img}</span>
             ) : (
               <span class="card-img card-img--empty" aria-hidden="true" />
             )}
             <span class="card-body">
-              <span class="card-title">{c.title}</span>
+              <a class="card-title" href={c.href}>
+                {c.title}
+              </a>
               {c.desc && <span class="card-desc">{c.desc}</span>}
             </span>
-          </a>
+          </article>
         );
       }
       return (

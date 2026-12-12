@@ -1,4 +1,5 @@
 import pagesData from '../data/pages.json';
+import heroes from '../data/heroes.json';
 
 export const SITE = {
   brand: 'Water Damage Restoration Midvale',
@@ -132,12 +133,25 @@ export function faqPairs(page) {
   return pairs;
 }
 
+const BIZ_ID = `${SITE.base}/#business`;
+const SITE_ID = `${SITE.base}/#website`;
+
 function localBusiness(areaServed) {
   return {
     '@type': ['HomeAndConstructionBusiness', 'LocalBusiness'],
+    '@id': BIZ_ID,
     name: SITE.brand,
     telephone: '+1-385-488-1110',
     url: `${SITE.base}/`,
+    logo: `${SITE.base}/favicon.svg`,
+    image: `${SITE.base}/images/${heroes['/'].file}`,
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: '+1-385-488-1110',
+      contactType: 'customer service',
+      areaServed: 'US-UT',
+      availableLanguage: 'en',
+    },
     openingHoursSpecification: {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
@@ -232,67 +246,124 @@ export function jsonLd(page) {
   const areaCity = slug.startsWith('/areas/')
     ? CITY[slug.split('/').filter(Boolean)[1]]
     : null;
+  const hero = heroes[slug];
+  const heroUrl = hero ? `${SITE.base}/images/${hero.file}` : null;
+  const bizRef = { '@id': BIZ_ID };
 
-  if (isHome) {
-    const biz = localBusiness(AREA_CITIES);
-    biz.areaServed[0].postalCode = '84047';
-    graph.push(biz);
-    const faqs = faqPairs(page);
-    if (faqs.length) {
-      graph.push({
-        '@type': 'FAQPage',
-        mainEntity: faqs.map((f) => ({
-          '@type': 'Question',
-          name: f.q,
-          acceptedAnswer: { '@type': 'Answer', text: f.a },
-        })),
-      });
+  // Audit round 2026-12-12 ("schema har cheez set"): every page carries
+  // the full entity graph — WebSite + LocalBusiness (@id-linked, service
+  // area only, NO street address / fake pin) + WebPage + BreadcrumbList —
+  // plus the page-type node (Service/Article/AboutPage/ContactPage/
+  // CollectionPage), HowTo/DefinedTermSet where the doc names them, and
+  // FAQPage wherever the page has visible FAQs. Nothing invented: names,
+  // labels and dates come from the page data itself.
+  graph.push({
+    '@type': 'WebSite',
+    '@id': SITE_ID,
+    name: SITE.brand,
+    url: `${SITE.base}/`,
+    inLanguage: 'en-US',
+    publisher: bizRef,
+  });
+  const biz = localBusiness(AREA_CITIES);
+  biz.areaServed[0].postalCode = SITE.zip;
+  graph.push(biz);
+
+  // BreadcrumbList (not on home): Home > section > page.
+  let breadcrumb = null;
+  if (!isHome) {
+    const crumbs = [{ name: 'Home', item: `${SITE.base}/` }];
+    if (areaCity) {
+      crumbs.push({ name: 'Service Areas', item: `${SITE.base}/service-areas/` });
+      crumbs.push({ name: labelFor(page), item: canonical });
+    } else if (isBlog) {
+      crumbs.push({ name: page.seo_title, item: canonical });
+    } else {
+      crumbs.push({ name: labelFor(page), item: canonical });
     }
-    return { '@context': 'https://schema.org', '@graph': graph };
+    breadcrumb = {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonical}#breadcrumb`,
+      itemListElement: crumbs.map((c, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: c.name,
+        item: c.item,
+      })),
+    };
   }
+
+  const webPage = {
+    '@type': 'WebPage',
+    '@id': `${canonical}#webpage`,
+    url: canonical,
+    name: page.seo_title,
+    description: page.meta_description,
+    inLanguage: 'en-US',
+    isPartOf: { '@id': SITE_ID },
+    about: bizRef,
+    ...(heroUrl ? { primaryImageOfPage: { '@type': 'ImageObject', url: heroUrl } } : {}),
+    ...(breadcrumb ? { breadcrumb: { '@id': `${canonical}#breadcrumb` } } : {}),
+    ...(page.lastmod ? { dateModified: page.lastmod } : {}),
+  };
+  graph.push(webPage);
+  if (breadcrumb) graph.push(breadcrumb);
 
   if (isBlog) {
     graph.push({
       '@type': 'Article',
+      '@id': `${canonical}#article`,
       headline: page.seo_title,
       description: page.meta_description,
-      author: { '@type': 'Organization', name: SITE.brand, url: `${SITE.base}/` },
-      publisher: { '@type': 'Organization', name: SITE.brand, url: `${SITE.base}/` },
-      mainEntityOfPage: canonical,
+      author: bizRef,
+      publisher: bizRef,
+      mainEntityOfPage: { '@id': `${canonical}#webpage` },
+      inLanguage: 'en-US',
+      ...(heroUrl ? { image: heroUrl } : {}),
+      ...(page.lastmod ? { dateModified: page.lastmod } : {}),
     });
   } else if (slug === '/about/') {
     graph.push({
       '@type': 'AboutPage',
+      '@id': `${canonical}#aboutpage`,
       name: page.seo_title,
       description: page.meta_description,
-      mainEntity: { '@type': 'Organization', name: SITE.brand, url: `${SITE.base}/` },
+      url: canonical,
+      isPartOf: { '@id': SITE_ID },
+      mainEntity: bizRef,
     });
   } else if (slug === '/contact/') {
-    graph.push(localBusiness(AREA_CITIES));
     graph.push({
       '@type': 'ContactPage',
+      '@id': `${canonical}#contactpage`,
       name: page.seo_title,
       description: page.meta_description,
-      mainEntityOfPage: canonical,
+      url: canonical,
+      isPartOf: { '@id': SITE_ID },
+      mainEntity: bizRef,
     });
   } else if (slug === '/service-areas/') {
     graph.push({
       '@type': 'CollectionPage',
+      '@id': `${canonical}#collectionpage`,
       name: page.seo_title,
       description: page.meta_description,
-      mainEntityOfPage: canonical,
+      url: canonical,
+      isPartOf: { '@id': SITE_ID },
+      about: bizRef,
     });
-    graph.push(localBusiness(AREA_CITIES));
-  } else {
-    // Service / area-service page
+  } else if (!isHome) {
+    // Service / area page
     const served = areaCity ? [areaCity, ...AREA_CITIES.filter((c) => c !== areaCity)] : AREA_CITIES;
     graph.push({
       '@type': 'Service',
+      '@id': `${canonical}#service`,
       name: page.seo_title,
       description: page.meta_description,
-      provider: localBusiness(served),
+      provider: bizRef,
       areaServed: served.map((c) => ({ '@type': 'City', name: c, addressRegion: 'UT', addressCountry: 'US' })),
       url: canonical,
+      ...(heroUrl ? { image: heroUrl } : {}),
     });
   }
 
@@ -303,6 +374,7 @@ export function jsonLd(page) {
     if (how) {
       graph.push({
         '@type': 'HowTo',
+        '@id': `${canonical}#howto`,
         name: how.name,
         step: how.steps.map((s) => ({ '@type': 'HowToStep', text: s })),
       });
@@ -313,19 +385,20 @@ export function jsonLd(page) {
     const dts = definedTermSet(page);
     if (dts) graph.push(dts);
   }
-  // FAQPage wherever the doc Schema row asks for it and the page has FAQs
-  if (page.schema.includes('FAQPage')) {
-    const faqs = faqPairs(page);
-    if (faqs.length) {
-      graph.push({
-        '@type': 'FAQPage',
-        mainEntity: faqs.map((f) => ({
-          '@type': 'Question',
-          name: f.q,
-          acceptedAnswer: { '@type': 'Answer', text: f.a },
-        })),
-      });
-    }
+  // FAQPage wherever the page has visible FAQs (visible == schema,
+  // extracted from the same blocks that render).
+  const faqs = faqPairs(page);
+  if (faqs.length) {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': `${canonical}#faq`,
+      isPartOf: { '@id': SITE_ID },
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    });
   }
   return { '@context': 'https://schema.org', '@graph': graph };
 }
