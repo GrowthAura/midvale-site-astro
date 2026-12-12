@@ -2447,19 +2447,19 @@
   {
    "tab": 9,
    "slug": "/sewage-cleanup/",
-   "seo_title": "Sewage Cleanup in Midvale, UT | Sewer Backup Help 24/7",
-   "meta_description": "Sewer backup or toilet overflow? Stay out of the water. We remove sewage, sanitize and dry your home safely. Midvale crew 24/7: (385) 488-1110.",
+   "seo_title": "Sewage Cleanup Midvale, UT | Sewer Backup Restoration 24/7",
+   "meta_description": "Sewer backup or toilet overflow in Midvale, UT? Stay out of the water. We remove sewage, disinfect and dry your home safely. Call (385) 488-1110, 24/7.",
    "schema": "Service (areaServed: Midvale, UT) + FAQPage",
    "blocks": [
     {
      "type": "h1",
-     "text": "Sewage Cleanup in Midvale for Homes and Businesses"
+     "text": "Sewage and Sewer Backup Cleanup in Midvale, UT"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Sewage is Category 3 black water. It carries bacteria and viruses that make people sick. Our Midvale crew wears full protective gear, removes the sewage and everything it soaked, sanitizes every surface, and dries the area so it is safe to use again. Call (385) 488-1110."
+       "t": "Sewage coming up through a basement floor drain, a toilet or a shower? Keep everyone away from it and call (385) 488-1110. We wear full protective gear, remove the sewage and everything it soaked, disinfect every surface, and dry the area so it's safe to use again."
       }
      ]
     },
@@ -2473,241 +2473,163 @@
      ]
     },
     {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Quick answer: Do not clean sewage yourself. Keep everyone out of the area, stop using water in the house, and call for professional cleanup. Carpet, pad and drywall touched by sewage must be removed; hard surfaces can be cleaned and disinfected."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Sewage in the House? Stay Out and Do This"
-    },
-    {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Keep people and pets out of the affected area."
+        "t": "Answered 24/7, holidays included"
        }
       ],
       [
        {
-        "t": "Stop using water: no flushing, showers, laundry or dishwasher. Every drain adds to the backup."
+        "t": "IICRC-certified technicians"
        }
       ],
       [
        {
-        "t": "Turn off the HVAC if the furnace or return vents are near the sewage."
+        "t": "Containment and HEPA air scrubbers"
        }
       ],
       [
        {
-        "t": "Do not touch sewage or soaked items with bare hands."
-       }
-      ],
-      [
-       {
-        "t": "Take photos from a safe distance and call (385) 488-1110."
+        "t": "Photos and a written scope for your claim"
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Why Sewage Is Handled Differently in Utah"
+     "text": "Sewer Backup Restoration in Midvale: Why You Shouldn't Clean It Yourself"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "The IICRC S500 standard classifies sewage as Category 3 water, the most contaminated level. Category 3 rules mean porous materials are removed, not dried and kept. Disposal of contaminated material follows Utah rules."
+       "t": "Sewage is Category 3 black water, the most contaminated kind. It carries bacteria and viruses that make people sick. Carpet, pad and drywall it touched have to be removed, and hard surfaces have to be cleaned and disinfected. A mop and a fan spread the problem instead of fixing it."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Our Sewage Cleanup Steps in Midvale"
+     "text": "Sewage in the House? Do This Now"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Contain the area with plastic barriers to keep contamination from spreading."
-       }
-      ],
-      [
-       {
-        "t": "Protect the crew with gloves, boots, suits and respirators."
-       }
-      ],
-      [
-       {
-        "t": "Extract the sewage and solids."
-       }
-      ],
-      [
-       {
-        "t": "Remove porous materials: carpet, pad, the lower part of drywall, insulation and soaked items."
-       }
-      ],
-      [
-       {
-        "t": "Clean and disinfect floors, framing and surfaces with antimicrobial products."
-       }
-      ],
-      [
-       {
-        "t": "Clean the air with HEPA air scrubbers."
-       }
-      ],
-      [
-       {
-        "t": "Dry the structure",
-        "href": "/structural-drying/"
+        "t": "Keep people and pets out",
+        "b": true
        },
        {
-        "t": " and check readings until dry."
+        "t": " of the affected area."
        }
       ],
       [
        {
-        "t": "Rebuild what was removed",
-        "href": "/water-damage-repair/"
+        "t": "Stop using water.",
+        "b": true
        },
        {
-        "t": "."
+        "t": " No flushing, showers, laundry or dishwasher. Every drain adds to the backup."
+       }
+      ],
+      [
+       {
+        "t": "Turn off the HVAC",
+        "b": true
+       },
+       {
+        "t": " if the furnace or return vents are near the sewage."
+       }
+      ],
+      [
+       {
+        "t": "Don't touch",
+        "b": true
+       },
+       {
+        "t": " sewage or soaked items with bare hands."
+       }
+      ],
+      [
+       {
+        "t": "Take photos",
+        "b": true
+       },
+       {
+        "t": " from a safe distance and call (385) 488-1110."
        }
       ]
      ]
     },
     {
-     "type": "h2",
-     "text": "What Must Be Thrown Away After a Sewage Backup"
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "Material"
-        }
-       ],
-       [
-        {
-         "t": "Can it be saved after sewage?"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Carpet and pad"
-        }
-       ],
-       [
-        {
-         "t": "No"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Drywall and insulation touched by sewage"
-        }
-       ],
-       [
-        {
-         "t": "No, removed above the wet line"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Upholstered furniture, mattresses"
-        }
-       ],
-       [
-        {
-         "t": "Usually no"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Concrete, tile, sealed hard floors"
-        }
-       ],
-       [
-        {
-         "t": "Yes, after cleaning and disinfecting"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Wood framing"
-        }
-       ],
-       [
-        {
-         "t": "Usually yes, after cleaning, disinfecting and drying"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Metal, glass, hard plastic items"
-        }
-       ],
-       [
-        {
-         "t": "Yes, after cleaning"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
+     "type": "p",
+     "segments": [
+      {
+       "t": "If several neighbors back up at the same time, the blockage is likely in the city main. Call your sewer provider right away too."
+      }
+     ]
     },
     {
      "type": "h2",
-     "text": "Why Sewer Backups Happen in Midvale Homes"
+     "text": "Why Sewer Lines Back Up in Midvale Homes"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Tree roots growing into older clay sewer laterals, common in mid-century homes"
+        "t": "Tree roots",
+        "b": true
+       },
+       {
+        "t": " growing into older clay sewer laterals, common in mid-century homes"
        }
       ],
       [
        {
-        "t": "Grease and wipes clogging the line"
+        "t": "Grease and wipes",
+        "b": true
+       },
+       {
+        "t": " clogging the line"
        }
       ],
       [
        {
-        "t": "Heavy storms overloading city sewer mains"
+        "t": "Heavy storms",
+        "b": true
+       },
+       {
+        "t": " overloading the city sewer mains"
        }
       ],
       [
        {
-        "t": "Collapsed or sagging pipe between your home and the street"
+        "t": "A collapsed or sagging pipe",
+        "b": true
+       },
+       {
+        "t": " between your home and the street"
        }
       ],
       [
        {
-        "t": "Basement floor drains as the lowest exit point, so backups show up there first",
-        "href": "/flood-damage-restoration/"
+        "t": "Basement floor drains,",
+        "b": true
+       },
+       {
+        "t": " the lowest exit in the house, so backups show up there first"
+       }
+      ],
+      [
+       {
+        "t": "A failed sewage ejector pump",
+        "b": true
+       },
+       {
+        "t": " under a basement bathroom or laundry"
        }
       ]
      ]
@@ -2724,53 +2646,215 @@
      "type": "p",
      "segments": [
       {
-       "t": "Is it your line or the city's? In most Salt Lake County cities, the homeowner is responsible for the sewer lateral from the house to about the property line, and the city or sewer district owns the main in the street. If several neighbors back up at once, the blockage is likely in the main: call your sewer provider right away, and keep photos for any claim."
+       "t": "Is it your line or the city's?",
+       "b": true
+      },
+      {
+       "t": " In most Salt Lake County cities, the homeowner is responsible for the sewer lateral from the house to about the property line, and the city or sewer district owns the main in the street."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Why Midvale Homeowners Call Us for Sewage Cleanup"
+     "text": "How We Clean Up Sewage"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Full protective gear and containment on every sewage job"
+        "t": "Contain the area",
+        "b": true
+       },
+       {
+        "t": " with plastic barriers so contamination doesn't spread."
        }
       ],
       [
        {
-        "t": "We remove what is unsafe and save what can be disinfected"
+        "t": "Protect the crew",
+        "b": true
+       },
+       {
+        "t": " with gloves, boots, suits and respirators."
        }
       ],
       [
        {
-        "t": "HEPA air scrubbers so the smell and contamination do not spread"
+        "t": "Extract the sewage",
+        "b": true
+       },
+       {
+        "t": " and solids."
        }
       ],
       [
        {
-        "t": "One team for cleanup, drying and rebuild"
+        "t": "Remove porous materials:",
+        "b": true
+       },
+       {
+        "t": " carpet, pad, the lower part of the drywall, insulation and soaked items."
+       }
+      ],
+      [
+       {
+        "t": "Clean and disinfect",
+        "b": true
+       },
+       {
+        "t": " floors, framing and surfaces with antimicrobial products."
+       }
+      ],
+      [
+       {
+        "t": "Clean the air",
+        "b": true
+       },
+       {
+        "t": " with HEPA air scrubbers."
+       }
+      ],
+      [
+       {
+        "t": "Dry the structure",
+        "b": true
+       },
+       {
+        "t": " and check readings until it's dry."
+       }
+      ],
+      [
+       {
+        "t": "Rebuild",
+        "b": true
+       },
+       {
+        "t": " what was removed."
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Sewage Backup Cleanup FAQs"
+     "text": "What Has to Go After a Sewage Backup"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Removed:",
+       "b": true
+      }
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Carpet and pad"
+       }
+      ],
+      [
+       {
+        "t": "Drywall and insulation touched by sewage, cut above the wet line"
+       }
+      ],
+      [
+       {
+        "t": "Upholstered furniture and mattresses, in most cases"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Cleaned and kept:",
+       "b": true
+      }
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Concrete, tile and sealed hard floors, after disinfecting"
+       }
+      ],
+      [
+       {
+        "t": "Wood framing, after cleaning, disinfecting and drying"
+       }
+      ],
+      [
+       {
+        "t": "Metal, glass and hard plastic items"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Warning Signs Before a Backup"
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Slow drains in several fixtures at once"
+       }
+      ],
+      [
+       {
+        "t": "Gurgling toilets"
+       }
+      ],
+      [
+       {
+        "t": "Water rising in the basement floor drain"
+       }
+      ],
+      [
+       {
+        "t": "Sewer smells in the basement"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "If you notice these, stop using water and call a plumber before it overflows."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Sewage Cleanup FAQs"
     },
     {
      "type": "h3",
-     "text": "Is sewage backup dangerous to breathe?",
+     "text": "Is a toilet overflow sewage?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Sewage gives off gases and can spread bacteria in the air. Keep the area closed off and ventilate only once cleanup starts."
+       "t": "If it has waste in it, yes. Clean water from a running tank is usually clean or gray water. See "
+      },
+      {
+       "t": "water damage categories",
+       "href": "/blog/water-damage-categories-classes/"
+      },
+      {
+       "t": "."
       }
      ]
     },
@@ -2783,47 +2867,33 @@
      "type": "p",
      "segments": [
       {
-       "t": "No. Carpet and pad soaked with sewage must be removed and disposed of."
+       "t": "No. Carpet and pad soaked with sewage have to be removed."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Is a toilet overflow sewage?",
+     "text": "My basement bathroom ejector pump failed. Is that sewage?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "A toilet overflow with waste is Category 3. Clean water from a running tank is usually Category 1 or 2. "
-      },
-      {
-       "t": "See water categories explained",
-       "href": "/blog/water-damage-categories-classes/"
-      },
-      {
-       "t": "."
+       "t": "Yes. An ejector pump lifts waste from a basement bathroom up to the main sewer line, so its overflow is black water and needs full sewage cleanup."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Does insurance cover sewer backup?",
+     "text": "Can I stay in the house?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Often only with a sewer backup rider added to the homeowners policy. "
-      },
-      {
-       "t": "Check yours",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
+       "t": "Usually in the clean areas, if the affected room is sealed off and you avoid using water. Children, older adults and anyone with a weak immune system should stay away until cleanup is done."
       }
      ]
     },
@@ -2842,192 +2912,37 @@
     },
     {
      "type": "h3",
-     "text": "What is a backwater valve?",
+     "text": "Does insurance cover a sewer backup?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "A one-way valve on your sewer line that lets waste flow out but closes when sewage tries to flow back in. A plumber can add one to homes that have backed up before."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Can I stay in the house after a sewage backup?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "You can usually stay in clean areas if the affected room is sealed off and you avoid using water. Children, older adults and anyone with a weak immune system should stay away until cleanup is done."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "What are the warning signs of a coming sewer backup?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Slow drains in several fixtures, gurgling toilets, water rising in the basement floor drain and sewer smells. Stop using water and call a plumber before it overflows."
+       "t": "Often only with a sewer backup rider added to the homeowners policy. Check yours."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Sewage Backup in Midvale? Call 24/7"
+     "text": "Sewage Backup Right Now? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Stay out of the water and call (385) 488-1110. Our Midvale crew handles sewage cleanup 24/7."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Related: "
-      },
-      {
-       "t": "mold remediation",
-       "href": "/mold-remediation/"
-      },
-      {
-       "t": " \u00b7 "
-      },
-      {
-       "t": "flood damage restoration",
-       "href": "/flood-damage-restoration/"
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Serving Midvale and nearby: all of Midvale (84047), including Union, Fort Union, East Midvale, Bingham Junction and the Main Street area, plus "
-      },
-      {
-       "t": "Murray",
-       "href": "/areas/murray/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Sandy",
-       "href": "/areas/sandy/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Cottonwood Heights",
-       "href": "/areas/cottonwood-heights/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "West Jordan",
-       "href": "/areas/west-jordan/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Taylorsville",
-       "href": "/areas/taylorsville/"
-      },
-      {
-       "t": " and "
-      },
-      {
-       "t": "South Jordan",
-       "href": "/areas/south-jordan/"
-      },
-      {
-       "t": "."
+       "t": "Stay out of the water and call. The crew handles sewage cleanup 24/7."
       }
      ]
     }
    ],
-   "copy_words": 836,
-   "annotations": 13,
+   "copy_words": 711,
+   "annotations": 1,
    "body_links": [
     {
-     "anchor": "Dry the structure",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Rebuild what was removed",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Basement floor drains as the lowest exit point, so backups show up there first",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "See water categories explained",
+     "anchor": "water damage categories",
      "href": "/blog/water-damage-categories-classes/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Check yours",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "mold remediation",
-     "href": "/mold-remediation/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "flood damage restoration",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Murray",
-     "href": "/areas/murray/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sandy",
-     "href": "/areas/sandy/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Cottonwood Heights",
-     "href": "/areas/cottonwood-heights/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "West Jordan",
-     "href": "/areas/west-jordan/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Taylorsville",
-     "href": "/areas/taylorsville/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "South Jordan",
-     "href": "/areas/south-jordan/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     }
    ],
    "log": [],
