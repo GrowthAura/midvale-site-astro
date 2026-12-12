@@ -3830,19 +3830,19 @@
   {
    "tab": 17,
    "slug": "/water-damage-repair/",
-   "seo_title": "Water Damage Repair in Midvale, UT | Drywall, Floors & Rebuild",
-   "meta_description": "After the drying is done, we rebuild: drywall, texture, paint, flooring, cabinets and trim, matched to your home. Midvale, call (385) 488-1110.",
+   "seo_title": "Water Damage Repair Midvale, UT | Rebuild & Insurance Help",
+   "meta_description": "After the drying, we rebuild drywall, floors and cabinets in Midvale, UT, and document your claim for the adjuster. Call (385) 488-1110.",
    "schema": "Service (areaServed: Midvale, UT) + FAQPage",
    "blocks": [
     {
      "type": "h1",
-     "text": "Water Damage Repair and Rebuild in Midvale"
+     "text": "Water Damage Repair and Insurance Claim Help in Midvale, UT"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Once your home is dry, our Midvale crew puts it back together: new drywall, matched texture and paint, flooring, baseboards, cabinets and trim. The same team that dried your home rebuilds it, so nothing gets lost between companies. Call (385) 488-1110."
+       "t": "Your home is dry, but there are holes in the walls, missing baseboards and floors to replace, and an insurance claim to get through? Call (385) 488-1110. The same team that dried your home rebuilds it, and we document everything your adjuster needs along the way."
       }
      ]
     },
@@ -3856,10 +3856,131 @@
      ]
     },
     {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "One team from drying to final paint"
+       }
+      ],
+      [
+       {
+        "t": "IICRC-certified technicians"
+       }
+      ],
+      [
+       {
+        "t": "Texture and paint matched to your home"
+       }
+      ],
+      [
+       {
+        "t": "Photos, moisture maps and a line-by-line scope"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Water Damage Repair in Midvale: Rebuild Only on Dry Materials"
+    },
+    {
      "type": "p",
      "segments": [
       {
-       "t": "Quick answer: Repairs should start only after moisture readings prove the structure is dry. Closing up a wall or laying new flooring over damp materials traps water inside and leads to mold, warping and repeat repairs."
+       "t": "Repairs should start only after moisture readings prove the structure is dry. Closing up a wall or laying new flooring over damp materials traps water inside and leads to mold, warping and doing the job twice. That's why we verify dry first, then rebuild."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "What We Repair"
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Walls:",
+        "b": true
+       },
+       {
+        "t": " drywall, insulation and vapor barriers replaced, then taped, mudded and textured"
+       }
+      ],
+      [
+       {
+        "t": "Ceilings:",
+        "b": true
+       },
+       {
+        "t": " new drywall, matched texture, stain-blocking primer and paint"
+       }
+      ],
+      [
+       {
+        "t": "Floors:",
+        "b": true
+       },
+       {
+        "t": " carpet and pad, laminate, vinyl plank, tile, and hardwood repair or refinishing"
+       }
+      ],
+      [
+       {
+        "t": "Trim and doors:",
+        "b": true
+       },
+       {
+        "t": " baseboards, door casing and swollen doors"
+       }
+      ],
+      [
+       {
+        "t": "Cabinets:",
+        "b": true
+       },
+       {
+        "t": " swollen bases and toe kicks replaced, countertops lifted and reset"
+       }
+      ],
+      [
+       {
+        "t": "Basements:",
+        "b": true
+       },
+       {
+        "t": " finished basements rebuilt after flooding"
+       }
+      ],
+      [
+       {
+        "t": "Subfloor and framing:",
+        "b": true
+       },
+       {
+        "t": " soft or rotted wood cut out and replaced"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Matching Older Midvale Homes"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Much of Midvale was built between the 1970s and 1990s. We match the textures common in those homes, like orange peel and knockdown walls and textured ceilings, so a repair blends in. In homes built before about 1980, popcorn ceiling texture and old drywall compound are tested before anyone cuts them, because some contained asbestos."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "If your flooring is no longer made, the options include borrowing boards from a closet, adding a transition strip, or replacing a whole connected area so it looks even. We go over the choices with you and your adjuster."
       }
      ]
     },
@@ -3872,248 +3993,276 @@
      "items": [
       [
        {
-        "t": "Dry and verify: every wet "
+        "t": "Dry and verify:",
+        "b": true
        },
        {
-        "t": "material reaches its dry standard",
-        "href": "/structural-drying/"
+        "t": " every wet material reaches its dry standard."
+       }
+      ],
+      [
+       {
+        "t": "Scope the repairs:",
+        "b": true
        },
        {
-        "t": "."
+        "t": " we measure and list everything that needs replacing."
        }
       ],
       [
        {
-        "t": "Scope the repairs: we measure and list every item that needs to be replaced."
+        "t": "Rebuild:",
+        "b": true
+       },
+       {
+        "t": " insulation, drywall, texture, primer and paint."
        }
       ],
       [
        {
-        "t": "Rebuild: insulation, drywall, texture, primer and paint."
+        "t": "Finish:",
+        "b": true
+       },
+       {
+        "t": " flooring, baseboards, trim, cabinets and fixtures."
        }
       ],
       [
        {
-        "t": "Finish: flooring, baseboards, trim, cabinets and fixtures."
-       }
-      ],
-      [
+        "t": "Walk through it with you,",
+        "b": true
+       },
        {
-        "t": "Walk-through: we check the work with you room by room."
+        "t": " room by room."
        }
       ]
      ]
-    },
-    {
-     "type": "h2",
-     "text": "What We Repair After Water Damage"
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "Area"
-        }
-       ],
-       [
-        {
-         "t": "What we do"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Walls"
-        }
-       ],
-       [
-        {
-         "t": "Replace drywall, insulation and vapor barriers; tape, mud and texture"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Ceilings"
-        }
-       ],
-       [
-        {
-         "t": "New drywall, matched texture, stain-blocking primer and paint"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Floors"
-        }
-       ],
-       [
-        {
-         "t": "Carpet and pad, laminate, vinyl plank, tile, and "
-        },
-        {
-         "t": "hardwood repair or refinish",
-         "href": "/structural-drying/"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Trim and doors"
-        }
-       ],
-       [
-        {
-         "t": "Baseboards, door casing and swollen doors"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Cabinets"
-        }
-       ],
-       [
-        {
-         "t": "Replace swollen cabinet bases and toe kicks, reset countertops"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Basements"
-        }
-       ],
-       [
-        {
-         "t": "Rebuild finished basements after flooding",
-         "href": "/flood-damage-restoration/"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
-    },
-    {
-     "type": "h2",
-     "text": "Matching Older Midvale Homes"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Much of Midvale was built between 1970 and 1999. We match the textures used in those homes, like orange peel and knockdown walls and textured ceilings, so a repair blends in. In homes built before about 1980, we test popcorn ceiling texture and old drywall compound before cutting, because some contained asbestos."
+       "t": "A single room often takes 3 to 7 days after drying. A finished basement or several rooms can take a few weeks. Electrical, plumbing or structural work may need a Midvale City permit, and we'll tell you before we start."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Why One Team From Cleanup to Rebuild Matters"
+     "text": "Water Damage Insurance: What's Usually Covered in Utah"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "This is general information, not insurance or legal advice. Your policy wording decides what's covered, so ask your agent about yours."
+      }
+     ]
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "No gaps between companies: the crew that dried your home knows exactly what was removed and why"
-       }
-      ],
-      [
-       {
-        "t": "One scope for your adjuster, written from the "
+        "t": "Burst or frozen pipe:",
+        "b": true
        },
        {
-        "t": "same moisture maps and photos",
-        "href": "/water-damage-repair/"
+        "t": " usually covered, but it may be denied if the home was left unheated"
        }
       ],
       [
        {
-        "t": "Fewer days with an open wall in your home"
+        "t": "Water heater tank failure:",
+        "b": true
+       },
+       {
+        "t": " the damage is usually covered, the heater itself often isn't"
        }
       ],
       [
        {
-        "t": "One phone number from the first call to the final walk-through"
+        "t": "Appliance hose or line burst:",
+        "b": true
+       },
+       {
+        "t": " usually covered when it's sudden"
+       }
+      ],
+      [
+       {
+        "t": "Ice dam leak into the home:",
+        "b": true
+       },
+       {
+        "t": " often covered, though removing the ice and fixing worn roofing may not be"
+       }
+      ],
+      [
+       {
+        "t": "Slow leak over weeks or months:",
+        "b": true
+       },
+       {
+        "t": " often not covered, because it's seen as maintenance"
+       }
+      ],
+      [
+       {
+        "t": "Outside flood water or groundwater:",
+        "b": true
+       },
+       {
+        "t": " usually not covered without separate flood insurance"
+       }
+      ],
+      [
+       {
+        "t": "Sewer or drain backup:",
+        "b": true
+       },
+       {
+        "t": " only with a sewer backup rider"
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "What Affects How Long Repairs Take"
+     "text": "Your First Steps for a Strong Claim"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Drying comes first: repairs start only after readings confirm dry"
+        "t": "Stop the water",
+        "b": true
+       },
+       {
+        "t": " and make the area safe."
        }
       ],
       [
        {
-        "t": "Materials: matching flooring, cabinets or special trim may need to be ordered"
+        "t": "Take photos and video",
+        "b": true
+       },
+       {
+        "t": " of every wet room, the source and damaged items before cleanup."
        }
       ],
       [
        {
-        "t": "Texture and paint: each coat needs time to dry"
+        "t": "Open a claim",
+        "b": true
+       },
+       {
+        "t": " with your insurer and write down the claim number."
        }
       ],
       [
        {
-        "t": "Permits: electrical, plumbing or structural work may need a Midvale City permit"
+        "t": "Start drying right away.",
+        "b": true
+       },
+       {
+        "t": " Your policy expects you to prevent further damage, so waiting for the adjuster before drying can hurt your claim."
        }
       ],
       [
        {
-        "t": "Insurance approval of the repair scope"
+        "t": "Keep damaged items,",
+        "b": true
+       },
+       {
+        "t": " or photograph and list them, until the adjuster says you can throw them out."
+       }
+      ],
+      [
+       {
+        "t": "Save receipts",
+        "b": true
+       },
+       {
+        "t": " for hotel stays, meals or emergency purchases."
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Why Midvale Homeowners Call Us for Repairs"
+     "text": "How We Document Your Claim"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "We rebuild only on dry materials, proven with readings"
+        "t": "Photos of every affected area, before, during and after"
        }
       ],
       [
        {
-        "t": "Texture and paint matching for older homes"
+        "t": "The cause and water category, in writing"
        }
       ],
       [
        {
-        "t": "Clear written scope before work starts"
+        "t": "A moisture map from day one, plus daily drying logs"
        }
       ],
       [
        {
-        "t": "One team from water removal to final paint"
+        "t": "A list of removed materials and why each was removed"
+       }
+      ],
+      [
+       {
+        "t": "A line-by-line repair scope your adjuster can match to their estimate"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "We can meet your adjuster on site and walk through the moisture map. If the adjuster's estimate leaves out work the readings show is needed, our documentation helps you ask for a review. You choose who restores your home, not the insurance company."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Common Claim Mistakes to Avoid"
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Waiting to start drying until the adjuster visits"
+       }
+      ],
+      [
+       {
+        "t": "Throwing out damaged items before photographing and listing them"
+       }
+      ],
+      [
+       {
+        "t": "Painting over stains before the area is confirmed dry"
+       }
+      ],
+      [
+       {
+        "t": "Not asking for the reason in writing if part of the claim is denied"
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Water Damage Repair FAQs"
+     "text": "Repair and Insurance FAQs"
     },
     {
      "type": "h3",
@@ -4130,267 +4279,85 @@
     },
     {
      "type": "h3",
-     "text": "Can you match my wall and ceiling texture?",
+     "text": "Do I have to use the restoration company my insurer recommends?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Yes. We match common textures like orange peel, knockdown and smooth, and blend paint to the rest of the room."
+       "t": "No. Your insurer may suggest one, but the choice is yours."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "How long do repairs take after water damage?",
+     "text": "Can I stay home during repairs?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "A single room often takes 3 to 7 days after drying. A finished basement or several rooms can take a few weeks."
+       "t": "Most families do. We close off the work area and keep the dust down. Kitchen or bathroom repairs may mean planning around that room for a few days."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Will you work with my insurance adjuster?",
+     "text": "What if my claim is denied?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Yes. We share photos, moisture readings and a line-by-line repair scope with your adjuster."
+       "t": "Ask the insurer for the reason in writing and review your policy with your agent. You can also contact the Utah Insurance Department with questions about how a claim was handled."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Do I need a permit for water damage repairs in Midvale?",
+     "text": "What is a public adjuster?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Simple drywall and flooring work often does not. Electrical, plumbing or structural changes may need a Midvale City permit. We tell you before we start."
+       "t": "A public adjuster works for you, not the insurance company, and is usually paid a share of the settlement. If you hire one, check that they're registered with the Utah Insurance Department."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Can I stay in my home during repairs?",
+     "text": "Does my policy pay for a hotel if I have to leave?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Most families do. We close off the work area, keep dust down and keep walkways clear. Kitchen or bathroom repairs may mean planning around that room for a few days."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you replace the whole wall or just the damaged part?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Usually just the damaged part. We cut out the wet section, replace it and blend the texture and paint so the repair does not show."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "What if the subfloor or framing has rotted?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Soft, rotted wood is cut out and replaced with new lumber or subfloor sheathing, then the area is dried and sealed before flooring goes back down. Long, slow leaks under sinks, toilets and tubs are the usual cause."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Can you match flooring that is no longer made?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "We try to match it first. If that is not possible, options include borrowing boards from a closet, using a transition strip, or replacing a whole connected area so it looks uniform. We go over the choices with you and your adjuster."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you handle cabinets and countertops?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. Swollen cabinet bases and toe kicks are replaced, and countertops are lifted and reset when needed, so the kitchen or bathroom goes back to how it was."
+       "t": "Many policies include additional living expenses when a covered loss makes the home unlivable. Keep every receipt and ask your adjuster what yours allows."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Ready to Put Your Midvale Home Back Together?"
+     "text": "Ready to Put Your Home Back Together? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110. Our Midvale crew handles repairs after every kind of water damage."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Related: "
-      },
-      {
-       "t": "restoration process",
-       "href": "/"
-      },
-      {
-       "t": " \u00b7 "
-      },
-      {
-       "t": "ceiling water damage",
-       "href": "/burst-pipe-water-damage/"
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Serving Midvale and nearby: all of Midvale (84047), including Union, Fort Union, East Midvale, Bingham Junction and the Main Street area, plus "
-      },
-      {
-       "t": "Murray",
-       "href": "/areas/murray/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Sandy",
-       "href": "/areas/sandy/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Cottonwood Heights",
-       "href": "/areas/cottonwood-heights/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "West Jordan",
-       "href": "/areas/west-jordan/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Taylorsville",
-       "href": "/areas/taylorsville/"
-      },
-      {
-       "t": " and "
-      },
-      {
-       "t": "South Jordan",
-       "href": "/areas/south-jordan/"
-      },
-      {
-       "t": "."
+       "t": "From the first call to the final walk-through, one team handles it."
       }
      ]
     }
    ],
-   "copy_words": 825,
-   "annotations": 12,
-   "body_links": [
-    {
-     "anchor": "material reaches its dry standard",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "hardwood repair or refinish",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Rebuild finished basements after flooding",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "same moisture maps and photos",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "restoration process",
-     "href": "/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "ceiling water damage",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Murray",
-     "href": "/areas/murray/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sandy",
-     "href": "/areas/sandy/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Cottonwood Heights",
-     "href": "/areas/cottonwood-heights/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "West Jordan",
-     "href": "/areas/west-jordan/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Taylorsville",
-     "href": "/areas/taylorsville/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "South Jordan",
-     "href": "/areas/south-jordan/",
-     "method": "consolidation"
-    }
-   ],
+   "copy_words": 968,
+   "annotations": 0,
+   "body_links": [],
    "log": [],
    "lastmod": "2026-12-12"
   },
