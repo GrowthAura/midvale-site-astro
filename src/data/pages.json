@@ -8707,8 +8707,8 @@
   {
    "tab": 34,
    "slug": "/areas/sandy/",
-   "seo_title": "Water Damage Restoration in Sandy, UT | Storm & Basement Help 24/7",
-   "meta_description": "Storm water in your Sandy basement, a burst pipe or a flooded window well? Our crew is just north in Midvale, on call 24/7. Call (385) 488-1110.",
+   "seo_title": "Water Damage Restoration Sandy, UT | Storm & Window Wells",
+   "meta_description": "Storm water in your Sandy basement, a flooded window well or a burst pipe? Our crew is just north in Midvale, on call 24/7. Call (385) 488-1110.",
    "schema": "Service (areaServed: Sandy, UT) + FAQPage",
    "blocks": [
     {
@@ -8719,7 +8719,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Our Midvale crew handles water damage across Sandy 24/7: storm water in basements, flooded window wells, burst pipes, sewage backups and mold. We remove the water, dry your home with daily readings and rebuild what was damaged. Call (385) 488-1110."
+       "t": "Storm water coming in around a basement window, a finished basement soaked after a cloudburst, or a pipe that burst on a cold bench night? Call (385) 488-1110. Our Midvale crew covers all of Sandy 24/7: we pump it out, sanitize what outside water touched, dry with daily readings and rebuild."
       }
      ]
     },
@@ -8733,268 +8733,136 @@
      ]
     },
     {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Quick answer: Many Sandy homes have deep, finished basements with window wells, and the city sits below Little Cottonwood Canyon. Heavy summer storms can overwhelm storm drains in minutes, filling window wells and sending water into basements. Winter freezes add burst pipes to the list."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Fast Help From Midvale to Sandy"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Sandy borders Midvale to the south, so our crew reaches Sandy neighborhoods quickly, from the bench homes near Dimple Dell Regional Park to the areas around South Towne, State Street and 1300 East. We cover ZIP codes 84070, 84092, 84093 and 84094."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Water Problems We See in Sandy Homes"
-    },
-    {
-     "type": "h3",
-     "text": "Monsoon storms and overloaded storm drains",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Sandy has seen powerful summer storms that city leaders described as 50- to 100-year rain events. Streets turned into rivers, manhole covers popped, window wells filled and water poured into basements. Storm water is treated as contaminated, so we clean and sanitize before drying. "
-      },
-      {
-       "t": "See flood damage restoration",
-       "href": "/flood-damage-restoration/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Window wells in finished basements",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "When a window well fills faster than its drain can empty it, water pours in around the basement window. In a finished basement, that soaks carpet, pad and the bottom of the drywall. "
-      },
-      {
-       "t": "See window well flooding",
-       "href": "/flood-damage-restoration/"
-      },
-      {
-       "t": " and "
-      },
-      {
-       "t": "flooded basement cleanup in Sandy",
-       "href": "/areas/sandy/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Spring runoff",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Big snow years bring heavy runoff from the canyons. Sandy declared a flood-risk emergency in the record snow year of 2023, and saturated ground "
-      },
-      {
-       "t": "pushed water into basements",
-       "href": "/flood-damage-restoration/"
-      },
-      {
-       "t": " across the area"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Winter burst pipes",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Bench homes catch cold winds, and pipes on exterior walls freeze. See "
-      },
-      {
-       "t": "burst pipe water damage",
-       "href": "/areas/sandy/"
-      },
-      {
-       "t": " in Sandy"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Sandy Water Risks by Season"
-    },
-    {
-     "type": "table",
-     "rows": [
+     "type": "ul",
+     "items": [
       [
-       [
-        {
-         "t": "Season"
-        }
-       ],
-       [
-        {
-         "t": "What we see in Sandy"
-        }
-       ]
+       {
+        "t": "Just north in Midvale, on call 24/7"
+       }
       ],
       [
-       [
-        {
-         "t": "Dec to Feb"
-        }
-       ],
-       [
-        {
-         "t": "Frozen pipes, ice dams on bench homes"
-        }
-       ]
+       {
+        "t": "IICRC-certified technicians"
+       }
       ],
       [
-       [
-        {
-         "t": "Mar to Jun"
-        }
-       ],
-       [
-        {
-         "t": "Snowmelt runoff and basement seepage"
-        }
-       ]
+       {
+        "t": "Finished basements and window wells"
+       }
       ],
       [
-       [
-        {
-         "t": "Jul to Sep"
-        }
-       ],
-       [
-        {
-         "t": "Monsoon storms, flooded window wells and streets"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "All year"
-        }
-       ],
-       [
-        {
-         "t": "Water heater and appliance leaks in finished basements"
-        }
-       ]
+       {
+        "t": "Pumps for deep water"
+       }
       ]
-     ],
-     "has_header": true
+     ]
     },
     {
      "type": "h2",
-     "text": "Water Damage Services in Sandy"
+     "text": "Water Damage Restoration in Sandy: Deep Basements Below the Canyons"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Many Sandy homes have deep, finished basements with window wells, and the city sits below Little Cottonwood Canyon. That mix means two seasons of risk: summer storms that overwhelm storm drains and fill window wells in minutes, and spring runoff that soaks the ground. Winter freezes add burst pipes on the bench."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Summer Storms and Window Wells"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "A heavy monsoon cloudburst can send more water down Sandy's streets than the storm drains can carry. Window wells fill faster than their drains can empty them, and water pours in around the basement window. In a finished basement, that soaks the carpet, the pad and the bottom of the drywall. Storm water is outside water, so it's cleaned and sanitized before drying. See "
+      },
+      {
+       "t": "flood and basement flooding cleanup",
+       "href": "/flood-damage-restoration/"
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Spring Runoff"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Big snow years bring heavy runoff from the canyons. Saturated ground pushes water through basement walls and the joint where the floor meets the wall, and it can keep seeping for days after the melt slows."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Winter Burst Pipes on the Bench"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Bench homes near Dimple Dell and the canyon mouth catch colder air and canyon winds. Wind pulls cold air through gaps around rim joists, crawl space vents and garage walls, and a pipe in that draft can freeze even when the rest of the house is warm. A pipe that bursts on the main floor often soaks the finished basement ceiling and carpet below. See "
+      },
+      {
+       "t": "burst pipe and leak water damage",
+       "href": "/burst-pipe-water-damage/"
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Protect Your Sandy Basement Before the Next Storm"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Emergency water removal",
-        "href": "/emergency-water-removal/"
+        "t": "Add clear, snow-rated covers to basement window wells"
        }
       ],
       [
        {
-        "t": "Flooded basement cleanup in Sandy"
+        "t": "Test each window well drain. A bucket of water should empty within minutes."
        }
       ],
       [
        {
-        "t": "Burst pipe cleanup in Sandy"
+        "t": "Keep the storm drain in front of your home clear of leaves and debris"
        }
       ],
       [
        {
-        "t": "Structural drying",
-        "href": "/structural-drying/"
+        "t": "Extend downspouts away from the foundation"
        }
       ],
       [
        {
-        "t": "Sewage cleanup",
-        "href": "/sewage-cleanup/"
-       }
-      ],
-      [
-       {
-        "t": "Mold remediation",
-        "href": "/mold-remediation/"
-       }
-      ],
-      [
-       {
-        "t": "Water damage repair",
-        "href": "/water-damage-repair/"
+        "t": "Add a battery backup to your sump pump"
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Why Sandy Homeowners Call Us"
+     "text": "Sandy Areas We Serve"
     },
     {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Right next door in Midvale, on call 24/7 through every storm"
-       }
-      ],
-      [
-       {
-        "t": "Finished basement experts: we save what can be saved and rebuild the rest"
-       }
-      ],
-      [
-       {
-        "t": "We treat storm water as outside water, cleaned and sanitized"
-       }
-      ],
-      [
-       {
-        "t": "One team from pump-out to finished walls"
-       }
-      ]
+     "type": "p",
+     "segments": [
+      {
+       "t": "All of Sandy, from the bench homes near Dimple Dell Regional Park to the areas around South Towne, State Street and 1300 East, in ZIP codes 84070, 84092, 84093 and 84094. We also cover nearby White City, Granite and Alta Vista, plus offices and retail around South Towne."
+      }
      ]
     },
     {
@@ -9010,20 +8878,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Sandy borders Midvale, so it is one of the areas we reach fastest. We send a crew as soon as you call, day or night."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Why did my Sandy basement flood in a summer storm?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Heavy storms can overwhelm storm drains and fill window wells in minutes. Water then pours in around basement windows or through the floor drain."
+       "t": "Sandy borders Midvale, so it's one of the areas we reach fastest. We send a crew as soon as you call, day or night."
       }
      ]
     },
@@ -9036,7 +8891,20 @@
      "type": "p",
      "segments": [
       {
-       "t": "Often the framing and much of the structure can be saved. Carpet pad and drywall touched by storm water are usually replaced."
+       "t": "Often the framing and much of the structure can be. Carpet pad and drywall touched by storm water are usually replaced."
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Can a garden hose flood my basement through a window well?",
+     "faq": true
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Yes. A hose or sprinkler aimed at a window well can fill it overnight. Hose water is clean, so that kind of flood is often easier to dry than storm water."
       }
      ]
     },
@@ -9049,76 +8917,23 @@
      "type": "p",
      "segments": [
       {
-       "t": "Surface water from storms is often excluded from standard policies. Check yours, and see "
-      },
-      {
-       "t": "insurance claim help",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you serve businesses in Sandy?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes, including offices and "
-      },
-      {
-       "t": "retail around South Towne",
-       "href": "/emergency-water-removal/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you serve White City, Granite and Alta Vista?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. Along with the city of Sandy, we cover nearby White City, Granite and the Alta Vista area, including homes on the bench below Little Cottonwood Canyon."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Should I clear the storm drain on my Sandy street?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "If it is safe, yes. Leaves, snow and trash on the grate are a common reason streets flood during summer cloudbursts. A clear drain keeps water out of window wells up and down the block."
+       "t": "Surface water from storms is often excluded from standard policies. Sump overflow may need an add-on. Burst pipes are usually covered."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Water Damage in Sandy? Call 24/7"
+     "text": "Water Damage in Sandy? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110. Our Midvale crew covers all of Sandy. "
+       "t": "The crew is on call through every storm. See also "
       },
       {
-       "t": "See all areas",
-       "href": "/service-areas/"
+       "t": "water damage restoration in Midvale",
+       "href": "/"
       },
       {
        "t": "."
@@ -9126,87 +8941,26 @@
      ]
     }
    ],
-   "copy_words": 665,
-   "annotations": 15,
+   "copy_words": 592,
+   "annotations": 3,
    "body_links": [
     {
-     "anchor": "See flood damage restoration",
+     "anchor": "flood and basement flooding cleanup",
      "href": "/flood-damage-restoration/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "See window well flooding",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
+     "anchor": "burst pipe and leak water damage",
+     "href": "/burst-pipe-water-damage/",
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "flooded basement cleanup in Sandy",
-     "href": "/areas/sandy/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "pushed water into basements",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "burst pipe water damage",
-     "href": "/areas/sandy/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Emergency water removal",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Structural drying",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sewage cleanup",
-     "href": "/sewage-cleanup/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Mold remediation",
-     "href": "/mold-remediation/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Water damage repair",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "insurance claim help",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "retail around South Towne",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "See all areas",
-     "href": "/service-areas/",
-     "method": "consolidation"
+     "anchor": "water damage restoration in Midvale",
+     "href": "/",
+     "method": "paste-2026-12"
     }
    ],
-   "log": [
-    {
-     "type": "duplicate",
-     "href": "/areas/sandy/basement-flooding-cleanup/",
-     "anchor": "Flooded basement cleanup in Sandy"
-    },
-    {
-     "type": "duplicate",
-     "href": "/areas/sandy/burst-pipe-water-damage/",
-     "anchor": "Burst pipe cleanup in Sandy"
-    }
-   ],
+   "log": [],
    "lastmod": "2026-12-12"
   },
   {
