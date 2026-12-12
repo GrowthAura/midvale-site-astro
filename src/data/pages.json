@@ -1787,19 +1787,19 @@
   {
    "tab": 6,
    "slug": "/structural-drying/",
-   "seo_title": "Structural Drying After Water Damage | Midvale Drying Crew",
-   "meta_description": "Fans dry the surface. We dry inside walls, subfloors and ceilings with LGR dehumidifiers and daily moisture readings. Midvale, 24/7: (385) 488-1110.",
+   "seo_title": "Water Damage Drying Midvale, UT | Walls, Carpet & Floors",
+   "meta_description": "Walls, carpet or hardwood still wet after a leak in Midvale, UT? We dry inside walls, under floors and in cold basements, proven by daily readings. (385) 488-1110",
    "schema": "Service (areaServed: Midvale, UT) + HowTo + FAQPage",
    "blocks": [
     {
      "type": "h1",
-     "text": "Structural Drying in Midvale: Inside Walls, Floors and Ceilings"
+     "text": "Water Damage Drying in Midvale, UT: Walls, Carpet and Floors"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Structural drying removes the water that soaked into drywall, framing, subfloors and concrete after the standing water is gone. Our Midvale crew uses dehumidifiers, air movers and wall cavity drying, and we take readings every day until each material reaches its dry standard. Call (385) 488-1110."
+       "t": "The standing water is gone, but the walls, carpet or wood floors are still wet? Call (385) 488-1110. We dry the water that soaked into drywall, framing, subfloors, carpet pad and concrete, and we take readings every day until every material reaches its dry standard."
       }
      ]
     },
@@ -1813,137 +1813,329 @@
      ]
     },
     {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Quick answer: A house is not dry when it feels dry. Drywall can feel dry on the surface while the back side and the wood behind it are still wet. Professional drying measures moisture inside the materials and keeps going until the numbers match a dry reference reading."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "What Is Structural Drying?"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Water moves from wet to dry and from warm to cool. "
-      },
-      {
-       "t": "After extraction",
-       "href": "/emergency-water-removal/"
-      },
-      {
-       "t": ", water stays trapped in porous materials. Structural drying speeds up evaporation and pulls that moisture out of the air before it can soak back in."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Drying Equipment We Bring to Midvale Homes"
-    },
-    {
-     "type": "table",
-     "rows": [
+     "type": "ul",
+     "items": [
       [
-       [
-        {
-         "t": "Equipment"
-        }
-       ],
-       [
-        {
-         "t": "What it does"
-        }
-       ]
+       {
+        "t": "Answered 24/7, holidays included"
+       }
       ],
       [
-       [
-        {
-         "t": "LGR dehumidifier"
-        }
-       ],
-       [
-        {
-         "t": "Low-grain refrigerant unit that pulls large amounts of water out of the air, even at low humidity"
-        }
-       ]
+       {
+        "t": "IICRC-certified technicians"
+       }
       ],
       [
-       [
-        {
-         "t": "Desiccant dehumidifier"
-        }
-       ],
-       [
-        {
-         "t": "Dries dense materials and cold spaces like basements in winter"
-        }
-       ]
+       {
+        "t": "In-wall drying and floor drying mats"
+       }
       ],
       [
-       [
-        {
-         "t": "Air movers"
-        }
-       ],
-       [
-        {
-         "t": "Push dry air across wet surfaces to speed up evaporation"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Wall cavity drying system"
-        }
-       ],
-       [
-        {
-         "t": "Sends dry air into walls through small holes, so drywall can often stay in place"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Floor drying mats"
-        }
-       ],
-       [
-        {
-         "t": "Pull water up from under hardwood floors"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Moisture meters + thermal camera"
-        }
-       ],
-       [
-        {
-         "t": "Find wet areas and track drying day by day"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Thermo-hygrometer"
-        }
-       ],
-       [
-        {
-         "t": "Measures air temperature and humidity to set the right equipment"
-        }
-       ]
+       {
+        "t": "Daily drying logs for your adjuster"
+       }
       ]
-     ],
-     "has_header": true
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Structural Drying in Midvale: Dry to the Touch Isn't Dry"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "A house isn't dry when it feels dry. Drywall can feel dry on the surface while the back of it and the wood behind it are still wet enough to grow mold. Professional drying measures moisture inside the materials and keeps going until the numbers match a dry reference reading taken from an unaffected part of your home."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "How to Dry Walls After Water Damage"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Water moves from wet to dry and from warm to cool. After extraction, it stays trapped in porous materials. We pull it out three ways:"
+      }
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Dehumidifiers",
+        "b": true
+       },
+       {
+        "t": " take water out of the air, so the wet materials keep giving it up."
+       }
+      ],
+      [
+       {
+        "t": "Air movers",
+        "b": true
+       },
+       {
+        "t": " push dry air across wet surfaces to speed up evaporation."
+       }
+      ],
+      [
+       {
+        "t": "In-wall drying systems",
+        "b": true
+       },
+       {
+        "t": " send dry air into the wall through small holes, so the drywall can often stay in place."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Drywall comes out only when it's contaminated, sagging or won't dry."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "The Equipment We Bring"
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "LGR dehumidifiers:",
+        "b": true
+       },
+       {
+        "t": " low-grain refrigerant units that pull large amounts of water out of the air, even at low humidity"
+       }
+      ],
+      [
+       {
+        "t": "Desiccant dehumidifiers:",
+        "b": true
+       },
+       {
+        "t": " for dense materials and cold basements in winter"
+       }
+      ],
+      [
+       {
+        "t": "Air movers",
+        "b": true
+       }
+      ],
+      [
+       {
+        "t": "Wall cavity drying systems",
+        "b": true
+       }
+      ],
+      [
+       {
+        "t": "Floor drying mats:",
+        "b": true
+       },
+       {
+        "t": " pull water up from under hardwood"
+       }
+      ],
+      [
+       {
+        "t": "Moisture meters and a thermal camera:",
+        "b": true
+       },
+       {
+        "t": " find wet areas and track drying day by day"
+       }
+      ],
+      [
+       {
+        "t": "Thermo-hygrometer:",
+        "b": true
+       },
+       {
+        "t": " measures air temperature and humidity so the setup is right"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Drying in Utah: Cold Basements and Inversions"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Utah's dry air helps in summer, but it doesn't reach water inside a wall cavity or under a subfloor. Cold basements slow evaporation in winter, and standard dehumidifiers can ice up below a certain temperature, so we switch to LGR or desiccant units and add heat. During winter inversions or rainy days, keep the windows closed unless we say otherwise."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "We also track "
+      },
+      {
+       "t": "grains per pound (GPP)",
+       "b": true
+      },
+      {
+       "t": ", the actual weight of water in the air. Unlike relative humidity, it doesn't change with temperature, so a GPP number that drops each day shows the drying is working."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Wet Carpet: Save It or Replace It?"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "The type of water decides everything."
+      }
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Clean water",
+        "b": true
+       },
+       {
+        "t": " from a pipe or supply line, wet less than 48 hours: the carpet is usually saved, and the pad is often replaced."
+       }
+      ],
+      [
+       {
+        "t": "Gray water",
+        "b": true
+       },
+       {
+        "t": " from a washer or dishwasher: the carpet is sometimes saved after cleaning, and the pad is replaced."
+       }
+      ],
+      [
+       {
+        "t": "Sewage or outside flood water:",
+        "b": true
+       },
+       {
+        "t": " carpet and pad both come out."
+       }
+      ],
+      [
+       {
+        "t": "Any water left 48 to 72 hours:",
+        "b": true
+       },
+       {
+        "t": " the carpet is often removed."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Carpet pad is a sponge. It holds far more water than the carpet and is where odor and mold usually start, so replacing it lets the carpet and subfloor dry much faster. For clean-water carpet, we lift it, pull the wet pad, dry the floor underneath, float the carpet with air movers, then lay new pad and re-stretch it."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Basement carpet",
+       "b": true
+      },
+      {
+       "t": " dries slower and smells sooner, because the concrete under it stays cold and damp. The slab has to be dried too, not just the carpet. Fans and a carpet cleaner only dry the top."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Hardwood Floors: Cupping, Crowning and Buckling"
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Cupping",
+        "b": true
+       },
+       {
+        "t": ", where the edges sit higher than the center, means the bottom of the board is wetter than the top. It often flattens with proper drying."
+       }
+      ],
+      [
+       {
+        "t": "Crowning",
+        "b": true
+       },
+       {
+        "t": ", where the center sits higher, usually comes from sanding before the wood was dry."
+       }
+      ],
+      [
+       {
+        "t": "Buckling",
+        "b": true
+       },
+       {
+        "t": ", where boards lift off the subfloor, usually means replacement."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Solid hardwood has the best chance if the water was clean, drying starts within 24 to 48 hours, and the subfloor isn't soaked through. We lay floor drying mats that seal to the wood and pull water up from below, control the room with dehumidifiers so the wood dries evenly, and wait until the readings match before anyone sands. Drying too fast with high heat can split the boards."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Laminate",
+       "b": true
+      },
+      {
+       "t": " with swollen edges is replaced. "
+      },
+      {
+       "t": "Engineered wood",
+       "b": true
+      },
+      {
+       "t": " can sometimes be dried if the core isn't swollen. "
+      },
+      {
+       "t": "Luxury vinyl plank",
+       "b": true
+      },
+      {
+       "t": " can often be lifted, dried under and reused."
+      }
+     ]
     },
     {
      "type": "h2",
@@ -1954,12 +2146,12 @@
      "items": [
       [
        {
-        "t": "On day one we take a dry reference reading from an unaffected wall or floor."
+        "t": "On day one, we take a dry reference reading from an unaffected wall or floor."
        }
       ],
       [
        {
-        "t": "We mark and measure every wet area and record it on a moisture map."
+        "t": "We mark and measure every wet area on a moisture map."
        }
       ],
       [
@@ -1969,7 +2161,7 @@
       ],
       [
        {
-        "t": "We stop only when wet materials match the dry reference."
+        "t": "We stop only when the wet materials match the dry reference."
        }
       ]
      ]
@@ -1978,152 +2170,10 @@
      "type": "p",
      "segments": [
       {
-       "t": "You get the daily logs and photos for your "
+       "t": "Most rooms dry in 3 to 5 days. Hardwood often takes 1 to 2 weeks. More in "
       },
       {
-       "t": "insurance claim",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Why We Track Grains per Pound, Not Just Humidity"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Grains per pound (GPP) is the actual weight of water in the air. Unlike relative humidity, it does not change with temperature. A GPP number that falls each day shows the dehumidifiers are winning."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "We also watch cold rooms closely. Standard refrigerant dehumidifiers can ice up in cold Utah basements in winter, so we switch to LGR or desiccant units and add heat. And we never over-dry hardwood, which can crack it."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Water Damage Drying Classes 1 to 4 Explained"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "The IICRC S500 standard groups drying jobs by how much water is in the materials."
-      }
-     ]
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "Class"
-        }
-       ],
-       [
-        {
-         "t": "What is wet"
-        }
-       ],
-       [
-        {
-         "t": "How hard to dry"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Class 1"
-        }
-       ],
-       [
-        {
-         "t": "A small area, little water absorbed"
-        }
-       ],
-       [
-        {
-         "t": "Fastest"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Class 2"
-        }
-       ],
-       [
-        {
-         "t": "A whole room, carpet and lower walls"
-        }
-       ],
-       [
-        {
-         "t": "Moderate"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Class 3"
-        }
-       ],
-       [
-        {
-         "t": "Water came from above: walls, ceilings, insulation"
-        }
-       ],
-       [
-        {
-         "t": "Slower"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Class 4"
-        }
-       ],
-       [
-        {
-         "t": "Dense materials: hardwood, plaster, brick, concrete"
-        }
-       ],
-       [
-        {
-         "t": "Slowest, special setups"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
-    },
-    {
-     "type": "h2",
-     "text": "How Long Drying Takes in Midvale and Salt Lake County Homes"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Most rooms dry in 3 to 5 days. Utah's dry air helps, but cold basements in winter slow evaporation, so we add heat and desiccant drying when needed. Hardwood floors and concrete can take longer. Read more: "
-      },
-      {
-       "t": "how long does water damage take to dry",
+       "t": "how long water damage takes to dry",
        "href": "/blog/how-long-does-water-damage-take-to-dry/"
       },
       {
@@ -2132,71 +2182,8 @@
      ]
     },
     {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Drying is planned, not guessed. On day one we work out how many dehumidifiers and air movers the room needs from its size, the drying class and the readings. As materials dry, we move or remove equipment so the last wet spots get the most airflow."
-      }
-     ]
-    },
-    {
      "type": "h2",
-     "text": "Why Midvale Homeowners Call Us for Drying"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Measured, not guessed: daily readings until materials hit their dry standard"
-       }
-      ],
-      [
-       {
-        "t": "Wall cavity drying saves drywall that others would cut out"
-       }
-      ],
-      [
-       {
-        "t": "Winter basement setups with heat and desiccant units"
-       }
-      ],
-      [
-       {
-        "t": "Logs and photos ready for your adjuster"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Structural Drying FAQs"
-    },
-    {
-     "type": "h3",
-     "text": "Do the walls have to be cut open?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Not always. Wall cavity drying lets us dry many walls through small holes. We remove drywall when it is contaminated, sagging or will not dry."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Why do the fans run for days?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Water inside wood and drywall comes out slowly. Turning equipment off early leaves moisture behind, which leads to mold and warping."
-      }
-     ]
+     "text": "Water Damage Drying FAQs"
     },
     {
      "type": "h3",
@@ -2207,7 +2194,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Please leave it running. Every hour it is off adds time to the job."
+       "t": "Please leave it running. Every hour it's off adds time to the job."
       }
      ]
     },
@@ -2220,53 +2207,33 @@
      "type": "p",
      "segments": [
       {
-       "t": "Air movers make a steady hum. We place them to keep walkways clear and noise down in bedrooms."
+       "t": "Air movers make a steady hum. We place them to keep walkways clear and the noise down in bedrooms."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Will drying stop mold?",
+     "text": "Will cupped hardwood go back flat?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Fast, measured drying is the best way to prevent mold. If mold has already started, we handle it with "
-      },
-      {
-       "t": "mold remediation",
-       "href": "/mold-remediation/"
-      },
-      {
-       "t": "."
+       "t": "Often, once the moisture under the boards is gone and the wood dries evenly. Some floors still need light sanding and refinishing afterward."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Should I open the windows to help it dry?",
+     "text": "Why does my carpet smell after it dried?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Sometimes. On a dry Salt Lake Valley summer day, outside air can help, and we check it with a hygrometer first. In winter, during an inversion or on a rainy day, open windows let in cold or damp air and slow the job, so keep them closed unless we say otherwise."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "How do you decide how much equipment to use?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "We size it from the square footage, how wet the materials are (the drying class) and the air readings. Too little equipment drags the job out; too much wastes power and can over-dry wood."
+       "t": "The pad or the floor under it is likely still damp, or the water wasn't clean. It needs a moisture check."
       }
      ]
     },
@@ -2279,166 +2246,42 @@
      "type": "p",
      "segments": [
       {
-       "t": "Water left inside framing, subfloor or the back of drywall can grow mold, warp floors and cause odors weeks later. That is why we finish only when readings match the dry reference."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Need a House Dried Right in Midvale?"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Call (385) 488-1110. Our Midvale crew sets up drying 24/7."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Related: "
+       "t": "Water left in the framing, subfloor or the back of the drywall can grow mold, warp floors and cause odors weeks later. If mold has already started, see "
       },
       {
-       "t": "hidden leak detection",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": " \u00b7 "
-      },
-      {
-       "t": "hardwood floor water damage",
-       "href": "/structural-drying/"
-      },
-      {
-       "t": " \u00b7 "
-      },
-      {
-       "t": "restoration process",
-       "href": "/"
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Serving Midvale and nearby: all of Midvale (84047), including Union, Fort Union, East Midvale, Bingham Junction and the Main Street area, plus "
-      },
-      {
-       "t": "Murray",
-       "href": "/areas/murray/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Sandy",
-       "href": "/areas/sandy/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Cottonwood Heights",
-       "href": "/areas/cottonwood-heights/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "West Jordan",
-       "href": "/areas/west-jordan/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Taylorsville",
-       "href": "/areas/taylorsville/"
-      },
-      {
-       "t": " and "
-      },
-      {
-       "t": "South Jordan",
-       "href": "/areas/south-jordan/"
+       "t": "mold remediation",
+       "href": "/mold-remediation/"
       },
       {
        "t": "."
       }
      ]
+    },
+    {
+     "type": "h2",
+     "text": "Need a House Dried Right? Call (385) 488-1110"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "The crew sets up drying 24/7."
+      }
+     ]
     }
    ],
-   "copy_words": 958,
-   "annotations": 13,
+   "copy_words": 974,
+   "annotations": 2,
    "body_links": [
     {
-     "anchor": "After extraction",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "insurance claim",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "how long does water damage take to dry",
+     "anchor": "how long water damage takes to dry",
      "href": "/blog/how-long-does-water-damage-take-to-dry/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "mold remediation",
      "href": "/mold-remediation/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "hidden leak detection",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "hardwood floor water damage",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "restoration process",
-     "href": "/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Murray",
-     "href": "/areas/murray/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sandy",
-     "href": "/areas/sandy/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Cottonwood Heights",
-     "href": "/areas/cottonwood-heights/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "West Jordan",
-     "href": "/areas/west-jordan/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Taylorsville",
-     "href": "/areas/taylorsville/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "South Jordan",
-     "href": "/areas/south-jordan/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     }
    ],
    "log": [],
