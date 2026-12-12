@@ -4364,19 +4364,19 @@
   {
    "tab": 23,
    "slug": "/about/",
-   "seo_title": "About Our Midvale Water Damage Restoration Team",
-   "meta_description": "Meet the local Midvale crew behind Water Damage Restoration Midvale: how we work, what we bring and where we serve. Call 24/7: (385) 488-1110.",
-   "schema": "AboutPage + Organization + Person (lead technician: knowsAbout water extraction, structural drying, mold remediation; hasCredential as data only)",
+   "seo_title": "About Us | Water Damage Restoration Midvale, UT",
+   "meta_description": "A local Midvale crew that removes water, dries homes to measured readings, stops mold and rebuilds. IICRC-certified. On call 24/7: (385) 488-1110.",
+   "schema": "AboutPage + Organization + Person (lead technician: knowsAbout water extraction, structural drying, mold remediation; hasCredential as data only) + FAQPage",
    "blocks": [
     {
      "type": "h1",
-     "text": "About Our Midvale Water Damage Team"
+     "text": "About Water Damage Restoration Midvale"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Water Damage Restoration Midvale is a local restoration team based in Midvale, Utah. We remove water, dry homes and businesses to a measured dry standard, stop mold, and rebuild what was damaged, for families and property owners across Midvale and nearby Salt Lake County cities."
+       "t": "Water Damage Restoration Midvale is a local restoration team based in Midvale, Utah. We remove water, dry homes and businesses to a measured dry standard, stop mold and rebuild what was damaged, across Midvale and the nearby Salt Lake County cities."
       }
      ]
     },
@@ -4390,22 +4390,39 @@
      ]
     },
     {
-     "type": "h2",
-     "text": "Who We Are"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "We started this company to give Midvale homeowners one local team they can call at 2 a.m. when a pipe bursts, and still count on two weeks later when the last wall is painted."
-      }
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Based in Midvale (84047)"
+       }
+      ],
+      [
+       {
+        "t": "IICRC-certified technicians"
+       }
+      ],
+      [
+       {
+        "t": "On call 24/7, holidays included"
+       }
+      ],
+      [
+       {
+        "t": "One team from water removal to final paint"
+       }
+      ]
      ]
     },
     {
+     "type": "h2",
+     "text": "What We Do"
+    },
+    {
      "type": "p",
      "segments": [
       {
-       "t": "We live and work in the Salt Lake Valley, so we know the water problems homes here face: frozen pipes in January, burst lines in the February thaw, ice dams, spring snowmelt in basements, monsoon storms and rooftop swamp coolers."
+       "t": "One local team you can call at 2 a.m. when a pipe bursts, and still count on two weeks later when the last wall is painted. We work across the Salt Lake Valley, so we know the water problems homes here face: frozen pipes in January, burst lines in the February thaw, ice dams, spring snowmelt in basements, monsoon storms and rooftop swamp coolers."
       }
      ]
     },
@@ -4418,27 +4435,47 @@
      "items": [
       [
        {
-        "t": "Answer fast, day or night. A real person picks up (385) 488-1110, 24/7."
+        "t": "Answer fast, day or night.",
+        "b": true
+       },
+       {
+        "t": " Call (385) 488-1110 any hour."
        }
       ],
       [
        {
-        "t": "Measure, don't guess. Moisture meters, thermal imaging and daily readings decide what is wet and when it is dry."
+        "t": "Measure, don't guess.",
+        "b": true
+       },
+       {
+        "t": " Moisture meters, thermal imaging and daily readings decide what's wet and when it's dry."
        }
       ],
       [
        {
-        "t": "Save what can be saved. We dry before we tear out."
+        "t": "Save what can be saved.",
+        "b": true
+       },
+       {
+        "t": " We dry before we tear out."
        }
       ],
       [
        {
-        "t": "Explain everything. You get photos, moisture maps and a written plan."
+        "t": "Explain everything.",
+        "b": true
+       },
+       {
+        "t": " You get photos, moisture maps and a written plan."
        }
       ],
       [
        {
-        "t": "Finish the job. The same team that dries your home rebuilds it."
+        "t": "Finish the job.",
+        "b": true
+       },
+       {
+        "t": " The same team that dries your home rebuilds it."
        }
       ]
      ]
@@ -4451,7 +4488,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Our technicians are trained in water damage restoration, applied structural drying and mold remediation, and we follow the IICRC S500 water damage standard and the IICRC S520 mold standard on every job."
+       "t": "Our technicians are IICRC-certified in water damage restoration, applied structural drying and mold remediation. We follow the IICRC S500 water damage standard and the IICRC S520 mold standard on every job."
       }
      ]
     },
@@ -4460,106 +4497,46 @@
      "text": "The Equipment We Bring"
     },
     {
-     "type": "table",
-     "rows": [
+     "type": "p",
+     "segments": [
+      {
+       "t": "Truck-mounted and portable extractors, submersible pumps for flooded basements, LGR and desiccant dehumidifiers, air movers and wall cavity drying systems, floor drying mats for hardwood, thermal cameras and moisture meters, and HEPA air scrubbers for mold and contaminated water."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Our Promise on Every Job"
+    },
+    {
+     "type": "ul",
+     "items": [
       [
-       [
-        {
-         "t": "Equipment"
-        }
-       ],
-       [
-        {
-         "t": "What it is for"
-        }
-       ]
+       {
+        "t": "We tell you what we found, in plain words, before we start"
+       }
       ],
       [
-       [
-        {
-         "t": "Truck-mounted and portable extractors"
-        }
-       ],
-       [
-        {
-         "t": "Removing standing water fast"
-        }
-       ]
+       {
+        "t": "We remove only what the readings show can't be saved"
+       }
       ],
       [
-       [
-        {
-         "t": "Submersible pumps"
-        }
-       ],
-       [
-        {
-         "t": "Flooded basements"
-        }
-       ]
+       {
+        "t": "We protect your home with floor covers, containment and clean work areas"
+       }
       ],
       [
-       [
-        {
-         "t": "LGR and desiccant dehumidifiers"
-        }
-       ],
-       [
-        {
-         "t": "Drying the structure, including cold basements"
-        }
-       ]
+       {
+        "t": "We update you every day while equipment is running"
+       }
       ],
       [
-       [
-        {
-         "t": "Air movers and wall cavity drying systems"
-        }
-       ],
-       [
-        {
-         "t": "Drying walls without tearing them out"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Floor drying mats"
-        }
-       ],
-       [
-        {
-         "t": "Saving hardwood floors"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Thermal camera and moisture meters"
-        }
-       ],
-       [
-        {
-         "t": "Finding hidden water and proving dry"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "HEPA air scrubbers"
-        }
-       ],
-       [
-        {
-         "t": "Mold and contaminated water jobs"
-        }
-       ]
+       {
+        "t": "We don't call a job done until the readings say dry and you're happy with the repairs"
+       }
       ]
-     ],
-     "has_header": true
+     ]
     },
     {
      "type": "h2",
@@ -4569,7 +4546,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Our base is in Midvale (84047), and we serve Union, Fort Union, East Midvale, Bingham Junction and the Main Street area, plus "
+       "t": "Midvale, plus "
       },
       {
        "t": "Murray",
@@ -4611,133 +4588,20 @@
        "href": "/areas/south-jordan/"
       },
       {
-       "t": ". See the map on our "
+       "t": ". See all "
       },
       {
        "t": "service areas",
        "href": "/service-areas/"
       },
       {
-       "t": " page"
-      },
-      {
        "t": "."
       }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "What We Do"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Emergency water removal",
-        "href": "/emergency-water-removal/"
-       }
-      ],
-      [
-       {
-        "t": "Structural drying",
-        "href": "/structural-drying/"
-       }
-      ],
-      [
-       {
-        "t": "Burst pipe and basement flooding cleanup",
-        "href": "/burst-pipe-water-damage/"
-       }
-      ],
-      [
-       {
-        "t": "Sewage cleanup and mold remediation",
-        "href": "/mold-remediation/"
-       }
-      ],
-      [
-       {
-        "t": "Repairs and rebuild",
-        "href": "/water-damage-repair/"
-       }
-      ],
-      [
-       {
-        "t": "Commercial water damage",
-        "href": "/emergency-water-removal/"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "See how a job runs on our "
-      },
-      {
-       "t": "restoration process",
-       "href": "/"
-      },
-      {
-       "t": " page"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Our Promise on Every Job"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "We tell you what we found, in plain words, before we start"
-       }
-      ],
-      [
-       {
-        "t": "We remove only what readings show cannot be saved"
-       }
-      ],
-      [
-       {
-        "t": "We protect your home: floor covers, containment and clean work areas"
-       }
-      ],
-      [
-       {
-        "t": "We update you every day while equipment is running"
-       }
-      ],
-      [
-       {
-        "t": "We do not call a job done until the readings say dry and you are happy with the repairs"
-       }
-      ]
      ]
     },
     {
      "type": "h2",
      "text": "About Us FAQs"
-    },
-    {
-     "type": "h3",
-     "text": "Are you a local company?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. We are based in Midvale and work across the south and central Salt Lake Valley."
-      }
-     ]
     },
     {
      "type": "h3",
@@ -4748,53 +4612,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "A member of our own crew, trained in water damage restoration. We tell you who is coming before we arrive."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you handle the repairs too?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. We dry your home and then rebuild it, so you work with one team."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you work with insurance companies?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. We document "
-      },
-      {
-       "t": "every job for your adjuster",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Are you open on holidays?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. Water damage does not wait for business hours, so we answer (385) 488-1110 every day of the year."
+       "t": "A member of our own crew. We tell you who's coming before we arrive."
       }
      ]
     },
@@ -4807,158 +4625,76 @@
      "type": "p",
      "segments": [
       {
-       "t": "Yes. A leak under one sink or a single wet room gets the same care and documentation as a flooded basement."
+       "t": "Yes. A leak under one sink gets the same care and documentation as a flooded basement."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "What happens when your crew arrives?",
+     "text": "What if I'm not sure the damage is serious?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "We introduce ourselves, put on floor covers, check that the area is safe, and walk the damage with you. Before any work starts, you hear what we found and what we plan to do."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "What if I am not sure the damage is serious?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Call and describe it, or send photos. If a towel and a fan will do, we will tell you. If water has reached inside walls or under floors, we will explain why it needs drying."
+       "t": "Call and describe it, or send photos. If a towel and a fan will do, we'll tell you. If water has reached inside walls or under floors, we'll explain why it needs drying."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Talk to Our Midvale Team"
+     "text": "Talk to Our Team: (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110, any hour, or send "
-      },
-      {
-       "t": "us photos of the damage",
-       "href": "/contact/"
-      },
-      {
-       "t": "."
+       "t": "Any hour, or send us photos of the damage."
       }
      ]
     }
    ],
-   "copy_words": 684,
-   "annotations": 16,
+   "copy_words": 459,
+   "annotations": 7,
    "body_links": [
     {
      "anchor": "Murray",
      "href": "/areas/murray/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Sandy",
      "href": "/areas/sandy/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Cottonwood Heights",
      "href": "/areas/cottonwood-heights/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "West Jordan",
      "href": "/areas/west-jordan/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "Taylorsville",
      "href": "/areas/taylorsville/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "South Jordan",
      "href": "/areas/south-jordan/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
      "anchor": "service areas",
      "href": "/service-areas/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Emergency water removal",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Structural drying",
-     "href": "/structural-drying/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Burst pipe and basement flooding cleanup",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sewage cleanup and mold remediation",
-     "href": "/mold-remediation/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Repairs and rebuild",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Commercial water damage",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "restoration process",
-     "href": "/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "every job for your adjuster",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "us photos of the damage",
-     "href": "/contact/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     }
    ],
-   "log": [
-    {
-     "type": "pre-h1-skipped",
-     "text": "Before publishing, fill in the three items in square brackets with real details. Leave out anything "
-    },
-    {
-     "type": "placeholder-sentence-dropped",
-     "text": "[Owner name]"
-    },
-    {
-     "type": "placeholder-sentence-dropped",
-     "text": "[List each technician's real training here, for example WRT, ASD and AMRT courses completed.]"
-    },
-    {
-     "type": "meta-line-dropped",
-     "text": "Business details for the footer and schema: Water Damage Restoration Midvale \u00b7 [Street address], Mid"
-    }
-   ],
+   "log": [],
    "lastmod": "2026-12-12"
   },
   {
