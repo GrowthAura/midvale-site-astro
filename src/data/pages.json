@@ -2951,19 +2951,19 @@
   {
    "tab": 10,
    "slug": "/mold-remediation/",
-   "seo_title": "Mold Remediation in Midvale, UT | Mold After Water Damage",
-   "meta_description": "Musty smell or spots after a leak? We contain the area, remove mold with HEPA filtration, fix the moisture source and dry it right. Midvale: (385) 488-1110.",
+   "seo_title": "Mold Remediation Midvale, UT | Mold Inspection & Removal",
+   "meta_description": "Musty smell or spots after a leak in Midvale, UT? We find the moisture, contain the area, remove mold with HEPA filtration and dry it right. (385) 488-1110",
    "schema": "Service (areaServed: Midvale, UT) + FAQPage",
    "blocks": [
     {
      "type": "h1",
-     "text": "Mold Remediation in Midvale After Water Damage"
+     "text": "Mold Remediation in Midvale, UT"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Our Midvale crew removes mold the safe way: we seal off the area, filter the air with HEPA machines, remove or clean affected materials, and dry the moisture source so mold does not come back. Call (385) 488-1110."
+       "t": "A musty smell that won't go away, dark spots after a leak, or growth on the back of the drywall under a swamp cooler? Call (385) 488-1110. We find the moisture feeding it, seal off the area, remove the mold safely and dry the structure so it doesn't come back."
       }
      ]
     },
@@ -2977,10 +2977,39 @@
      ]
     },
     {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Mold inspection with meters and a thermal camera"
+       }
+      ],
+      [
+       {
+        "t": "IICRC-certified technicians"
+       }
+      ],
+      [
+       {
+        "t": "Containment, negative air and HEPA filtration"
+       }
+      ],
+      [
+       {
+        "t": "Optional third-party air testing before rebuild"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Mold Remediation in Midvale: Fix the Water First"
+    },
+    {
      "type": "p",
      "segments": [
       {
-       "t": "Quick answer: Mold needs water. It can start growing on wet drywall, wood and carpet within 24 to 48 hours. Removing mold without fixing the leak or drying the structure only buys time. Real remediation does both."
+       "t": "Mold needs water. It can start growing on wet drywall, wood and carpet within 24 to 48 hours. Cleaning mold without fixing the leak or drying the structure only buys time, and it comes back. Real remediation does both: it removes the mold and the moisture that fed it. We follow the IICRC S520 mold remediation standard and EPA guidance on every job."
       }
      ]
     },
@@ -3022,7 +3051,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Small spots under about 10 square feet can sometimes be cleaned by a homeowner. Larger growth, mold inside walls, or mold after sewage or flood water needs professional removal."
+       "t": "A small spot under about 10 square feet on a hard surface can often be cleaned by a homeowner. Larger growth, mold inside walls, and mold after sewage or flood water need professional removal."
       }
      ]
     },
@@ -3034,7 +3063,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Many people think Utah's dry air stops mold. It does not, once a material stays wet. In Midvale and the rest of the Salt Lake Valley, we see mold most often from:"
+       "t": "Many people think Utah's dry air stops mold. It doesn't, once a material stays wet. Across the Salt Lake Valley, we find mold most often from:"
       }
      ]
     },
@@ -3043,78 +3072,134 @@
      "items": [
       [
        {
-        "t": "Swamp cooler leaks soaking attic insulation and ceilings",
-        "href": "/burst-pipe-water-damage/"
+        "t": "Swamp cooler leaks",
+        "b": true
+       },
+       {
+        "t": " soaking attic insulation and the ceiling under the cooler"
        }
       ],
       [
        {
-        "t": "Spring snowmelt pushing moisture into basement walls",
-        "href": "/flood-damage-restoration/"
+        "t": "Spring snowmelt",
+        "b": true
+       },
+       {
+        "t": " pushing moisture into basement walls"
        }
       ],
       [
        {
-        "t": "Winter freeze-thaw and ice dams leaking into walls",
-        "href": "/burst-pipe-water-damage/"
+        "t": "Ice dams",
+        "b": true
+       },
+       {
+        "t": " leaking into outside walls during freeze-thaw weeks"
        }
       ],
       [
        {
-        "t": "Slow plumbing leaks behind walls and under sinks",
-        "href": "/burst-pipe-water-damage/"
+        "t": "Slow plumbing leaks",
+        "b": true
+       },
+       {
+        "t": " behind walls and under sinks"
        }
       ],
       [
        {
-        "t": "Bathrooms in older 1970s to 1990s homes with weak exhaust fans"
+        "t": "Bathrooms",
+        "b": true
+       },
+       {
+        "t": " in 1970s to 1990s homes with weak exhaust fans"
+       }
+      ],
+      [
+       {
+        "t": "Window wells",
+        "b": true
+       },
+       {
+        "t": " that flooded and soaked the wall under the window"
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Our Mold Remediation Process in Midvale"
+     "text": "Mold Inspection: Finding What You Can't See"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "We follow the IICRC S520 standard for professional mold remediation and EPA guidance."
+       "t": "Mold often grows where nobody looks: the back of the drywall, the roof deck under a swamp cooler, inside a wall cavity behind a shower. A musty smell with no visible spots is a common sign. We use moisture meters and a thermal camera to find the wet areas feeding it, and a small inspection hole when we need to see inside a wall."
       }
      ]
+    },
+    {
+     "type": "h2",
+     "text": "How We Remove Mold"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Inspect and find the moisture source. Meters and a thermal camera show where water is feeding the mold."
+        "t": "Find the moisture source.",
+        "b": true
+       },
+       {
+        "t": " Mold is a water problem first."
        }
       ],
       [
        {
-        "t": "Contain the area with plastic barriers and negative air pressure so spores do not spread to clean rooms."
+        "t": "Contain the area",
+        "b": true
+       },
+       {
+        "t": " with plastic barriers and negative air pressure, so spores don't spread to clean rooms."
        }
       ],
       [
        {
-        "t": "Filter the air with HEPA air scrubbers during the work."
+        "t": "Filter the air",
+        "b": true
+       },
+       {
+        "t": " with HEPA air scrubbers during the work."
        }
       ],
       [
        {
-        "t": "Remove moldy drywall, insulation and carpet that cannot be cleaned."
+        "t": "Remove moldy drywall, insulation and carpet",
+        "b": true
+       },
+       {
+        "t": " that can't be cleaned."
        }
       ],
       [
        {
-        "t": "Clean framing and hard surfaces with HEPA vacuuming and antimicrobial treatment."
+        "t": "Clean framing and hard surfaces",
+        "b": true
+       },
+       {
+        "t": " with HEPA vacuuming and antimicrobial treatment."
        }
       ],
       [
        {
-        "t": "Dry the structure to a dry standard",
+        "t": "Dry the structure",
+        "b": true
+       },
+       {
+        "t": " to a dry standard. See "
+       },
+       {
+        "t": "water damage drying",
         "href": "/structural-drying/"
        },
        {
@@ -3123,12 +3208,23 @@
       ],
       [
        {
-        "t": "Check the result. We confirm surfaces are clean and dry, and can arrange third-party air testing if you want proof before rebuilding."
+        "t": "Check the result.",
+        "b": true
+       },
+       {
+        "t": " We confirm surfaces are clean and dry, and can arrange third-party air testing if you want proof before rebuilding."
        }
       ],
       [
        {
-        "t": "Rebuild walls and finishes",
+        "t": "Rebuild",
+        "b": true
+       },
+       {
+        "t": " walls and finishes through "
+       },
+       {
+        "t": "water damage repair",
         "href": "/water-damage-repair/"
        },
        {
@@ -3139,161 +3235,27 @@
     },
     {
      "type": "h2",
-     "text": "Mold Removal vs Mold Remediation: What's the Difference?"
+     "text": "Quick Mold Removal vs Full Remediation"
     },
     {
-     "type": "table",
-     "rows": [
-      [
-       [],
-       [
-        {
-         "t": "Quick mold removal"
-        }
-       ],
-       [
-        {
-         "t": "Full mold remediation"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Finds the water source"
-        }
-       ],
-       [
-        {
-         "t": "No"
-        }
-       ],
-       [
-        {
-         "t": "Yes"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Containment to protect other rooms"
-        }
-       ],
-       [
-        {
-         "t": "No"
-        }
-       ],
-       [
-        {
-         "t": "Yes"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "HEPA air filtration"
-        }
-       ],
-       [
-        {
-         "t": "Rarely"
-        }
-       ],
-       [
-        {
-         "t": "Yes"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Removes affected porous materials"
-        }
-       ],
-       [
-        {
-         "t": "Sometimes"
-        }
-       ],
-       [
-        {
-         "t": "Yes"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Dries the structure"
-        }
-       ],
-       [
-        {
-         "t": "No"
-        }
-       ],
-       [
-        {
-         "t": "Yes"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Result"
-        }
-       ],
-       [
-        {
-         "t": "Mold often returns"
-        }
-       ],
-       [
-        {
-         "t": "Mold source removed"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
+     "type": "p",
+     "segments": [
+      {
+       "t": "A quick spray-and-wipe job cleans what you can see. It doesn't find the water source, protect the rest of the house with containment, filter the air, remove the moldy porous materials or dry the structure. That's why mold so often comes back after it."
+      }
+     ]
     },
     {
-     "type": "h2",
-     "text": "Why Midvale Homeowners Call Us for Mold"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "We fix the water first, because mold always follows moisture"
-       }
-      ],
-      [
-       {
-        "t": "Containment and HEPA filtration protect the rest of your home"
-       }
-      ],
-      [
-       {
-        "t": "Optional third-party air testing before we rebuild"
-       }
-      ],
-      [
-       {
-        "t": "One team for drying, mold removal and repairs"
-       }
-      ]
+     "type": "p",
+     "segments": [
+      {
+       "t": "Full remediation does all of those things, so the source is gone, not just the stain."
+      }
      ]
     },
     {
      "type": "h2",
-     "text": "How to Keep Mold From Coming Back"
+     "text": "Keep Mold From Coming Back"
     },
     {
      "type": "ul",
@@ -3310,13 +3272,12 @@
       ],
       [
        {
-        "t": "Run bathroom fans during and 20 minutes after showers"
+        "t": "Run bathroom fans during showers and for 20 minutes after"
        }
       ],
       [
        {
-        "t": "Winterize swamp coolers before the first freeze",
-        "href": "/burst-pipe-water-damage/"
+        "t": "Winterize the swamp cooler before the first freeze"
        }
       ],
       [
@@ -3327,67 +3288,23 @@
      ]
     },
     {
+     "type": "p",
+     "segments": [
+      {
+       "t": "If water got in recently, start with "
+      },
+      {
+       "t": "emergency water removal",
+       "href": "/emergency-water-removal/"
+      },
+      {
+       "t": ". Mold is far easier to prevent than to remove."
+      }
+     ]
+    },
+    {
      "type": "h2",
      "text": "Mold Remediation FAQs"
-    },
-    {
-     "type": "h3",
-     "text": "How fast does mold grow after a leak?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Mold can start in 24 to 48 hours on wet materials. Visible growth often shows up within a week or two."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Does insurance cover mold removal?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Mold caused by a sudden, covered water event, such as a burst pipe or appliance failure, is often covered, sometimes up to a set limit. Mold from a slow leak or long-term humidity usually is not. We document the water source and "
-      },
-      {
-       "t": "the damage for your adjuster",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Can a house with mold be saved?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Almost always. Mold-damaged drywall, insulation and carpet are replaced, and framing and hard surfaces are cleaned. Once the moisture is fixed, the home is safe to rebuild."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Can mold grow in the attic or inside walls without showing?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. Swamp cooler leaks, ice dams and slow pipe leaks often grow mold on the back of drywall or the roof deck first. A musty smell without visible spots is a common sign."
-      }
-     ]
     },
     {
      "type": "h3",
@@ -3398,7 +3315,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Any mold can trigger allergies and breathing problems, especially for children, older adults and people with asthma. Color alone does not tell you how harmful it is."
+       "t": "Any mold can trigger allergies and breathing problems, especially for children, older adults and people with asthma. Color alone doesn't tell you how harmful it is."
       }
      ]
     },
@@ -3411,7 +3328,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Bleach can lighten stains on hard surfaces but does not reach roots inside drywall or wood. It also does nothing about the moisture causing the mold."
+       "t": "Bleach can lighten stains on hard surfaces, but it doesn't reach mold inside drywall or wood, and it does nothing about the moisture."
       }
      ]
     },
@@ -3424,7 +3341,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "If mold is visible, testing is often not needed to start cleanup. Testing helps when you smell mold but cannot find it, or when you want proof after remediation."
+       "t": "If mold is visible, testing usually isn't needed to start cleanup. Testing helps when you smell mold but can't find it, or when you want proof after remediation."
       }
      ]
     },
@@ -3437,174 +3354,66 @@
      "type": "p",
      "segments": [
       {
-       "t": "Usually yes. Containment and negative air keep the work area sealed from the rest of the house."
+       "t": "Usually, yes. Containment and negative air keep the work area sealed off from the rest of the house."
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Does insurance cover mold removal?",
+     "faq": true
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Mold caused by a sudden, covered water event, like a burst pipe, is often covered, sometimes up to a set limit. Mold from a slow leak or long-term humidity usually isn't."
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Can a house with mold be saved?",
+     "faq": true
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Almost always. Moldy drywall, insulation and carpet are replaced, framing and hard surfaces are cleaned, and once the moisture is fixed, the home is safe to rebuild."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Musty Smell in Your Midvale Home? Call 24/7"
+     "text": "Musty Smell or Mold? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110. Our Midvale crew handles mold remediation after water damage, 24/7."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Related: "
-      },
-      {
-       "t": "how long does water damage take to dry",
-       "href": "/blog/how-long-does-water-damage-take-to-dry/"
-      },
-      {
-       "t": " \u00b7 "
-      },
-      {
-       "t": "hidden water damage signs",
-       "href": "/blog/hidden-water-damage-signs/"
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Serving Midvale and nearby: all of Midvale (84047), including Union, Fort Union, East Midvale, Bingham Junction and the Main Street area, plus "
-      },
-      {
-       "t": "Murray",
-       "href": "/areas/murray/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Sandy",
-       "href": "/areas/sandy/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Cottonwood Heights",
-       "href": "/areas/cottonwood-heights/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "West Jordan",
-       "href": "/areas/west-jordan/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Taylorsville",
-       "href": "/areas/taylorsville/"
-      },
-      {
-       "t": " and "
-      },
-      {
-       "t": "South Jordan",
-       "href": "/areas/south-jordan/"
-      },
-      {
-       "t": "."
+       "t": "We'll find the moisture, remove the mold safely and dry it so it stays gone."
       }
      ]
     }
    ],
-   "copy_words": 857,
-   "annotations": 16,
+   "copy_words": 845,
+   "annotations": 3,
    "body_links": [
     {
-     "anchor": "Swamp cooler leaks soaking attic insulation and ceilings",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Spring snowmelt pushing moisture into basement walls",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Winter freeze-thaw and ice dams leaking into walls",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Slow plumbing leaks behind walls and under sinks",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Dry the structure to a dry standard",
+     "anchor": "water damage drying",
      "href": "/structural-drying/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Rebuild walls and finishes",
+     "anchor": "water damage repair",
      "href": "/water-damage-repair/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Winterize swamp coolers before the first freeze",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "the damage for your adjuster",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "how long does water damage take to dry",
-     "href": "/blog/how-long-does-water-damage-take-to-dry/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "hidden water damage signs",
-     "href": "/blog/hidden-water-damage-signs/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Murray",
-     "href": "/areas/murray/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sandy",
-     "href": "/areas/sandy/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Cottonwood Heights",
-     "href": "/areas/cottonwood-heights/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "West Jordan",
-     "href": "/areas/west-jordan/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Taylorsville",
-     "href": "/areas/taylorsville/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "South Jordan",
-     "href": "/areas/south-jordan/",
-     "method": "consolidation"
+     "anchor": "emergency water removal",
+     "href": "/emergency-water-removal/",
+     "method": "paste-2026-12"
     }
    ],
    "log": [],
