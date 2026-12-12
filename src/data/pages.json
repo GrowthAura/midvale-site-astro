@@ -8966,8 +8966,8 @@
   {
    "tab": 35,
    "slug": "/areas/cottonwood-heights/",
-   "seo_title": "Water Damage Restoration in Cottonwood Heights, UT | 24/7",
-   "meta_description": "Ice dams, frozen pipes or water in a split-level basement in Cottonwood Heights? Our crew is just west in Midvale, on call 24/7. Call (385) 488-1110.",
+   "seo_title": "Water Damage Restoration Cottonwood Heights, UT | 24/7",
+   "meta_description": "Ice dams, frozen pipes or water in a split-level lower floor in Cottonwood Heights? Our crew is just west in Midvale, on call 24/7. Call (385) 488-1110.",
    "schema": "Service (areaServed: Cottonwood Heights, UT) + FAQPage",
    "blocks": [
     {
@@ -8978,7 +8978,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Our Midvale crew handles water damage across Cottonwood Heights 24/7: ice dam leaks, frozen and burst pipes, water in lower levels, sewage backups and mold. We find where the water went, dry it with daily readings and rebuild what was damaged. Call (385) 488-1110."
+       "t": "A ceiling stain near an outside wall in a snowy week, a pipe frozen by canyon air, or water seeping into a split-level family room? Call (385) 488-1110. Our Midvale crew covers all of Cottonwood Heights 24/7, even in winter storms."
       }
      ]
     },
@@ -8992,42 +8992,54 @@
      ]
     },
     {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Just west in Midvale, on call 24/7"
+       }
+      ],
+      [
+       {
+        "t": "IICRC-certified technicians"
+       }
+      ],
+      [
+       {
+        "t": "Attic and ice dam drying"
+       }
+      ],
+      [
+       {
+        "t": "Thermal imaging through multi-level homes"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Water Damage Restoration in Cottonwood Heights: Higher, Snowier, Colder"
+    },
+    {
      "type": "p",
      "segments": [
       {
-       "t": "Quick answer: Cottonwood Heights sits higher on the east bench, at the mouths of Big and Little Cottonwood Canyons. It gets more snow than the valley floor, and many homes are split-entry or tri-level designs built from the late 1960s to the 1990s. That means more ice dams, more frozen pipes, and lower levels that sit partly below grade."
+       "t": "Cottonwood Heights sits higher on the east bench, at the mouths of Big and Little Cottonwood Canyons. It gets more snow than the valley floor, and many homes are split-entry or tri-level designs built from the late 1960s to the 1990s. That means more ice dams, more frozen pipes, and lower levels that sit partly below the ground."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Fast Help From Midvale to Cottonwood Heights"
+     "text": "Ice Dams on Snowy Roofs"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Cottonwood Heights borders Midvale to the east, along Fort Union Boulevard. We cover the whole city, from the neighborhoods near Fort Union Boulevard and 2300 East to the homes up toward Wasatch Boulevard and the canyon mouths, mostly in ZIP code 84121, plus parts of 84093."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Water Problems We See in Cottonwood Heights Homes"
-    },
-    {
-     "type": "h3",
-     "text": "Ice dams on snowy roofs",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Higher elevation means heavier snow and more freeze-thaw cycles on the roof. Ice dams back water up under shingles and into attics, upper walls and ceilings. "
+       "t": "Higher elevation brings heavier snow and more freeze-thaw cycles, and older attics often leak heat that melts the roof snow. The meltwater refreezes at the eaves and backs up under the shingles into attics, upper walls and ceilings. Deep, wet snow can also push water past worn flashing, vent boots and skylights, even without an ice dam. See "
       },
       {
-       "t": "See ice dam water damage",
+       "t": "burst pipe, leak and ceiling water damage",
        "href": "/burst-pipe-water-damage/"
       },
       {
@@ -9036,214 +9048,46 @@
      ]
     },
     {
-     "type": "h3",
-     "text": "Frozen pipes in colder homes",
-     "faq": false
+     "type": "h2",
+     "text": "Split-Level and Tri-Level Lower Floors"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Cold canyon air and older insulation put pipes on exterior walls, garages and crawl spaces at risk every winter. "
+       "t": "Homes built to step down sloping lots often have a family room partly below grade. Snowmelt and storm water running downhill push into those lower levels through window wells and the base of the walls. See "
       },
       {
-       "t": "See burst pipe water damage",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Split-level and tri-level lower floors",
-     "faq": false
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Homes built to step down sloping lots often have family rooms partly below ground. Snowmelt running downhill can push water into those lower levels through "
-      },
-      {
-       "t": "window wells",
+       "t": "flood and basement flooding cleanup",
        "href": "/flood-damage-restoration/"
       },
       {
-       "t": " and the base of walls"
-      },
-      {
        "t": "."
       }
      ]
     },
     {
-     "type": "h3",
-     "text": "Ceiling leaks from upstairs bathrooms",
-     "faq": false
+     "type": "h2",
+     "text": "Bathrooms Over Living Spaces"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Multi-level homes put bathrooms over living spaces. A failed toilet seal or shower valve can show up as "
-      },
-      {
-       "t": "a ceiling stain one floor down",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": "."
+       "t": "Multi-level homes stack bathrooms over living rooms and bedrooms. A failed toilet seal or shower valve shows up as a ceiling stain one floor down, often several feet from the real leak. We trace it with a thermal camera instead of opening ceilings to look."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Cottonwood Heights Water Risks by Season"
+     "text": "Cottonwood Heights Areas We Serve"
     },
     {
-     "type": "table",
-     "rows": [
-      [
-       [
-        {
-         "t": "Season"
-        }
-       ],
-       [
-        {
-         "t": "What we see in Cottonwood Heights"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Dec to Feb"
-        }
-       ],
-       [
-        {
-         "t": "Ice dams, frozen and burst pipes"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Mar to May"
-        }
-       ],
-       [
-        {
-         "t": "Snowmelt running downhill into lower levels"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "Jul to Sep"
-        }
-       ],
-       [
-        {
-         "t": "Monsoon storms on hillside lots"
-        }
-       ]
-      ],
-      [
-       [
-        {
-         "t": "All year"
-        }
-       ],
-       [
-        {
-         "t": "Bathroom and appliance leaks in multi-level homes"
-        }
-       ]
-      ]
-     ],
-     "has_header": true
-    },
-    {
-     "type": "h2",
-     "text": "Water Damage Services in Cottonwood Heights"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Emergency water removal",
-        "href": "/emergency-water-removal/"
-       }
-      ],
-      [
-       {
-        "t": "Ice dam and ceiling leak cleanup"
-       }
-      ],
-      [
-       {
-        "t": "Burst pipe cleanup"
-       }
-      ],
-      [
-       {
-        "t": "Flooded basement and lower-level cleanup",
-        "href": "/flood-damage-restoration/"
-       }
-      ],
-      [
-       {
-        "t": "Hidden leak detection",
-        "href": "/burst-pipe-water-damage/"
-       }
-      ],
-      [
-       {
-        "t": "Mold remediation",
-        "href": "/mold-remediation/"
-       }
-      ],
-      [
-       {
-        "t": "Water damage repair",
-        "href": "/water-damage-repair/"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Why Cottonwood Heights Homeowners Call Us"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Right next door in Midvale, reaching the east bench fast, even in snow"
-       }
-      ],
-      [
-       {
-        "t": "Ice dam and attic drying know-how for snowy rooftops"
-       }
-      ],
-      [
-       {
-        "t": "Thermal imaging to trace leaks through multi-level homes"
-       }
-      ],
-      [
-       {
-        "t": "One team from drying to texture-matched repairs"
-       }
-      ]
+     "type": "p",
+     "segments": [
+      {
+       "t": "All of Cottonwood Heights, from the neighborhoods near Fort Union Boulevard and 2300 East to the homes up toward Wasatch Boulevard and the canyon mouths, including Butler and Golden Hills, mostly in ZIP code 84121, plus parts of 84093. We also serve offices along Fort Union Boulevard."
+      }
      ]
     },
     {
@@ -9259,20 +9103,20 @@
      "type": "p",
      "segments": [
       {
-       "t": "Cottonwood Heights borders Midvale, so we reach most of the city quickly, day or night, including during winter storms."
+       "t": "Cottonwood Heights borders Midvale along Fort Union Boulevard, so we reach most of the city quickly, day or night, including during winter storms."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Why do ice dams happen so often in Cottonwood Heights?",
+     "text": "Why do ice dams happen so often here?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Higher elevation brings more snow and more freeze-thaw cycles, and older attics often lose heat that melts roof snow."
+       "t": "More snow, more freeze-thaw cycles, and older attics that lose heat into the roof."
       }
      ]
     },
@@ -9285,7 +9129,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Lower levels sit partly below the ground. Snowmelt and storm water running downhill can push in through window wells and the base of walls."
+       "t": "The lower level sits partly below ground, so snowmelt and storm water running downhill push in through window wells and the base of the walls."
       }
      ]
     },
@@ -9298,88 +9142,23 @@
      "type": "p",
      "segments": [
       {
-       "t": "Water damage inside the home from an ice dam is often covered. "
-      },
-      {
-       "t": "Ice removal and roof wear",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": " may not be"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you serve businesses in Cottonwood Heights?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes, including "
-      },
-      {
-       "t": "offices along Fort Union Boulevard",
-       "href": "/emergency-water-removal/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Can heavy snow on my roof cause leaks even without an ice dam?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. Deep, wet snow can push water past worn flashing, vent boots and skylights. If a "
-      },
-      {
-       "t": "ceiling"
-      },
-      {
-       "t": " stain shows up during a big storm week, check the attic and call before the drywall softens"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Do you serve the Butler and Golden Hills neighborhoods?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Yes. We cover all of Cottonwood Heights, including the Butler and Golden Hills areas and the homes up toward Wasatch Boulevard."
+       "t": "Water damage inside the home from an ice dam is often covered. Removing the ice and fixing roof wear may not be."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Water Damage in Cottonwood Heights? Call 24/7"
+     "text": "Water Damage in Cottonwood Heights? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call (385) 488-1110. Our Midvale crew covers all of Cottonwood Heights. "
+       "t": "The crew is on call 24/7, snow or not. See also "
       },
       {
-       "t": "See all areas",
-       "href": "/service-areas/"
+       "t": "water damage restoration in Midvale",
+       "href": "/"
       },
       {
        "t": "."
@@ -9387,87 +9166,26 @@
      ]
     }
    ],
-   "copy_words": 658,
-   "annotations": 15,
+   "copy_words": 495,
+   "annotations": 3,
    "body_links": [
     {
-     "anchor": "See ice dam water damage",
+     "anchor": "burst pipe, leak and ceiling water damage",
      "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "See burst pipe water damage",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "window wells",
+     "anchor": "flood and basement flooding cleanup",
      "href": "/flood-damage-restoration/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "a ceiling stain one floor down",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Emergency water removal",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Flooded basement and lower-level cleanup",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Hidden leak detection",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Mold remediation",
-     "href": "/mold-remediation/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Water damage repair",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Ice removal and roof wear",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "offices along Fort Union Boulevard",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "See all areas",
-     "href": "/service-areas/",
-     "method": "consolidation"
+     "anchor": "water damage restoration in Midvale",
+     "href": "/",
+     "method": "paste-2026-12"
     }
    ],
-   "log": [
-    {
-     "type": "duplicate",
-     "href": "/ice-dam-water-damage/",
-     "anchor": "Ice dam and ceiling leak cleanup"
-    },
-    {
-     "type": "duplicate",
-     "href": "/burst-pipe-water-damage/",
-     "anchor": "Burst pipe cleanup"
-    },
-    {
-     "type": "duplicate",
-     "href": "/ceiling-water-damage/",
-     "anchor": "ceiling"
-    }
-   ],
+   "log": [],
    "lastmod": "2026-12-12"
   },
   {
