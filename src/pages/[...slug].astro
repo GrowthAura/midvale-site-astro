@@ -15,10 +15,7 @@ export async function getStaticPaths() {
 
 const { page } = Astro.props;
 const hero = heroes[page.slug];
-const heroClass =
-  'hero' +
-  (page.slug === '/areas/cottonwood-heights/' ? ' hero--tight' : '') +
-  (hero ? ' has-hero' : '');
+const heroClass = 'hero' + (hero ? ' has-hero' : '');
 const blocks = page.blocks;
 
 // Hero = the doc H1 + the first paragraph after it + a CTA block if it
@@ -35,7 +32,7 @@ const bodyBlocks = blocks.filter(
 ---
 
 <Layout page={page}>
-  <main class={page.slug === '/areas/south-jordan/' ? 'faq-tight' : undefined}>
+  <main>
     <section class={heroClass}>
       {
         hero && (
