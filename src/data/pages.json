@@ -670,19 +670,19 @@
   {
    "tab": 2,
    "slug": "/burst-pipe-water-damage/",
-   "seo_title": "Burst Pipe Water Damage Cleanup in Midvale | 24/7 Help",
-   "meta_description": "Pipe burst? Shut the main valve, then call (385) 488-1110. We extract the water, dry walls and floors, and help with your insurance claim.",
+   "seo_title": "Burst Pipe & Ceiling Leak Water Damage | Midvale, UT 24/7",
+   "meta_description": "Burst pipe, hidden leak, ice dam or swamp cooler leaking into the ceiling in Midvale, UT? We stop it, dry it and repair it. Call (385) 488-1110, 24/7.",
    "schema": "Service (areaServed: Midvale, UT) + FAQPage + HowTo (first 5 minutes)",
    "blocks": [
     {
      "type": "h1",
-     "text": "Burst Pipe Water Damage Cleanup in Midvale"
+     "text": "Burst Pipe, Leak and Ceiling Water Damage in Midvale, UT"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "When a pipe bursts in your Midvale home, shut off the main water valve first, then call (385) 488-1110. Our crew removes the water, opens only what must be opened, and dries walls, floors and ceilings until moisture readings prove they are dry."
+       "t": "A pipe that split in the cold, a stain spreading under the swamp cooler, or water coming through the ceiling in a snowy week? Shut off the water, then call (385) 488-1110. We find where the water went, open only what has to be opened, and dry walls, floors and ceilings until the readings prove they're dry."
       }
      ]
     },
@@ -696,43 +696,80 @@
      ]
     },
     {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Quick answer: A burst pipe is an emergency because a small split can release hundreds of gallons a day into walls and subfloors. Mold can start in 24 to 48 hours. Fast extraction and professional drying keep the damage, and the repairs, small."
-      }
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Answered 24/7, holidays included"
+       }
+      ],
+      [
+       {
+        "t": "IICRC-certified technicians"
+       }
+      ],
+      [
+       {
+        "t": "Thermal imaging to follow hidden water"
+       }
+      ],
+      [
+       {
+        "t": "Drying logs and photos for your adjuster"
+       }
+      ]
      ]
     },
     {
      "type": "h2",
-     "text": "Pipe Burst in Your Midvale Home? Do This in the First 5 Minutes"
+     "text": "Burst Pipe Water Damage in Midvale: The First 5 Minutes"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Close the main shut-off valve. Turn it clockwise until it stops. Look in the basement or utility room near the water heater, or at the meter box near the street."
+        "t": "Close the main shut-off.",
+        "b": true
+       },
+       {
+        "t": " Turn it clockwise until it stops. Look in the basement or utility room near the water heater, or at the meter box by the street."
        }
       ],
       [
        {
-        "t": "Open a faucet on the lowest floor to drain the water left in the lines."
+        "t": "Open a faucet on the lowest floor",
+        "b": true
+       },
+       {
+        "t": " to drain what's left in the lines."
        }
       ],
       [
        {
-        "t": "Turn off the water heater (gas to \"pilot\", or the breaker for electric)."
+        "t": "Turn off the water heater:",
+        "b": true
+       },
+       {
+        "t": " gas to \"pilot\", or the breaker for electric."
        }
       ],
       [
        {
-        "t": "Shut off power to wet rooms at the breaker, only if you can reach it without standing in water."
+        "t": "Shut off power to wet rooms",
+        "b": true
+       },
+       {
+        "t": " at the breaker, only from a dry spot."
        }
       ],
       [
        {
-        "t": "Photograph everything, then call us at (385) 488-1110."
+        "t": "Photograph everything,",
+        "b": true
+       },
+       {
+        "t": " then call (385) 488-1110."
        }
       ]
      ]
@@ -741,7 +778,7 @@
      "type": "p",
      "segments": [
       {
-       "t": "Want the full list? Read "
+       "t": "A small split can release hundreds of gallons a day into walls and subfloors, and mold can start in 24 to 48 hours. Full checklist: "
       },
       {
        "t": "what to do when a pipe bursts",
@@ -760,20 +797,25 @@
      "type": "p",
      "segments": [
       {
-       "t": "Water expands by about 9% when it freezes. Ice inside a pipe builds pressure between the frozen section and the closed faucet, and the pipe splits there. The leak often stays hidden while the line is frozen. When temperatures climb, the ice melts and water pours out through the split. This is why many Salt Lake County homeowners find burst pipes in February, not January."
+       "t": "Water expands about 9% when it freezes. The ice builds pressure inside the pipe, and the pipe splits. While the line is still frozen, the ice holds the water back. When temperatures climb, the water pours out through the split. That's why many Salt Lake County homeowners find their burst pipes in February, not January."
       }
      ]
     },
     {
-     "type": "h2",
-     "text": "Where Pipes Burst in Midvale Homes"
+     "type": "p",
+     "segments": [
+      {
+       "t": "Where pipes burst most in Midvale homes:",
+       "b": true
+      }
+     ]
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Exterior walls in homes built from the 1970s to the 1990s, where insulation is thin"
+        "t": "Outside walls in 1970s to 1990s homes with thin insulation"
        }
       ],
       [
@@ -783,7 +825,7 @@
       ],
       [
        {
-        "t": "Hose bibs (outdoor faucets) left connected to a garden hose"
+        "t": "Hose bibs left connected to a garden hose"
        }
       ],
       [
@@ -793,7 +835,7 @@
       ],
       [
        {
-        "t": "Sprinkler and service lines that were not blown out; the frost line in Salt Lake County is about 36 inches deep"
+        "t": "Sprinkler and service lines that weren't blown out"
        }
       ]
      ]
@@ -802,75 +844,25 @@
      "type": "p",
      "segments": [
       {
-       "t": "Pipe type matters. Copper splits along a seam when it freezes. PEX flexes more, but its fittings can pull apart. Older galvanized steel in some mid-century homes corrodes from the inside, so it can fail at a joint even without a freeze."
+       "t": "Copper splits along a seam when it freezes. PEX flexes more, but its fittings can pull apart. Older galvanized steel corrodes from the inside and can fail at a joint with no freeze at all."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Our Burst Pipe Cleanup Process in Midvale"
-    },
-    {
-     "type": "ul",
-     "items": [
-      [
-       {
-        "t": "Inspect and map moisture. Meters and a thermal camera show how far the water travelled inside walls and under floors."
-       }
-      ],
-      [
-       {
-        "t": "Extract standing water from carpet, pad, hardwood and tile."
-       }
-      ],
-      [
-       {
-        "t": "Remove what cannot be dried, such as soaked carpet pad or swollen baseboards. We cut drywall only where readings show it is needed."
-       }
-      ],
-      [
-       {
-        "t": "Dry the structure with dehumidifiers, air movers and wall cavity drying. "
-       },
-       {
-        "t": "See how structural drying works",
-        "href": "/structural-drying/"
-       },
-       {
-        "t": "."
-       }
-      ],
-      [
-       {
-        "t": "Log readings every day until each material reaches its dry standard."
-       }
-      ],
-      [
-       {
-        "t": "Repair and rebuild drywall, flooring and paint",
-        "href": "/water-damage-repair/"
-       },
-       {
-        "t": "."
-       }
-      ]
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Plumber or Restoration Company: Who Do You Call First?"
+     "text": "Plumber or Restoration Crew First?"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Call both, at the same time. The plumber fixes the pipe. We remove the water and dry the house. Waiting for the plumber before starting cleanup gives water more time to soak into drywall and wood."
+       "t": "Call both at the same time. The plumber fixes the pipe. We remove the water and dry the house. Waiting for the plumber before cleanup starts gives the water more time to soak into drywall and wood."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "How to Tell if a Pipe Burst Inside a Wall"
+     "text": "Hidden Leaks: How to Tell a Pipe Burst Inside a Wall"
     },
     {
      "type": "ul",
@@ -882,7 +874,7 @@
       ],
       [
        {
-        "t": "Bubbling paint or a damp spot on drywall"
+        "t": "Bubbling paint or a damp spot on the drywall"
        }
       ],
       [
@@ -892,14 +884,18 @@
       ],
       [
        {
-        "t": "A ceiling stain below a bathroom",
-        "href": "/burst-pipe-water-damage/"
+        "t": "A ceiling stain below a bathroom"
        }
       ],
       [
        {
         "t": "Running water sounds when every tap is off"
        }
+      ],
+      [
+       {
+        "t": "A warm spot on a slab floor, which can mean a hot water line leak"
+       }
       ]
      ]
     },
@@ -907,108 +903,338 @@
      "type": "p",
      "segments": [
       {
-       "t": "Quick meter test: turn off every faucet and water-using appliance, then look at your water meter. If the small leak indicator (a triangle or star dial) keeps turning, water is escaping somewhere in the house."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Can't find the leak? "
+       "t": "Quick meter test:",
+       "b": true
       },
       {
-       "t": "Our leak detection service",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": " finds it without tearing out walls."
+       "t": " Turn off every faucet and water-using appliance, then look at the water meter. If the small leak indicator keeps turning, water is escaping somewhere. We trace it with a thermal camera and moisture meters, usually without tearing out walls, and give your plumber a moisture map showing where to look."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Why Midvale Homeowners Call Us for Burst Pipes"
+     "text": "Ceiling Leaks: Reading the Stain"
     },
     {
      "type": "ul",
      "items": [
       [
        {
-        "t": "Fast from our Midvale base, day or night, including holidays"
+        "t": "Under a bathroom:",
+        "b": true
+       },
+       {
+        "t": " a toilet seal, tub drain, shower valve or supply line"
        }
       ],
       [
        {
-        "t": "We dry before we tear out, so you keep more of your drywall and floors"
+        "t": "Near an outside wall in winter:",
+        "b": true
+       },
+       {
+        "t": " an ice dam at the roof edge"
        }
       ],
       [
        {
-        "t": "Daily moisture logs and photos you can hand to your adjuster"
+        "t": "Around a ceiling vent in a one-story home:",
+        "b": true
+       },
+       {
+        "t": " a swamp cooler leak"
        }
       ],
       [
        {
-        "t": "One team for cleanup, drying and repairs"
+        "t": "Middle of the room after a cold snap:",
+        "b": true
+       },
+       {
+        "t": " a burst pipe in the ceiling or attic"
+       }
+      ],
+      [
+       {
+        "t": "Under a laundry room or kitchen:",
+        "b": true
+       },
+       {
+        "t": " a washer hose, dishwasher or ice maker line"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "A sagging ceiling can fall without warning. Keep everyone out from under it, turn off the light and fan in that ceiling at the breaker, and put a bucket under the low spot. In homes built before about 1980, popcorn ceiling texture should be tested before anyone cuts or scrapes it."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Swamp Cooler Leaking Into the Ceiling"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "A rooftop evaporative cooler has a straight path for water down through the roof curb and duct. When it leaks, water spreads across the top of the ceiling and through the insulation before a stain shows below. The wet area is often two or three times bigger than the stain."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "What usually fails:",
+       "b": true
+      }
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Float valve:",
+        "b": true
+       },
+       {
+        "t": " sticks open and overfills the reservoir"
+       }
+      ],
+      [
+       {
+        "t": "Drain pan:",
+        "b": true
+       },
+       {
+        "t": " rusts through. Utah's hard water speeds up the scale and rust."
+       }
+      ],
+      [
+       {
+        "t": "Bleed line:",
+        "b": true
+       },
+       {
+        "t": " clogs with mineral scale"
+       }
+      ],
+      [
+       {
+        "t": "Supply line:",
+        "b": true
+       },
+       {
+        "t": " freezes and splits when the cooler wasn't winterized"
+       }
+      ],
+      [
+       {
+        "t": "Roof curb seal:",
+        "b": true
+       },
+       {
+        "t": " cracks, so rain and snowmelt leak in even with the cooler off"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Right now:",
+       "b": true
+      },
+      {
+       "t": " Turn off the cooler and its water supply. The valve is usually in the attic, under a sink or near the water heater."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Ice Dam Leaks in Snowy Weeks"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Heat escaping into the attic melts the snow on the roof. The meltwater runs down to the cold roof edge, freezes, and forms a ridge of ice. The next meltwater pools behind it and seeps under the shingles into the attic, the outside walls and the ceilings. Northern Utah's sunny days and freezing nights make this common."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Signs:",
+       "b": true
+      },
+      {
+       "t": " thick ice or long icicles at the gutters, stains on the ceiling near outside walls, bubbling paint at the top of a wall, and damp attic insulation."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Don't chop the ice or use rock salt. Both damage the roof. Rake snow off the first few feet of the roof from the ground, and call a roofer for steam removal. We take care of the water inside, including inside the walls, where ice dam water hides."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Water Heater and Appliance Leaks"
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Water heater:",
+       "b": true
+      },
+      {
+       "t": " A failing tank can dump 40 to 50 gallons and keep refilling until the water is shut off. Close the cold water valve above the heater, set gas to \"pilot\" or switch off the breaker, and let it cool before you go near it. Water pooling under the tank usually means the tank has corroded through. Salt Lake Valley hard water speeds that up."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "segments": [
+      {
+       "t": "Washer, dishwasher and ice maker:",
+       "b": true
+      },
+      {
+       "t": " These leak slowly, so the water hides under the floor and inside cabinet bases. Close the valve behind the appliance and check for soft flooring, lifting laminate or a musty smell under the sink. In two-story townhomes with upstairs laundry, as in Bingham Junction, a burst washer hose often shows up as a stain on the ceiling below."
+      }
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "How We Fix Burst Pipe and Leak Damage"
+    },
+    {
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Find the water",
+        "b": true
+       },
+       {
+        "t": " with meters and a thermal camera, in the walls, the ceiling and the attic."
+       }
+      ],
+      [
+       {
+        "t": "Extract standing water",
+        "b": true
+       },
+       {
+        "t": " from carpet, pad, hardwood and tile."
+       }
+      ],
+      [
+       {
+        "t": "Remove what can't be dried,",
+        "b": true
+       },
+       {
+        "t": " like soaked insulation, carpet pad or swollen baseboards. Drywall is cut only where the readings show it's needed."
+       }
+      ],
+      [
+       {
+        "t": "Dry the structure",
+        "b": true
+       },
+       {
+        "t": " with dehumidifiers, air movers and in-wall drying. See "
+       },
+       {
+        "t": "water damage drying",
+        "href": "/structural-drying/"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Treat framing with antimicrobial",
+        "b": true
+       },
+       {
+        "t": " where the water sat."
+       }
+      ],
+      [
+       {
+        "t": "Repair",
+        "b": true
+       },
+       {
+        "t": " drywall, insulation, ceiling texture and paint through "
+       },
+       {
+        "t": "water damage repair",
+        "href": "/water-damage-repair/"
+       },
+       {
+        "t": "."
        }
       ]
      ]
     },
     {
      "type": "h2",
-     "text": "Does Utah Homeowners Insurance Cover a Burst Pipe?"
+     "text": "Prevent the Next One"
     },
     {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Most homeowners policies cover water damage from a sudden pipe burst. They may deny claims if the home was left unheated or the leak was slow and ongoing. We give your adjuster photos, moisture maps and daily drying logs. "
-      },
-      {
-       "t": "Read more about insurance claim help",
-       "href": "/water-damage-repair/"
-      },
-      {
-       "t": "."
-      }
+     "type": "ul",
+     "items": [
+      [
+       {
+        "t": "Insulate exposed pipes and disconnect garden hoses before the first freeze"
+       }
+      ],
+      [
+       {
+        "t": "Keep the heat at 55\u00b0F or higher when you travel"
+       }
+      ],
+      [
+       {
+        "t": "Open sink cabinets on outside walls on very cold nights"
+       }
+      ],
+      [
+       {
+        "t": "Winterize the swamp cooler in fall: drain the supply line and reservoir, then cover it"
+       }
+      ],
+      [
+       {
+        "t": "Add attic insulation and seal air leaks to stop ice dams"
+       }
+      ],
+      [
+       {
+        "t": "Replace rubber washer hoses with braided steel, and add leak sensors near the washer and water heater"
+       }
+      ]
      ]
     },
     {
      "type": "h2",
-     "text": "Prevent the Next Burst Before Salt Lake County's Next Cold Snap"
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Insulate exposed pipes, disconnect garden hoses, keep the heat at 55\u00b0F or higher when you travel, and open sink cabinets on cold nights. Our winter guide covers every step: "
-      },
-      {
-       "t": "how to prevent frozen pipes",
-       "href": "/burst-pipe-water-damage/"
-      },
-      {
-       "t": "."
-      }
-     ]
-    },
-    {
-     "type": "h2",
-     "text": "Burst Pipe Water Damage FAQs"
-    },
-    {
-     "type": "h3",
-     "text": "How much water can a burst pipe release?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "A crack about 1/8 inch wide can leak around 250 gallons a day. A fully split line can release several gallons a minute."
-      }
-     ]
+     "text": "Burst Pipe and Leak FAQs"
     },
     {
      "type": "h3",
@@ -1019,247 +1245,105 @@
      "type": "p",
      "segments": [
       {
-       "t": "The pipe split while it was frozen. The ice held the water back until it thawed, then the leak started."
+       "t": "It split while it was frozen. The ice held the water back until it thawed, and then the leak started."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Do the walls have to be cut open after a burst pipe?",
+     "text": "Do the walls have to be cut open?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Not always. We measure moisture first and use wall cavity drying where we can. Drywall is removed only when it cannot be dried or is contaminated."
+       "t": "Not always. We measure first and use in-wall drying where we can. Drywall comes out only when it can't be dried or is contaminated."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "How long does drying take after a burst pipe?",
+     "text": "My swamp cooler is off. Why is the ceiling still leaking?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Most jobs take 3 to 5 days. Hardwood floors and multi-room losses can take longer."
+       "t": "The roof seal around the cooler can fail, so rain and snowmelt run down the cooler duct into the ceiling."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Can I dry it myself with fans?",
+     "text": "Why does an ice dam leak stop at night?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Fans dry the surface, not the water trapped behind drywall and under floors. Hidden moisture is what leads to mold and warped floors."
+       "t": "The meltwater refreezes. The leak comes back on the next sunny day, so the damage keeps building until it's dried."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "Can I patch a burst pipe myself?",
+     "text": "Should I poke a hole in a sagging ceiling?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "A repair clamp or self-fusing silicone tape can slow a small split until the plumber arrives. It is not a permanent fix, and it does nothing for the water already in your walls and floors."
+       "t": "Only if it's bulging with water, the power to that ceiling is off, and you can stand to the side with a bucket underneath. If you're unsure, keep out of the room and call."
       }
      ]
     },
     {
      "type": "h3",
-     "text": "A pipe burst while I was away. What should I do?",
+     "text": "Does Utah homeowners insurance cover a burst pipe?",
      "faq": true
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Shut the main valve, take photos and video before moving anything, check that the furnace is running, and call us. Water that sat for days may have turned into gray water and reached lower floors, so we test every room below the leak."
-      }
-     ]
-    },
-    {
-     "type": "h3",
-     "text": "Is water from a burst pipe clean?",
-     "faq": true
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Water from a supply line starts as Category 1 clean water. After 24 to 48 hours, or once it runs through dirty materials, it is treated as Category 2 and needs antimicrobial cleaning."
+       "t": "Most policies cover a sudden pipe burst. Claims can be denied if the home was left unheated or the leak was slow and ongoing. We give your adjuster photos, moisture maps and daily logs."
       }
      ]
     },
     {
      "type": "h2",
-     "text": "Pipe Burst Right Now in Midvale? Call 24/7"
+     "text": "Pipe Burst or Ceiling Leaking Right Now? Call (385) 488-1110"
     },
     {
      "type": "p",
      "segments": [
       {
-       "t": "Shut the main valve and call (385) 488-1110. Our Midvale crew is on call 24/7."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Related: "
-      },
-      {
-       "t": "emergency water removal",
-       "href": "/emergency-water-removal/"
-      },
-      {
-       "t": " \u00b7 "
-      },
-      {
-       "t": "flooded basement cleanup",
-       "href": "/flood-damage-restoration/"
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "segments": [
-      {
-       "t": "Serving Midvale and nearby: all of Midvale (84047), including Union, Fort Union, East Midvale, Bingham Junction and the Main Street area, plus "
-      },
-      {
-       "t": "Murray",
-       "href": "/areas/murray/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Sandy",
-       "href": "/areas/sandy/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Cottonwood Heights",
-       "href": "/areas/cottonwood-heights/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "West Jordan",
-       "href": "/areas/west-jordan/"
-      },
-      {
-       "t": ", "
-      },
-      {
-       "t": "Taylorsville",
-       "href": "/areas/taylorsville/"
-      },
-      {
-       "t": " and "
-      },
-      {
-       "t": "South Jordan",
-       "href": "/areas/south-jordan/"
-      },
-      {
-       "t": "."
+       "t": "Shut off the water and call. The crew is on call 24/7."
       }
      ]
     }
    ],
-   "copy_words": 1123,
-   "annotations": 15,
+   "copy_words": 1440,
+   "annotations": 3,
    "body_links": [
     {
      "anchor": "what to do when a pipe bursts",
      "href": "/blog/what-to-do-when-a-pipe-bursts/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "See how structural drying works",
+     "anchor": "water damage drying",
      "href": "/structural-drying/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     },
     {
-     "anchor": "Repair and rebuild drywall, flooring and paint",
+     "anchor": "water damage repair",
      "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "A ceiling stain below a bathroom",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Our leak detection service",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Read more about insurance claim help",
-     "href": "/water-damage-repair/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "how to prevent frozen pipes",
-     "href": "/burst-pipe-water-damage/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "emergency water removal",
-     "href": "/emergency-water-removal/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "flooded basement cleanup",
-     "href": "/flood-damage-restoration/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Murray",
-     "href": "/areas/murray/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Sandy",
-     "href": "/areas/sandy/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Cottonwood Heights",
-     "href": "/areas/cottonwood-heights/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "West Jordan",
-     "href": "/areas/west-jordan/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "Taylorsville",
-     "href": "/areas/taylorsville/",
-     "method": "consolidation"
-    },
-    {
-     "anchor": "South Jordan",
-     "href": "/areas/south-jordan/",
-     "method": "consolidation"
+     "method": "paste-2026-12"
     }
    ],
    "log": [],
