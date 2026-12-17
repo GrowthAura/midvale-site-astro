@@ -151,6 +151,8 @@ h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:52px;line-height:1
   .header-inner{gap:12px}
   .brand{gap:9px;min-width:0}
   .mobile-menu summary{padding:8px 13px}
+  .wrap{padding:0 14px}
+  .brand-text{max-width:10ch}
   .topbar-inner{font-size:20px}
   .closing{padding:28px 22px}
   .closing-text{font-size:23px}
