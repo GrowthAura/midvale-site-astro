@@ -1,29 +1,13 @@
 ---
-import {
-  SITE,
-  headerServices,
-  servicePages,
-  areaPages,
-  blogPages,
-  guidePages,
-  labelFor,
-  jsonLd,
-  canonicalFor,
-} from '../lib/site.js';
+import { SITE, servicePages, areaPages, labelFor, jsonLd, canonicalFor } from '../lib/site.js';
 import '../styles/global.css';
 import heroes from '../data/heroes.json';
-
 const { page } = Astro.props;
 const hero = heroes[page.slug];
 const canonical = canonicalFor(page.slug);
 const ld = jsonLd(page);
 const current = page.slug;
-/** Consolidation round 2026-12-12: 7 kept services. The header dropdown
- *  and the footer Services column both list all 7 (the old 10+10
- *  zero-overlap split no longer applies at this count). */
-const footerServices = servicePages;
 ---
-
 <!doctype html>
 <html lang="en">
   <head>
@@ -32,7 +16,8 @@ const footerServices = servicePages;
     <title>{page.seo_title}</title>
     <meta name="description" content={page.meta_description} />
     <link rel="canonical" href={canonical} />
-    <meta property="og:type" content={page.slug.startsWith('/blog/') ? 'article' : 'website'} />
+    {page.noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content="website" />
     <meta property="og:title" content={page.seo_title} />
     <meta property="og:description" content={page.meta_description} />
     <meta property="og:url" content={canonical} />
@@ -46,18 +31,24 @@ const footerServices = servicePages;
     <script type="application/ld+json" set:html={JSON.stringify(ld)} />
   </head>
   <body>
+    <div class="topbar">
+      <div class="wrap topbar-inner">
+        <span>Serving Midvale and the cities around it</span>
+        <span class="topbar-hours">Open 24 hours, every day</span>
+      </div>
+    </div>
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="/" aria-label="Water Damage Restoration Midvale, home">
-          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#E8A33D"/><path d="M32 10c8 10 14 17.5 14 26a14 14 0 1 1-28 0c0-8.5 6-16 14-26z" fill="#0B3B38"/><path d="M32 22c4.5 5.6 7.5 9.6 7.5 14a7.5 7.5 0 1 1-15 0c0-4.4 3-8.4 7.5-14z" fill="#E8A33D"/></svg>
-          <span>Water Damage<br />Restoration Midvale</span>
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#1d3557"/><path d="M14 44c6-8 12-8 18 0s12 8 18 0" stroke="#e9e2d5" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M14 30c6-8 12-8 18 0s12 8 18 0" stroke="#c1442e" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M32 8v10" stroke="#e9e2d5" stroke-width="5" stroke-linecap="round"/></svg>
+          <span class="brand-text">Water Damage<span>Restoration Midvale</span></span>
         </a>
         <nav class="main-nav" aria-label="Main">
           <ul>
             <li class="has-drop">
               <a href="/emergency-water-removal/" aria-haspopup="true">Services</a>
               <ul class="drop">
-                {headerServices.map((s) => (
+                {servicePages.map((s) => (
                   <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>
                 ))}
               </ul>
@@ -68,15 +59,7 @@ const footerServices = servicePages;
                 {areaPages.map((s) => (
                   <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>
                 ))}
-                <li><a href="/service-areas/" aria-current={current === '/service-areas/' ? 'page' : undefined}>All Service Areas</a></li>
-              </ul>
-            </li>
-            <li class="has-drop">
-              <a href="/blog/what-to-do-when-a-pipe-bursts/" aria-haspopup="true">Guides</a>
-              <ul class="drop">
-                {guidePages.map((s) => (
-                  <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>
-                ))}
+                <li><a href="/service-areas/">All Service Areas</a></li>
               </ul>
             </li>
             <li><a href="/about/" aria-current={current === '/about/' ? 'page' : undefined}>About</a></li>
@@ -88,160 +71,51 @@ const footerServices = servicePages;
           <summary>Menu</summary>
           <div class="mobile-links">
             <h2>Services</h2>
-            <ul>
-              {headerServices.map((s) => (
-                <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>
-              ))}
-            </ul>
+            <ul>{servicePages.map((s) => <li><a href={s.slug}>{labelFor(s)}</a></li>)}</ul>
             <h2>Areas</h2>
             <ul>
-              {areaPages.map((s) => (
-                <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>
-              ))}
+              {areaPages.map((s) => <li><a href={s.slug}>{labelFor(s)}</a></li>)}
               <li><a href="/service-areas/">All Service Areas</a></li>
             </ul>
-            <h2>Guides</h2>
-            <ul>
-              {guidePages.map((s) => (
-                <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>
-              ))}
-            </ul>
             <h2>Company</h2>
-            <ul>
-              <li><a href="/about/">About</a></li>
-              <li><a href="/contact/">Contact</a></li>
-            </ul>
+            <ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul>
           </div>
         </details>
       </div>
     </header>
-
     <slot />
-
     <footer class="site-footer">
       <div class="wrap">
-        <div class="footer-grid">
+        <div class="footer-top">
+          <div class="footer-brand-col">
+            <p class="footer-brand">Water Damage Restoration Midvale</p>
+            <p class="footer-line">Water, sewage, mold, fire and biohazard cleanup for Midvale and the six cities around it.</p>
+            <p class="footer-line">IICRC-certified technicians. Open 24 hours a day, 7 days a week.</p>
+            <a class="footer-phone" href={SITE.tel}>{SITE.phone}</a>
+          </div>
           <div class="footer-col">
             <h2>Services</h2>
-            <ul>
-              {footerServices.map((s) => (
-                <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>
-              ))}
-            </ul>
+            <ul>{servicePages.map((s) => <li><a href={s.slug}>{labelFor(s)}</a></li>)}</ul>
           </div>
           <div class="footer-col">
-            <h2>Areas We Serve</h2>
+            <h2>Areas</h2>
             <ul>
-              {areaPages.map((s) => (
-                <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>
-              ))}
-              <li><a href="/service-areas/" aria-current={current === '/service-areas/' ? 'page' : undefined}>All Service Areas</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h2>Guides</h2>
-            <ul>
-              {guidePages.map((s) => (
-                <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>
-              ))}
+              {areaPages.map((s) => <li><a href={s.slug}>{labelFor(s)}</a></li>)}
+              <li><a href="/service-areas/">Service Areas</a></li>
             </ul>
           </div>
           <div class="footer-col">
             <h2>Company</h2>
             <ul>
-              <li><a href="/" aria-current={current === '/' ? 'page' : undefined}>Home</a></li>
-              <li><a href="/about/" aria-current={current === '/about/' ? 'page' : undefined}>About</a></li>
-              <li><a href="/contact/" aria-current={current === '/contact/' ? 'page' : undefined}>Contact</a></li>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/contact/">Contact</a></li>
+              <li><a href="/privacy-policy/">Privacy Policy</a></li>
             </ul>
-            <a class="footer-phone" href={SITE.tel}>{SITE.phone}</a>
           </div>
         </div>
-        <div class="map-block">
-          <h2>Find Us</h2>
-          <div class="map-wrap">
-            <iframe
-              id="map-frame"
-              title="Map of the Midvale, Utah service area"
-              src="https://www.google.com/maps?q=Midvale,+UT+84047&output=embed"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen
-            ></iframe>
-            <div class="map-fallback" id="map-fallback">
-              <p class="map-fallback-title">Serving Midvale, Utah</p>
-              <p>Water damage restoration across Midvale and nearby areas in the Salt Lake Valley.</p>
-              <ul class="map-fallback-areas">
-                {areaPages.map((s) => (
-                  <li><a href={s.slug}>{labelFor(s)}</a></li>
-                ))}
-              </ul>
-              <a class="btn btn-gold" href={SITE.tel}>{SITE.phone}</a>
-            </div>
-          </div>
-        </div>
-        <script>
-          // Load-gated map fallback (design-fix round, F08): the Google
-          // embed is never removed. Two subtleties found by verification:
-          // (1) the iframe is loading="lazy", so a timer started at page
-          // load would wrongly fire for anyone who reads >6s before
-          // scrolling down — the check therefore arms only when the map
-          // block first comes near the viewport (IntersectionObserver,
-          // 200px margin). (2) the iframe's load event fires even when
-          // the embed FAILS (Chromium shows an error page inside the
-          // frame and that page's load fires; blocked vs allowed are
-          // indistinguishable via load/contentDocument/contentWindow —
-          // probed 2026-11-20). So success is NOT judged by load. The
-          // gate is a fetch probe (mode no-cors) against the same embed
-          // URL: it resolves when the network can reach Google and
-          // rejects (TypeError) when blocked/offline — probed in this
-          // VM. Resolve within 6s: leave the map alone. Reject, or no
-          // answer within 6s: show the styled service-area panel and
-          // hide the iframe so the block is never a void.
-          (function () {
-            var frame = document.getElementById('map-frame');
-            var fb = document.getElementById('map-fallback');
-            if (!frame || !fb) return;
-            var settled = false;
-            function showFallback() {
-              if (settled) return;
-              settled = true;
-              fb.classList.add('is-visible');
-              frame.style.display = 'none';
-            }
-            function probe() {
-              var ctl = ('AbortController' in window) ? new AbortController() : null;
-              var timer = setTimeout(function () {
-                if (ctl) ctl.abort();
-                showFallback();
-              }, 6000);
-              var opts = { mode: 'no-cors' };
-              if (ctl) opts.signal = ctl.signal;
-              fetch(frame.src, opts).then(function () {
-                clearTimeout(timer);
-                settled = true;
-              }).catch(function () {
-                clearTimeout(timer);
-                showFallback();
-              });
-            }
-            if ('IntersectionObserver' in window) {
-              var io = new IntersectionObserver(function (entries) {
-                if (entries[0].isIntersecting) { io.disconnect(); probe(); }
-              }, { rootMargin: '200px' });
-              io.observe(frame);
-            } else {
-              probe();
-            }
-          })();
-        </script>
-        <p class="footer-base">
-          <span class="footer-brand">Water Damage Restoration Midvale</span><br />
-          Water damage restoration in Midvale, Utah. Open 24 hours a day, 7 days a week.
-          Call <a href={SITE.tel} style="color: var(--gold-soft);">{SITE.phone}</a> any hour.
-        </p>
+        <p class="footer-base">Water Damage Restoration Midvale · Serving Midvale, Sandy, Murray, West Jordan, South Jordan, Taylorsville and Cottonwood Heights, Utah · <a href={SITE.tel}>{SITE.phone}</a></p>
       </div>
     </footer>
-
     <div class="call-bar"><a href={SITE.tel}>{SITE.phone}</a></div>
   </body>
 </html>
