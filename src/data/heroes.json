@@ -2,106 +2,144 @@
  "/": {
   "file": "hero-home.webp",
   "file800": "hero-home-800.webp",
-  "alt": "Two-story gray suburban house with white garage, front porch and green lawn under a spring sky"
+  "alt": "Technician extracting standing water in a home with flood-cut walls",
+  "body": "body-home.webp",
+  "bodyAlt": "Crew members reviewing the job beside containment plastic and drying equipment"
  },
  "/about/": {
   "file": "hero-about.webp",
   "file800": "hero-about-800.webp",
-  "alt": "Modern suburban house with mountain views at sunset"
+  "alt": "Restoration technician carrying drying equipment into a home",
+  "body": "body-about.webp",
+  "bodyAlt": "Air mover drying a room with exposed wall framing"
  },
  "/areas/cottonwood-heights/": {
   "file": "hero-areas-cottonwood-heights.webp",
   "file800": "hero-areas-cottonwood-heights-800.webp",
-  "alt": "Snow-covered Wasatch Mountains at sunset above a valley"
+  "alt": "Cottonwood Heights office buildings looking across the Salt Lake Valley",
+  "body": "body-areas-cottonwood-heights.webp",
+  "bodyAlt": "Homes at the foothills in Cottonwood Heights"
  },
  "/areas/murray/": {
   "file": "hero-areas-murray.webp",
   "file800": "hero-areas-murray-800.webp",
-  "alt": "Two-story dark blue-gray suburban house with a covered front porch, stone porch base, white fence and green lawn under a blue sky"
+  "alt": "Murray City Hall in Murray, Utah",
+  "body": "body-areas-murray.webp",
+  "bodyAlt": "Little Cottonwood Creek and a footbridge in Murray City Park"
  },
  "/areas/sandy/": {
   "file": "hero-areas-sandy.webp",
   "file800": "hero-areas-sandy-800.webp",
-  "alt": "Snow-covered suburban street with a brick house and an American flag on the porch"
+  "alt": "Autumn Wasatch mountains over Sandy, Utah treetops",
+  "body": "body-areas-sandy.webp",
+  "bodyAlt": "Jordan Commons plaza in Sandy with the Wasatch mountains at sunset"
  },
  "/areas/south-jordan/": {
   "file": "hero-areas-south-jordan.webp",
   "file800": "hero-areas-south-jordan-800.webp",
-  "alt": "Single-story tan suburban ranch house with a covered porch, white garage and green lawn under a blue sky"
+  "alt": "Sunrise over Oquirrh Lake in Daybreak, South Jordan",
+  "body": "body-areas-south-jordan.webp",
+  "bodyAlt": "Daybreak neighborhood street and park in South Jordan"
  },
  "/areas/taylorsville/": {
   "file": "hero-areas-taylorsville.webp",
   "file800": "hero-areas-taylorsville-800.webp",
-  "alt": "Two-story gray suburban house with white garage and stone base under a cloudy sky"
+  "alt": "Taylorsville street looking toward the snow-covered Wasatch Front",
+  "body": "body-areas-taylorsville.webp",
+  "bodyAlt": "Aerial view of Taylorsville residential streets"
  },
  "/areas/west-jordan/": {
   "file": "hero-areas-west-jordan.webp",
   "file800": "hero-areas-west-jordan-800.webp",
-  "alt": "Two-story stone and siding suburban house with white garage and green lawn under a clear blue sky"
- },
- "/blog/hidden-water-damage-signs/": {
-  "file": "hero-blog-hidden-water-damage-signs.webp",
-  "file800": "hero-blog-hidden-water-damage-signs-800.webp",
-  "alt": "Close-up of a cracked, stained concrete wall with peeling paint"
- },
- "/blog/water-damage-categories-classes/": {
-  "file": "hero-blog-water-damage-categories-classes.webp",
-  "file800": "hero-blog-water-damage-categories-classes-800.webp",
-  "alt": "Dining room with green walls and a glossy wet wood floor"
- },
- "/blog/what-to-do-when-a-pipe-bursts/": {
-  "file": "hero-blog-what-to-do-when-a-pipe-bursts.webp",
-  "file800": "hero-blog-what-to-do-when-a-pipe-bursts-800.webp",
-  "alt": "Empty living room with a glossy wet hardwood floor"
+  "alt": "West Jordan homes with the Oquirrh Mountains behind",
+  "body": "body-areas-west-jordan.webp",
+  "bodyAlt": "Garden plaza in West Jordan in autumn with mountains in the distance"
  },
  "/burst-pipe-water-damage/": {
   "file": "hero-burst-pipe-water-damage.webp",
   "file800": "hero-burst-pipe-water-damage-800.webp",
-  "alt": "Galley kitchen with white cabinets and a wet floor patch below the sink"
+  "alt": "Removed copper pipe sections split by freezing"
  },
  "/contact/": {
   "file": "hero-contact.webp",
   "file800": "hero-contact-800.webp",
-  "alt": "Two-story suburban house with a stone facade and warmly lit windows and front porch at dusk"
+  "alt": "Drying equipment and floor mats set up on a water damage job"
  },
  "/service-areas/": {
   "file": "hero-service-areas.webp",
   "file800": "hero-service-areas-800.webp",
-  "alt": "Snow-covered Wasatch mountain range above a valley town under a pale winter sky"
+  "alt": "Salt Lake Valley suburbs under the Wasatch Front",
+  "body": "body-service-areas.webp",
+  "bodyAlt": "Aerial view of the Salt Lake Valley between the Wasatch and Oquirrh ranges"
  },
  "/sewage-cleanup/": {
   "file": "hero-sewage-cleanup.webp",
   "file800": "hero-sewage-cleanup-800.webp",
-  "alt": "Murky water flowing through a concrete storm drain culvert"
- },
- "/water-damage-repair/": {
-  "file": "hero-water-damage-repair.webp",
-  "file800": "hero-water-damage-repair-800.webp",
-  "alt": "A gloved hand smoothing a wall with a plastering tool during water damage repair"
+  "alt": "Workers in protective suits cleaning a contaminated basement",
+  "body": "body-sewage-cleanup.webp",
+  "bodyAlt": "Worker in protective gear taping plastic containment sheeting"
  },
  "/mold-remediation/": {
   "file": "hero-mold-remediation.webp",
   "file800": "hero-mold-remediation-800.webp",
-  "alt": "Water-stained peeling paint on a weathered wall with rust-colored stains"
+  "alt": "Crew in protective suits removing carpet inside containment",
+  "body": "body-mold-remediation.webp",
+  "bodyAlt": "Worker in protective suit treating a room under containment"
  },
  "/emergency-water-removal/": {
   "file": "hero-emergency-water-removal.webp",
   "file800": "hero-emergency-water-removal-800.webp",
-  "alt": "Standing water across the hardwood floor of a living room during emergency water removal"
+  "alt": "Technician extracting water along a wall with a wand",
+  "body": "body-emergency-water-removal.webp",
+  "bodyAlt": "Crew members with a tablet beside containment plastic"
  },
  "/flood-damage-restoration/": {
   "file": "hero-flood-damage-restoration.webp",
   "file800": "hero-flood-damage-restoration-800.webp",
-  "alt": "Standing water covering the carpet of a living room with a fireplace after a flood"
+  "alt": "Chair and bucket standing in muddy floodwater in a basement",
+  "body": "body-flood-damage-restoration.webp",
+  "bodyAlt": "Muddy standing water and damaged contents in a flooded basement"
  },
  "/structural-drying/": {
   "file": "hero-structural-drying.webp",
   "file800": "hero-structural-drying-800.webp",
-  "alt": "Wet carpet sheen across a living room floor during structural drying"
+  "alt": "Dehumidifier, air scrubber and air mover drying a flood-cut room",
+  "body": "body-structural-drying.webp",
+  "bodyAlt": "Moisture meter resting on a dehumidifier"
  },
- "/blog/how-long-does-water-damage-take-to-dry/": {
-  "file": "hero-blog-how-long-does-water-damage-take-to-dry.webp",
-  "file800": "hero-blog-how-long-does-water-damage-take-to-dry-800.webp",
-  "alt": "Wet sheen across a light wood floor in an empty room during drying"
+ "/fire-damage-restoration/": {
+  "file": "hero-fire-damage-restoration.webp",
+  "file800": "hero-fire-damage-restoration-800.webp",
+  "alt": "Workers clearing charred debris inside a burned home",
+  "body": "body-fire-damage-restoration.webp",
+  "bodyAlt": "Worker removing soot-damaged wall material"
+ },
+ "/crime-scene-biohazard-cleanup/": {
+  "file": "hero-crime-scene-biohazard-cleanup.webp",
+  "file800": "hero-crime-scene-biohazard-cleanup-800.webp",
+  "alt": "Technicians in protective suits disinfecting a room",
+  "body": "body-crime-scene-biohazard-cleanup.webp",
+  "bodyAlt": "Technician holding a disinfectant sprayer indoors"
+ },
+ "/hoarding-cleanup/": {
+  "file": "hero-hoarding-cleanup.webp",
+  "file800": "hero-hoarding-cleanup-800.webp",
+  "alt": "Workers clearing a heavily hoarded kitchen",
+  "body": "body-hoarding-cleanup.webp",
+  "bodyAlt": "Workers sorting and clearing a densely hoarded room"
+ },
+ "/commercial-water-damage/": {
+  "file": "hero-commercial-water-damage.webp",
+  "file800": "hero-commercial-water-damage-800.webp",
+  "alt": "Office interior during water damage mitigation and drywall removal",
+  "body": "body-commercial-water-damage.webp",
+  "bodyAlt": "Plastic containment over office doorways and furniture"
+ },
+ "/insurance-claims-help/": {
+  "file": "hero-insurance-claims-help.webp",
+  "file800": "hero-insurance-claims-help-800.webp",
+  "alt": "Thermal imaging camera showing moisture in an opened wall",
+  "body": "body-insurance-claims-help.webp",
+  "bodyAlt": "Hands holding a tablet documenting damage and readings"
  }
 }
