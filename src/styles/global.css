@@ -130,7 +130,16 @@ h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:52px;line-height:1
 @media (max-width:1020px){
   .main-nav,.header-call{display:none}
   .mobile-menu{display:block}
-  .hero-grid{grid-template-columns:1fr;gap:32px;padding-top:36px;padding-bottom:40px}
+  .hero-grid{grid-template-columns:1fr;gap:22px;padding-top:32px;padding-bottom:40px}
+  /* mobile hero order: H1, intro, photo, then rest — photo on first screen */
+  .hero-text{display:contents}
+  .hero-grid h1{order:1;margin-bottom:0}
+  .hero-intro{order:2;margin-bottom:0}
+  .hero-photo{order:3}
+  .hero-photo img{aspect-ratio:16/10}
+  .hero-intro2{order:4;margin-bottom:0}
+  .hero-ctas{order:5;margin:4px 0 0}
+  .hero-trust{order:6}
   .card-grid{grid-template-columns:repeat(2,1fr)}
   .footer-top{grid-template-columns:1fr 1fr}
 }
@@ -143,17 +152,25 @@ h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:52px;line-height:1
   .article h3{font-size:23px}
   .card-grid{grid-template-columns:1fr}
   .footer-top{grid-template-columns:1fr;gap:28px}
-  .brand-text{font-size:20px}
-  .brand-mark{width:40px;height:40px}
-  .header-inner{gap:12px}
-  .brand{gap:9px;min-width:0}
-  .mobile-menu summary{padding:8px 13px}
+  .brand-text{font-size:20px;white-space:nowrap}
+  .brand-mark{width:42px;height:42px}
+  .header-inner{gap:12px;padding-top:10px;padding-bottom:10px}
+  .brand{gap:10px;min-width:0}
+  .mobile-menu summary{padding:7px 12px;line-height:1.25}
   .wrap{padding:0 14px}
-  .brand-text{max-width:10ch}
+  .header-inner{padding-top:9px;padding-bottom:9px}
+  .hero-grid{padding-top:26px;padding-bottom:34px;gap:20px}
   .closing{padding:28px 22px}
   .closing-text{font-size:23px}
   .call-bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--brick)}
   .call-bar a{display:block;text-align:center;color:#fff;text-decoration:none;font-weight:800;
     font-size:22px;padding:15px 10px calc(15px + env(safe-area-inset-bottom))}
   body{padding-bottom:64px}
+}
+@media (max-width:360px){
+  .brand-text{font-size:16px}
+  .brand-mark{width:38px;height:38px}
+  .brand{gap:8px}
+  .header-inner{gap:10px}
+  .mobile-menu summary{padding:7px 10px}
 }
