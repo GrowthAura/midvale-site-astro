@@ -21,20 +21,54 @@ const intro2 = page.slug === '/' && blocks[h1Idx + 2]?.type === 'p' ? blocks[h1I
 const used = new Set([h1, intro, intro2].filter(Boolean));
 const bodyBlocks = blocks.filter((b) => !used.has(b));
 const isHome = page.slug === '/';
+// H1 lockup: exactly two balanced lines on every page (owner order).
+// Split points chosen at phrase boundaries; words unchanged.
+const H1_LINES = {
+  '/': ['Water damage restoration', 'in Midvale, Utah'],
+  '/emergency-water-removal/': ['Emergency water removal and', 'water extraction in Midvale'],
+  '/burst-pipe-water-damage/': ['Burst pipe and leak', 'water damage in Midvale'],
+  '/flood-damage-restoration/': ['Flood cleanup and flooded', 'basements in Midvale'],
+  '/structural-drying/': ['Water mitigation and', 'structural drying in Midvale'],
+  '/sewage-cleanup/': ['Sewage backup', 'cleanup in Midvale'],
+  '/mold-remediation/': ['Mold remediation', 'in Midvale'],
+  '/fire-damage-restoration/': ['Fire and smoke damage', 'cleanup in Midvale'],
+  '/crime-scene-biohazard-cleanup/': ['Biohazard and crime', 'scene cleanup in Midvale'],
+  '/hoarding-cleanup/': ['Hoarding cleanup', 'in Midvale'],
+  '/commercial-water-damage/': ['Commercial water damage', 'restoration in Midvale'],
+  '/insurance-claims-help/': ['Help with your water', 'damage insurance claim'],
+  '/areas/sandy/': ['Water damage restoration', 'in Sandy, Utah'],
+  '/areas/murray/': ['Water damage restoration', 'in Murray, Utah'],
+  '/areas/west-jordan/': ['Water damage restoration', 'in West Jordan, Utah'],
+  '/areas/south-jordan/': ['Water damage restoration', 'in South Jordan, Utah'],
+  '/areas/taylorsville/': ['Water damage restoration', 'in Taylorsville, Utah'],
+  '/areas/cottonwood-heights/': ['Water damage restoration', 'in Cottonwood Heights, Utah'],
+  '/service-areas/': ['Where we', 'work'],
+  '/about/': ['About Water Damage', 'Restoration Midvale'],
+  '/contact/': ['Contact', 'us'],
+  '/privacy-policy/': ['Privacy', 'policy'],
+};
+const h1Lines = H1_LINES[page.slug] || [h1.text];
+const CITY = {
+  '/areas/sandy/': 'Sandy', '/areas/murray/': 'Murray', '/areas/west-jordan/': 'West Jordan',
+  '/areas/south-jordan/': 'South Jordan', '/areas/taylorsville/': 'Taylorsville',
+  '/areas/cottonwood-heights/': 'Cottonwood Heights',
+};
+const place = (CITY[page.slug] || 'Midvale') + ', Utah';
 ---
 <Layout page={page}>
   <main>
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-text">
-          <h1>{h1.text}</h1>
+          <p class="hero-eyebrow">{place}</p>
+          <h1>{h1Lines.map((line, i) => <span class={i === 1 ? 'h1-line h1-line--accent' : 'h1-line'}>{line}{i < h1Lines.length - 1 ? ' ' : ''}</span>)}</h1>
           {intro && <p class="hero-intro"><Segments segments={intro.segments} plainLinks /></p>}
           {intro2 && <p class="hero-intro2"><Segments segments={intro2.segments} plainLinks /></p>}
           <div class="hero-ctas">
             <a class="btn btn-call" href={SITE.tel}>{SITE.phone}</a>
             {isHome && <a class="btn btn-ghost" href="sms:+13854881110">Text us photos of the damage</a>}
           </div>
-          <p class="hero-trust">IICRC-certified technicians · Open 24/7</p>
+          <p class="hero-trust"><span>IICRC-certified technicians</span><span>Open 24/7</span></p>
         </div>
         {hero && (
           <figure class="hero-photo">
@@ -42,6 +76,7 @@ const isHome = page.slug === '/';
               srcset={hero.file800 ? '/images/' + hero.file800 + ' 800w, /images/' + hero.file + ' 1600w' : undefined}
               sizes="(max-width: 900px) 100vw, 52vw"
               alt={hero.alt} fetchpriority="high" decoding="async" />
+            <figcaption class="hero-photo-badge">{place}</figcaption>
           </figure>
         )}
       </div>

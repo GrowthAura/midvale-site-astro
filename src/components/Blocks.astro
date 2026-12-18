@@ -1,8 +1,10 @@
 ---
 import Segments from './Segments.astro';
 import heroes from '../data/heroes.json';
-// Renders plan blocks verbatim. Presentation only: FAQ pairs grouped,
-// homepage service list as photo cards, closing call line as a panel.
+// Renders plan blocks verbatim. Presentation only: sections grouped into
+// designed panels, FAQ pairs grouped, homepage service list as photo
+// cards, closing call line as a panel. Owner-ordered chrome: the
+// "Where we serve in [City]" Google Maps section on the 6 area pages.
 const { blocks, slug } = Astro.props;
 const skip = new Set();
 blocks.forEach((b, i) => {
@@ -12,69 +14,150 @@ blocks.forEach((b, i) => {
 const lastIdx = blocks.length - 1;
 const lastText = blocks[lastIdx]?.type === 'p' ? blocks[lastIdx].segments.map((s) => s.t).join('') : '';
 const isClosing = lastText.includes('(385) 488-1110') && slug !== '/contact/' && slug !== '/privacy-policy/';
+const closingBlock = isClosing ? blocks[lastIdx] : null;
+const mainBlocks = isClosing ? blocks.slice(0, lastIdx) : blocks;
 // body image slot: after the first h2 section's first paragraph
 const hero = heroes[slug];
 const bodyImg = hero?.body ? hero : null;
 let bodyImgAt = -1;
 if (bodyImg) {
-  const h2 = blocks.findIndex((b) => b.type === 'h2');
+  const h2 = mainBlocks.findIndex((b) => b.type === 'h2');
   if (h2 >= 0) {
-    for (let i = h2 + 1; i < blocks.length; i++) {
-      if (blocks[i].type === 'p') { bodyImgAt = i; break; }
-      if (blocks[i].type === 'h2') break;
+    for (let i = h2 + 1; i < mainBlocks.length; i++) {
+      if (mainBlocks[i].type === 'p') { bodyImgAt = i; break; }
+      if (mainBlocks[i].type === 'h2') break;
     }
   }
 }
 const CITY_HREF = { Sandy:'/areas/sandy/', Murray:'/areas/murray/', 'West Jordan':'/areas/west-jordan/',
   'South Jordan':'/areas/south-jordan/', Taylorsville:'/areas/taylorsville/', 'Cottonwood Heights':'/areas/cottonwood-heights/' };
+// Real named places per city (from each page's own copy where possible),
+// linked to that exact place on Google Maps. Owner-ordered section.
+const maps = (q) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+const SERVE = {
+  '/areas/sandy/': { city: 'Sandy', places: [
+    ['Dimple Dell Regional Park', '630 acres of parkland mid-city'],
+    ['The Shops at South Town', 'South Towne, State Street'],
+    ['Jordan Commons', 'South Towne area'],
+    ['Mountain America Expo Center', 'South Towne area'],
+    ['Sandy Amphitheater', 'East bench, near the canyons'],
+  ]},
+  '/areas/murray/': { city: 'Murray', places: [
+    ['Murray City Park', 'Heart of the city'],
+    ['Fashion Place Mall', 'State Street'],
+    ['Intermountain Medical Center', 'East side of the city'],
+    ['Murray North Station', 'Newer housing nearby'],
+    ['Historic Downtown Murray', 'State Street historic district'],
+  ]},
+  '/areas/west-jordan/': { city: 'West Jordan', places: [
+    ['Gardner Village', 'Older east side, near the river'],
+    ['Jordan Landing', 'Bangerter Highway'],
+    ['Welby', 'Newer west-side neighborhoods'],
+    ['Copper Hills', 'West side, near Mountain View Corridor'],
+    ['Jordan Hills', 'West side, near Mountain View Corridor'],
+  ]},
+  '/areas/south-jordan/': { city: 'South Jordan', places: [
+    ['Daybreak', 'West side, around Oquirrh Lake'],
+    ['Oquirrh Lake', 'Daybreak'],
+    ['Jordan River Parkway', 'Older east side'],
+    ['South Jordan FrontRunner Station', 'Near 10200 South'],
+    ['The District', 'South Jordan shopping district'],
+  ]},
+  '/areas/taylorsville/': { city: 'Taylorsville', places: [
+    ['Bennion Hill', 'Middle of the city'],
+    ['Salt Lake Community College Redwood Campus', 'Redwood Road'],
+    ['Valley Regional Park', '5400 South area'],
+    ['Taylorsville City Hall', 'City center'],
+    ['Jordan River Parkway', 'East side of the city'],
+  ]},
+  '/areas/cottonwood-heights/': { city: 'Cottonwood Heights', places: [
+    ['Fort Union Boulevard', 'North side, near I-215'],
+    ['Brighton High School', 'East bench neighborhoods'],
+    ['Old Mill', 'Big Cottonwood Canyon mouth'],
+    ['Big Cottonwood Canyon', 'East edge of the city'],
+    ['Little Cottonwood Canyon', 'Southeast edge of the city'],
+  ]},
+};
+const serve = SERVE[slug];
+// group blocks into sections (each h2 starts a designed panel)
+const groups = [];
+let cur = [];
+mainBlocks.forEach((b, i) => {
+  if (b.type === 'h2' && cur.length) { groups.push(cur); cur = []; }
+  cur.push({ b, i });
+});
+if (cur.length) groups.push(cur);
+// insert Where-we-serve before the final (FAQ) group on area pages
+const serveAt = serve ? groups.length - 1 : -1;
 ---
-{blocks.map((b, i) => {
-  if (skip.has(i)) return null;
-  const img = i === bodyImgAt ? (
-    <figure class="body-photo">
-      <img src={'/images/' + hero.body} alt={hero.bodyAlt || ''} loading="eager" fetchpriority="low" decoding="async" />
-    </figure>
-  ) : null;
-  if (i === lastIdx && isClosing) return (
-    <section class="closing">
-      <p class="closing-text"><Segments segments={b.segments} /></p>
-      <a class="btn btn-call" href="tel:+13854881110">(385) 488-1110</a>
+{groups.map((group, gi) => {
+  const hasCards = group.some(({ b }) => b.type === 'cards');
+  const panel = gi > 0 && !hasCards;
+  const cls = hasCards ? 'doc-sec doc-sec--plain' : panel ? (gi % 2 ? 'doc-sec doc-sec--panel' : 'doc-sec') : 'doc-sec doc-sec--lead';
+  const inner = group.map(({ b, i }) => {
+    if (skip.has(i)) return null;
+    const img = i === bodyImgAt ? (
+      <figure class="body-photo">
+        <img src={'/images/' + hero.body} alt={hero.bodyAlt || ''} loading="eager" fetchpriority="low" decoding="async" />
+      </figure>
+    ) : null;
+    if (b.type === 'h2') {
+      const href = slug === '/service-areas/' ? CITY_HREF[b.text] : null;
+      return <h2>{href ? <a href={href}>{b.text}</a> : b.text}</h2>;
+    }
+    if (b.type === 'h3' && b.faq) return (
+      <div class="faq-item"><h3>{b.text}</h3><p><Segments segments={blocks[i + 1].segments} /></p></div>
+    );
+    if (b.type === 'h3') return <h3>{b.text}</h3>;
+    if (b.type === 'p') return <>{<p><Segments segments={b.segments} /></p>}{img}</>;
+    if (b.type === 'ul') return (
+      <ul class={b.cls === 'service-lines' ? 'service-lines' : 'check-list'}>
+        {b.items.map((it) => <li><Segments segments={it} /></li>)}
+      </ul>
+    );
+    if (b.type === 'cards') return (
+      <div class="card-grid">
+        {b.items.map((it) => {
+          const h = heroes[it.href];
+          return (
+            <article class="card">
+              {h && <a class="card-photo" href={it.href} tabindex="-1" aria-hidden="true"><img src={'/images/' + (h.file800 || h.file)} alt="" loading="eager" decoding="async" /></a>}
+              <div class="card-body">
+                <h3><a href={it.href}>{it.title}</a></h3>
+                <p>{it.desc}</p>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    );
+    if (b.type === 'cta') return (
+      <div class="hero-ctas">
+        {b.buttons.map((btn) => <a class="btn btn-call" href={btn.tel}>{btn.label}</a>)}
+      </div>
+    );
+    return null;
+  });
+  const serveSection = gi === serveAt ? (
+    <section class="doc-sec doc-sec--serve">
+      <h2>Where we serve in {serve.city}</h2>
+      <div class="serve-grid">
+        {serve.places.map(([name, note]) => (
+          <a class="serve-card" href={maps(name + ' ' + serve.city + ' UT')} target="_blank" rel="noopener">
+            <svg class="serve-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+            <span class="serve-name">{name}</span>
+            <span class="serve-note">{note}</span>
+            <span class="serve-link">Google Maps ↗</span>
+          </a>
+        ))}
+      </div>
     </section>
-  );
-  if (b.type === 'h2') {
-    const href = slug === '/service-areas/' ? CITY_HREF[b.text] : null;
-    return <h2>{href ? <a href={href}>{b.text}</a> : b.text}</h2>;
-  }
-  if (b.type === 'h3' && b.faq) return (
-    <div class="faq-item"><h3>{b.text}</h3><p><Segments segments={blocks[i + 1].segments} /></p></div>
-  );
-  if (b.type === 'h3') return <h3>{b.text}</h3>;
-  if (b.type === 'p') return <>{<p><Segments segments={b.segments} /></p>}{img}</>;
-  if (b.type === 'ul') return (
-    <ul class={b.cls === 'service-lines' ? 'service-lines' : 'check-list'}>
-      {b.items.map((it) => <li><Segments segments={it} /></li>)}
-    </ul>
-  );
-  if (b.type === 'cards') return (
-    <div class="card-grid">
-      {b.items.map((it) => {
-        const h = heroes[it.href];
-        return (
-          <article class="card">
-            {h && <a class="card-photo" href={it.href} tabindex="-1" aria-hidden="true"><img src={'/images/' + (h.file800 || h.file)} alt="" loading="eager" decoding="async" /></a>}
-            <div class="card-body">
-              <h3><a href={it.href}>{it.title}</a></h3>
-              <p>{it.desc}</p>
-            </div>
-          </article>
-        );
-      })}
-    </div>
-  );
-  if (b.type === 'cta') return (
-    <div class="hero-ctas">
-      {b.buttons.map((btn) => <a class="btn btn-call" href={btn.tel}>{btn.label}</a>)}
-    </div>
-  );
-  return null;
+  ) : null;
+  return <>{serveSection}<section class={cls}>{inner}</section></>;
 })}
+{closingBlock && (
+  <section class="closing">
+    <p class="closing-text"><Segments segments={closingBlock.segments} /></p>
+    <a class="btn btn-call" href="tel:+13854881110">(385) 488-1110</a>
+  </section>
+)}
