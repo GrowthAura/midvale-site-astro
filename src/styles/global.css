@@ -131,14 +131,16 @@ h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:52px;line-height:1
   .main-nav,.header-call{display:none}
   .mobile-menu{display:block}
   .hero-grid{grid-template-columns:1fr;gap:22px;padding-top:32px;padding-bottom:40px}
-  /* mobile hero order: H1, intro, photo, then rest — photo on first screen */
+  /* mobile hero order: H1, intro, call CTA, photo, then rest — CTA high for CTR (owner order 2026-12-18) */
   .hero-text{display:contents}
   .hero-grid h1{order:1;margin-bottom:0}
   .hero-intro{order:2;margin-bottom:0}
-  .hero-photo{order:3}
+  .hero-ctas{order:3;margin:2px 0 0;flex-direction:column;align-items:stretch;gap:12px;max-width:640px}
+  .hero-ctas .btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:60px}
+  .hero-ctas .btn-call{font-size:23px;padding:16px 20px}
+  .hero-photo{order:4}
   .hero-photo img{aspect-ratio:16/10}
-  .hero-intro2{order:4;margin-bottom:0}
-  .hero-ctas{order:5;margin:4px 0 0}
+  .hero-intro2{order:5;margin-bottom:0}
   .hero-trust{order:6}
   .card-grid{grid-template-columns:repeat(2,1fr)}
   .footer-top{grid-template-columns:1fr 1fr}
