@@ -3,12 +3,12 @@
 // bold spans (2026-12 consolidation pastes use **lead-ins**) and
 // paste-annotation links only. No rel="nofollow" — all internal links
 // are plain dofollow. Words unchanged; <strong> is presentation.
-const { segments } = Astro.props;
+const { segments, plainLinks = false } = Astro.props;
 ---
 
 <>
   {segments.map((s) =>
-    s.href ? (
+    s.href && !plainLinks ? (
       s.b ? (
         <a href={s.href}><strong>{s.t}</strong></a>
       ) : (

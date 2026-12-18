@@ -28,8 +28,8 @@ const isHome = page.slug === '/';
       <div class="wrap hero-grid">
         <div class="hero-text">
           <h1>{h1.text}</h1>
-          {intro && <p class="hero-intro"><Segments segments={intro.segments} /></p>}
-          {intro2 && <p class="hero-intro2"><Segments segments={intro2.segments} /></p>}
+          {intro && <p class="hero-intro"><Segments segments={intro.segments} plainLinks /></p>}
+          {intro2 && <p class="hero-intro2"><Segments segments={intro2.segments} plainLinks /></p>}
           <div class="hero-ctas">
             <a class="btn btn-call" href={SITE.tel}>{SITE.phone}</a>
             {isHome && <a class="btn btn-ghost" href="sms:+13854881110">Text us photos of the damage</a>}

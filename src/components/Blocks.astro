@@ -32,7 +32,7 @@ const CITY_HREF = { Sandy:'/areas/sandy/', Murray:'/areas/murray/', 'West Jordan
   if (skip.has(i)) return null;
   const img = i === bodyImgAt ? (
     <figure class="body-photo">
-      <img src={'/images/' + hero.body} alt={hero.bodyAlt || ''} loading="lazy" decoding="async" />
+      <img src={'/images/' + hero.body} alt={hero.bodyAlt || ''} loading="eager" fetchpriority="low" decoding="async" />
     </figure>
   ) : null;
   if (i === lastIdx && isClosing) return (
@@ -61,7 +61,7 @@ const CITY_HREF = { Sandy:'/areas/sandy/', Murray:'/areas/murray/', 'West Jordan
         const h = heroes[it.href];
         return (
           <article class="card">
-            {h && <a class="card-photo" href={it.href} tabindex="-1" aria-hidden="true"><img src={'/images/' + (h.file800 || h.file)} alt="" loading="lazy" decoding="async" /></a>}
+            {h && <a class="card-photo" href={it.href} tabindex="-1" aria-hidden="true"><img src={'/images/' + (h.file800 || h.file)} alt="" loading="eager" decoding="async" /></a>}
             <div class="card-body">
               <h3><a href={it.href}>{it.title}</a></h3>
               <p>{it.desc}</p>
