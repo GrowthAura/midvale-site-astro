@@ -24,41 +24,34 @@ const isHome = page.slug === '/';
 // H1 lockup: exactly two balanced lines on every page (owner order).
 // Split points chosen at phrase boundaries; words unchanged.
 const H1_LINES = {
-  '/': ['Water damage restoration', 'in Midvale, Utah'],
-  '/emergency-water-removal/': ['Emergency water removal and', 'water extraction in Midvale'],
-  '/burst-pipe-water-damage/': ['Burst pipe and leak', 'water damage in Midvale'],
-  '/flood-damage-restoration/': ['Flood cleanup and flooded', 'basements in Midvale'],
-  '/structural-drying/': ['Water mitigation and', 'structural drying in Midvale'],
-  '/sewage-cleanup/': ['Sewage backup', 'cleanup in Midvale'],
-  '/mold-remediation/': ['Mold remediation', 'in Midvale'],
-  '/fire-damage-restoration/': ['Fire and smoke damage', 'cleanup in Midvale'],
-  '/crime-scene-biohazard-cleanup/': ['Biohazard and crime', 'scene cleanup in Midvale'],
-  '/hoarding-cleanup/': ['Hoarding cleanup', 'in Midvale'],
-  '/commercial-water-damage/': ['Commercial water damage', 'restoration in Midvale'],
-  '/insurance-claims-help/': ['Help with your water', 'damage insurance claim'],
-  '/areas/sandy/': ['Water damage restoration', 'in Sandy, Utah'],
-  '/areas/murray/': ['Water damage restoration', 'in Murray, Utah'],
-  '/areas/west-jordan/': ['Water damage restoration', 'in West Jordan, Utah'],
-  '/areas/south-jordan/': ['Water damage restoration', 'in South Jordan, Utah'],
-  '/areas/taylorsville/': ['Water damage restoration', 'in Taylorsville, Utah'],
-  '/areas/cottonwood-heights/': ['Water damage restoration', 'in Cottonwood Heights, Utah'],
-  '/service-areas/': ['Where we', 'work'],
+  '/': ['Water Damage Restoration', 'in Midvale, Utah'],
+  '/emergency-water-removal/': ['Emergency Water Removal', 'in Midvale'],
+  '/water-heater-leak-cleanup/': ['Water Heater Leak Cleanup', 'in Midvale'],
+  '/ceiling-water-damage/': ['Ceiling Water Damage', 'in Midvale'],
+  '/structural-drying/': ['Structural Drying', 'in Midvale'],
+  '/mold-remediation/': ['Mold Remediation', 'in Midvale'],
+  '/areas/sandy/': ['Water Damage Restoration', 'in Sandy, Utah'],
+  '/areas/west-jordan/': ['Water Damage Restoration', 'in West Jordan, Utah'],
+  '/areas/south-jordan/': ['Water Damage Restoration', 'in South Jordan, Utah'],
   '/about/': ['About Water Damage', 'Restoration Midvale'],
-  '/contact/': ['Contact', 'us'],
-  '/privacy-policy/': ['Privacy', 'policy'],
+  '/contact/': ['Contact Water Damage', 'Restoration Midvale'],
+  '/privacy-policy/': ['Privacy', 'Policy'],
+  '/areas/south-salt-lake/': ['Water Damage Restoration', 'in South Salt Lake, Utah'],
+  '/areas/park-city/': ['Water Damage Restoration', 'in Park City, Utah'],
 };
 const h1Lines = H1_LINES[page.slug] || [h1.text];
 const CITY = {
-  '/areas/sandy/': 'Sandy', '/areas/murray/': 'Murray', '/areas/west-jordan/': 'West Jordan',
-  '/areas/south-jordan/': 'South Jordan', '/areas/taylorsville/': 'Taylorsville',
-  '/areas/cottonwood-heights/': 'Cottonwood Heights',
+  '/areas/sandy/': 'Sandy', '/areas/south-jordan/': 'South Jordan', '/areas/west-jordan/': 'West Jordan',
+  '/areas/south-salt-lake/': 'South Salt Lake', '/areas/park-city/': 'Park City',
 };
 const place = (CITY[page.slug] || 'Midvale') + ', Utah';
 ---
 <Layout page={page}>
   <main>
     <section class="hero">
-      <div class="wrap hero-grid">
+      <div class="hero-orb hero-orb--1"></div><div class="hero-orb hero-orb--2"></div>
+      <div class="hero-orb hero-orb--3"></div><div class="hero-orb hero-orb--4"></div>
+      <div class="hero-grid wrap">
         <div class="hero-text">
           <p class="hero-eyebrow">{place}</p>
           <h1>{h1Lines.map((line, i) => <span class={i === 1 ? 'h1-line h1-line--accent' : 'h1-line'}>{line}{i < h1Lines.length - 1 ? ' ' : ''}</span>)}</h1>
@@ -70,15 +63,7 @@ const place = (CITY[page.slug] || 'Midvale') + ', Utah';
           </div>
           <p class="hero-trust"><span>IICRC-certified technicians</span><span>Open 24/7</span></p>
         </div>
-        {hero && (
-          <figure class="hero-photo">
-            <img src={'/images/' + hero.file}
-              srcset={hero.file800 ? '/images/' + hero.file800 + ' 800w, /images/' + hero.file + ' 1600w' : undefined}
-              sizes="(max-width: 900px) 100vw, 52vw"
-              alt={hero.alt} fetchpriority="high" decoding="async" />
-            <figcaption class="hero-photo-badge">{place}</figcaption>
-          </figure>
-        )}
+        
       </div>
     </section>
     <div class="wrap article">

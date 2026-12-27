@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://waterdamagerestorationmidvale.site',
+  site: 'https://www.waterdamagerestorationmidvale.site',
   output: 'static',
 });

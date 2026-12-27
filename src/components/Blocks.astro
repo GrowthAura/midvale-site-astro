@@ -13,12 +13,12 @@ blocks.forEach((b, i) => {
 // closing panel: last block is a p containing the phone (not contact/privacy)
 const lastIdx = blocks.length - 1;
 const lastText = blocks[lastIdx]?.type === 'p' ? blocks[lastIdx].segments.map((s) => s.t).join('') : '';
-const isClosing = lastText.includes('(385) 488-1110') && slug !== '/contact/' && slug !== '/privacy-policy/';
+const isClosing = (lastText.includes('(385) 488-1110') || lastText.includes('385-488-1110')) && slug !== '/contact/' && slug !== '/privacy-policy/';
 const closingBlock = isClosing ? blocks[lastIdx] : null;
 const mainBlocks = isClosing ? blocks.slice(0, lastIdx) : blocks;
 // body image slot: after the first h2 section's first paragraph
 const hero = heroes[slug];
-const bodyImg = hero?.body ? hero : null;
+const bodyImg = hero?.body && slug !== '/' ? hero : null; // new homepage uses its own no-people images
 let bodyImgAt = -1;
 if (bodyImg) {
   const h2 = mainBlocks.findIndex((b) => b.type === 'h2');
@@ -29,8 +29,8 @@ if (bodyImg) {
     }
   }
 }
-const CITY_HREF = { Sandy:'/areas/sandy/', Murray:'/areas/murray/', 'West Jordan':'/areas/west-jordan/',
-  'South Jordan':'/areas/south-jordan/', Taylorsville:'/areas/taylorsville/', 'Cottonwood Heights':'/areas/cottonwood-heights/' };
+const CITY_HREF = { Sandy:'/areas/sandy/', 'South Jordan':'/areas/south-jordan/', 'West Jordan':'/areas/west-jordan/',
+  'South Salt Lake':'/areas/south-salt-lake/', 'Park City':'/areas/park-city/' };
 // Real named places per city (from each page's own copy where possible),
 // linked to that exact place on Google Maps. Owner-ordered section.
 const maps = (q) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
@@ -41,13 +41,6 @@ const SERVE = {
     ['Jordan Commons', 'South Towne area'],
     ['Mountain America Expo Center', 'South Towne area'],
     ['Sandy Amphitheater', 'East bench, near the canyons'],
-  ]},
-  '/areas/murray/': { city: 'Murray', places: [
-    ['Murray City Park', 'Heart of the city'],
-    ['Fashion Place Mall', 'State Street'],
-    ['Intermountain Medical Center', 'East side of the city'],
-    ['Murray North Station', 'Newer housing nearby'],
-    ['Historic Downtown Murray', 'State Street historic district'],
   ]},
   '/areas/west-jordan/': { city: 'West Jordan', places: [
     ['Gardner Village', 'Older east side, near the river'],
@@ -63,21 +56,21 @@ const SERVE = {
     ['South Jordan FrontRunner Station', 'Near 10200 South'],
     ['The District', 'South Jordan shopping district'],
   ]},
-  '/areas/taylorsville/': { city: 'Taylorsville', places: [
-    ['Bennion Hill', 'Middle of the city'],
-    ['Salt Lake Community College Redwood Campus', 'Redwood Road'],
-    ['Valley Regional Park', '5400 South area'],
-    ['Taylorsville City Hall', 'City center'],
-    ['Jordan River Parkway', 'East side of the city'],
-  ]},
-  '/areas/cottonwood-heights/': { city: 'Cottonwood Heights', places: [
-    ['Fort Union Boulevard', 'North side, near I-215'],
-    ['Brighton High School', 'East bench neighborhoods'],
-    ['Old Mill', 'Big Cottonwood Canyon mouth'],
-    ['Big Cottonwood Canyon', 'East edge of the city'],
-    ['Little Cottonwood Canyon', 'Southeast edge of the city'],
-  ]},
 };
+SERVE['/areas/south-salt-lake/'] = { city: 'South Salt Lake', places: [
+    ['Fitts Park', 'South side of the city'],
+    ['Columbus Community Center', '300 East area'],
+    ['South Salt Lake City Hall', 'State Street'],
+    ['Central Park', '3300 South area'],
+    ['Jordan River Parkway', 'West side of the city'],
+  ]};
+SERVE['/areas/park-city/'] = { city: 'Park City', places: [
+    ['Historic Main Street', 'Old Town'],
+    ['Park City Mountain Resort', 'Old Town lifts'],
+    ['Deer Valley Resort', 'East side of town'],
+    ['Utah Olympic Park', 'Kimball Junction side'],
+    ['Kimball Junction', 'Basin, 84098'],
+  ]};
 const serve = SERVE[slug];
 // group blocks into sections (each h2 starts a designed panel)
 const groups = [];
@@ -115,16 +108,34 @@ const serveAt = serve ? groups.length - 1 : -1;
         {b.items.map((it) => <li><Segments segments={it} /></li>)}
       </ul>
     );
+    if (b.type === 'ol') return (
+      <ol class="steps">{b.items.map((it) => <li><Segments segments={it} /></li>)}</ol>
+    );
+    if (b.type === 'table') return (
+      <div class="table-wrap"><table class="doc-table">
+        <thead><tr>{b.head.map((c) => <th>{c}</th>)}</tr></thead>
+        <tbody>{b.rows.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+      </table></div>
+    );
+    if (b.type === 'cta-line') return (
+      <div class="cta-line"><p>{b.text}</p><a class="btn btn-call" href="tel:+13854881110">(385) 488-1110</a></div>
+    );
+    if (b.type === 'img') return (
+      <figure class="body-photo"><img src={'/images/' + b.file}
+        srcset={'/images/' + b.file800 + ' 800w, /images/' + b.file + ' 1400w'}
+        sizes="(max-width: 900px) 100vw, 940px" alt={b.alt} loading="lazy" decoding="async" /></figure>
+    );
     if (b.type === 'cards') return (
       <div class="card-grid">
         {b.items.map((it) => {
           const h = heroes[it.href];
           return (
             <article class="card">
-              {h && <a class="card-photo" href={it.href} tabindex="-1" aria-hidden="true"><img src={'/images/' + (h.file800 || h.file)} alt="" loading="eager" decoding="async" /></a>}
+              {it.desc && h ? <a class="card-photo" href={it.href} tabindex="-1" aria-hidden="true"><img src={'/images/' + (h.file800 || h.file)} alt="" loading="lazy" decoding="async" /></a>
+              : <a class="card-icon" href={it.href} tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3c0 0-6.5 7-6.5 11a6.5 6.5 0 0 0 13 0C18.5 10 12 3 12 3z"/><path d="M8.5 14.5c1.2-1.2 2.3-1.2 3.5 0s2.3 1.2 3.5 0"/></svg></a>}
               <div class="card-body">
                 <h3><a href={it.href}>{it.title}</a></h3>
-                <p>{it.desc}</p>
+                {it.desc ? <p>{it.desc}</p> : <a class="card-arrow" href={it.href}>See the page →</a>}
               </div>
             </article>
           );

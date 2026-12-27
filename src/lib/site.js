@@ -4,7 +4,7 @@ import heroes from '../data/heroes.json';
 export const SITE = {
   brand: 'Water Damage Restoration Midvale',
   domain: 'waterdamagerestorationmidvale.site',
-  base: 'https://waterdamagerestorationmidvale.site',
+  base: 'https://www.waterdamagerestorationmidvale.site',
   phone: '(385) 488-1110',
   tel: 'tel:+13854881110',
   city: 'Midvale', state: 'UT', zip: '84047',
@@ -13,21 +13,15 @@ export const pages = pagesData.pages;
 export const bySlug = new Map(pages.map((p) => [p.slug, p]));
 export function canonicalFor(slug) { return `${SITE.base}${slug === '/' ? '/' : slug}`; }
 
-const CITY = { murray:'Murray', sandy:'Sandy', 'cottonwood-heights':'Cottonwood Heights',
-  'west-jordan':'West Jordan', taylorsville:'Taylorsville', 'south-jordan':'South Jordan' };
+const CITY = { sandy:'Sandy', 'south-jordan':'South Jordan', 'west-jordan':'West Jordan',
+  'south-salt-lake':'South Salt Lake', 'park-city':'Park City' };
 const LABELS = {
-  '/':'Home','/about/':'About','/contact/':'Contact','/service-areas/':'Service Areas',
+  '/':'Home','/about/':'About','/contact/':'Contact',
   '/privacy-policy/':'Privacy Policy',
   '/emergency-water-removal/':'Emergency Water Removal',
-  '/burst-pipe-water-damage/':'Burst Pipes and Leaks',
-  '/flood-damage-restoration/':'Flooded Basements',
-  '/structural-drying/':'Drying and Mitigation',
-  '/sewage-cleanup/':'Sewage Cleanup','/mold-remediation/':'Mold Remediation',
-  '/fire-damage-restoration/':'Fire and Smoke Damage',
-  '/crime-scene-biohazard-cleanup/':'Biohazard Cleanup',
-  '/hoarding-cleanup/':'Hoarding Cleanup',
-  '/commercial-water-damage/':'Commercial Water Damage',
-  '/insurance-claims-help/':'Insurance Claim Help',
+  '/water-heater-leak-cleanup/':'Water Heater Leak Cleanup',
+  '/ceiling-water-damage/':'Ceiling Water Damage',
+  '/structural-drying/':'Drying and Mitigation','/mold-remediation/':'Mold Remediation',
 };
 export function labelFor(page) {
   if (LABELS[page.slug]) return LABELS[page.slug];
@@ -37,14 +31,12 @@ export function labelFor(page) {
 }
 const pick = (slugs) => slugs.map((s) => bySlug.get(s)).filter(Boolean);
 export const servicePages = pick([
-  '/emergency-water-removal/','/burst-pipe-water-damage/','/flood-damage-restoration/',
-  '/structural-drying/','/sewage-cleanup/','/mold-remediation/','/fire-damage-restoration/',
-  '/crime-scene-biohazard-cleanup/','/hoarding-cleanup/','/commercial-water-damage/',
-  '/insurance-claims-help/']);
+  '/emergency-water-removal/','/structural-drying/','/mold-remediation/',
+  '/water-heater-leak-cleanup/','/ceiling-water-damage/']);
 export const areaPages = pick([
-  '/areas/sandy/','/areas/murray/','/areas/west-jordan/','/areas/south-jordan/',
-  '/areas/taylorsville/','/areas/cottonwood-heights/']);
-export const AREA_CITIES = ['Midvale','Sandy','Murray','West Jordan','South Jordan','Taylorsville','Cottonwood Heights'];
+  '/areas/sandy/','/areas/south-jordan/','/areas/west-jordan/',
+  '/areas/south-salt-lake/','/areas/park-city/']);
+export const AREA_CITIES = ['Midvale','Sandy','South Jordan','West Jordan','South Salt Lake','Park City','Murray','Taylorsville','Cottonwood Heights'];
 
 export function plainText(segments) { return segments.map((s) => s.t).join(''); }
 export function faqPairs(page) {
@@ -60,16 +52,10 @@ const BIZ_ID = `${SITE.base}/#business`;
 const SITE_ID = `${SITE.base}/#website`;
 const SERVICE_TYPE = {
   '/emergency-water-removal/':'Emergency water removal',
-  '/burst-pipe-water-damage/':'Burst pipe and leak water damage cleanup',
-  '/flood-damage-restoration/':'Flood cleanup and flooded basement cleanup',
+  '/water-heater-leak-cleanup/':'Water heater leak cleanup',
+  '/ceiling-water-damage/':'Ceiling water damage cleanup',
   '/structural-drying/':'Water mitigation and structural drying',
-  '/sewage-cleanup/':'Sewage backup cleanup',
   '/mold-remediation/':'Mold remediation',
-  '/fire-damage-restoration/':'Fire and smoke damage cleanup',
-  '/crime-scene-biohazard-cleanup/':'Biohazard and crime scene cleanup',
-  '/hoarding-cleanup/':'Hoarding cleanup',
-  '/commercial-water-damage/':'Commercial water damage restoration',
-  '/insurance-claims-help/':'Water damage insurance claim help',
 };
 /** Schema per Dec 2026 plan: HomeAndConstructionBusiness (no streetAddress —
  *  no staffed address confirmed), Service per page, BreadcrumbList,
@@ -95,7 +81,6 @@ export function jsonLd(page) {
   if (!isHome) {
     const crumbs = [{ name:'Home', item:`${SITE.base}/` }];
     if (areaCity) {
-      crumbs.push({ name:'Service Areas', item:`${SITE.base}/service-areas/` });
       crumbs.push({ name:areaCity, item:canonical });
     } else crumbs.push({ name:labelFor(page), item:canonical });
     breadcrumb = { '@type':'BreadcrumbList','@id':`${canonical}#breadcrumb`,
@@ -122,8 +107,6 @@ export function jsonLd(page) {
     graph.push({ '@type':'AboutPage','@id':`${canonical}#aboutpage`,name:page.seo_title,url:canonical,isPartOf:{ '@id':SITE_ID },mainEntity:bizRef });
   } else if (slug === '/contact/') {
     graph.push({ '@type':'ContactPage','@id':`${canonical}#contactpage`,name:page.seo_title,url:canonical,isPartOf:{ '@id':SITE_ID },mainEntity:bizRef });
-  } else if (slug === '/service-areas/') {
-    graph.push({ '@type':'CollectionPage','@id':`${canonical}#collectionpage`,name:page.seo_title,url:canonical,isPartOf:{ '@id':SITE_ID },about:bizRef });
   }
   const faqs = faqPairs(page);
   if (faqs.length) graph.push({ '@type':'FAQPage','@id':`${canonical}#faq`,isPartOf:{ '@id':SITE_ID },

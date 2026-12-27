@@ -7,139 +7,58 @@
   "bodyAlt": "Crew members reviewing the job beside containment plastic and drying equipment"
  },
  "/about/": {
-  "file": "hero-about.webp",
-  "file800": "hero-about-800.webp",
-  "alt": "Restoration technician carrying drying equipment into a home",
-  "body": "body-about.webp",
-  "bodyAlt": "Air mover drying a room with exposed wall framing"
- },
- "/areas/cottonwood-heights/": {
-  "file": "hero-areas-cottonwood-heights.webp",
-  "file800": "hero-areas-cottonwood-heights-800.webp",
-  "alt": "Cottonwood Heights office buildings looking across the Salt Lake Valley",
-  "body": "body-areas-cottonwood-heights.webp",
-  "bodyAlt": "Homes at the foothills in Cottonwood Heights"
- },
- "/areas/murray/": {
-  "file": "hero-areas-murray.webp",
-  "file800": "hero-areas-murray-800.webp",
-  "alt": "Murray City Hall in Murray, Utah",
-  "body": "body-areas-murray.webp",
-  "bodyAlt": "Little Cottonwood Creek and a footbridge in Murray City Park"
+  "file": "drying-equipment-midvale-garage.jpg",
+  "file800": "drying-equipment-midvale-garage-800.jpg",
+  "alt": "Drying equipment ready in a Midvale garage"
  },
  "/areas/sandy/": {
-  "file": "hero-areas-sandy.webp",
-  "file800": "hero-areas-sandy-800.webp",
-  "alt": "Autumn Wasatch mountains over Sandy, Utah treetops",
-  "body": "body-areas-sandy.webp",
-  "bodyAlt": "Jordan Commons plaza in Sandy with the Wasatch mountains at sunset"
+  "file": "sandy-utah-east-bench-homes.jpg",
+  "file800": "sandy-utah-east-bench-homes-800.jpg",
+  "alt": "Snowy east bench homes in Sandy, Utah below the Wasatch mountains"
  },
  "/areas/south-jordan/": {
-  "file": "hero-areas-south-jordan.webp",
-  "file800": "hero-areas-south-jordan-800.webp",
-  "alt": "Sunrise over Oquirrh Lake in Daybreak, South Jordan",
-  "body": "body-areas-south-jordan.webp",
-  "bodyAlt": "Daybreak neighborhood street and park in South Jordan"
- },
- "/areas/taylorsville/": {
-  "file": "hero-areas-taylorsville.webp",
-  "file800": "hero-areas-taylorsville-800.webp",
-  "alt": "Taylorsville street looking toward the snow-covered Wasatch Front",
-  "body": "body-areas-taylorsville.webp",
-  "bodyAlt": "Aerial view of Taylorsville residential streets"
+  "file": "south-jordan-daybreak-lake-homes.jpg",
+  "file800": "south-jordan-daybreak-lake-homes-800.jpg",
+  "alt": "Daybreak townhomes beside Oquirrh Lake in South Jordan, Utah"
  },
  "/areas/west-jordan/": {
-  "file": "hero-areas-west-jordan.webp",
-  "file800": "hero-areas-west-jordan-800.webp",
-  "alt": "West Jordan homes with the Oquirrh Mountains behind",
-  "body": "body-areas-west-jordan.webp",
-  "bodyAlt": "Garden plaza in West Jordan in autumn with mountains in the distance"
- },
- "/burst-pipe-water-damage/": {
-  "file": "hero-burst-pipe-water-damage.webp",
-  "file800": "hero-burst-pipe-water-damage-800.webp",
-  "alt": "Removed copper pipe sections split by freezing"
- },
- "/contact/": {
-  "file": "hero-contact.webp",
-  "file800": "hero-contact-800.webp",
-  "alt": "Drying equipment and floor mats set up on a water damage job"
- },
- "/service-areas/": {
-  "file": "hero-service-areas.webp",
-  "file800": "hero-service-areas-800.webp",
-  "alt": "Salt Lake Valley suburbs under the Wasatch Front",
-  "body": "body-service-areas.webp",
-  "bodyAlt": "Aerial view of the Salt Lake Valley between the Wasatch and Oquirrh ranges"
- },
- "/sewage-cleanup/": {
-  "file": "hero-sewage-cleanup.webp",
-  "file800": "hero-sewage-cleanup-800.webp",
-  "alt": "Workers in protective suits cleaning a contaminated basement",
-  "body": "body-sewage-cleanup.webp",
-  "bodyAlt": "Worker in protective gear taping plastic containment sheeting"
+  "file": "west-jordan-utah-neighborhood.jpg",
+  "file800": "west-jordan-utah-neighborhood-800.jpg",
+  "alt": "Brick rambler homes on a snowy West Jordan, Utah street"
  },
  "/mold-remediation/": {
-  "file": "hero-mold-remediation.webp",
-  "file800": "hero-mold-remediation-800.webp",
-  "alt": "Crew in protective suits removing carpet inside containment",
-  "body": "body-mold-remediation.webp",
-  "bodyAlt": "Worker in protective suit treating a room under containment"
+  "file": "mold-containment-midvale-basement.jpg",
+  "file800": "mold-containment-midvale-basement-800.jpg",
+  "alt": "Mold remediation containment plastic and HEPA air scrubber in a Midvale basement"
  },
  "/emergency-water-removal/": {
-  "file": "hero-emergency-water-removal.webp",
-  "file800": "hero-emergency-water-removal-800.webp",
-  "alt": "Technician extracting water along a wall with a wand",
-  "body": "body-emergency-water-removal.webp",
-  "bodyAlt": "Crew members with a tablet beside containment plastic"
- },
- "/flood-damage-restoration/": {
-  "file": "hero-flood-damage-restoration.webp",
-  "file800": "hero-flood-damage-restoration-800.webp",
-  "alt": "Chair and bucket standing in muddy floodwater in a basement",
-  "body": "body-flood-damage-restoration.webp",
-  "bodyAlt": "Muddy standing water and damaged contents in a flooded basement"
+  "file": "emergency-water-extraction-midvale.jpg",
+  "file800": "emergency-water-extraction-midvale-800.jpg",
+  "alt": "Extraction wand pulling standing water out of soaked carpet in a Midvale living room"
  },
  "/structural-drying/": {
-  "file": "hero-structural-drying.webp",
-  "file800": "hero-structural-drying-800.webp",
-  "alt": "Dehumidifier, air scrubber and air mover drying a flood-cut room",
-  "body": "body-structural-drying.webp",
-  "bodyAlt": "Moisture meter resting on a dehumidifier"
+  "file": "structural-drying-midvale-bedroom.jpg",
+  "file800": "structural-drying-midvale-bedroom-800.jpg",
+  "alt": "Air movers and a dehumidifier drying a flood-cut bedroom wall in Midvale"
  },
- "/fire-damage-restoration/": {
-  "file": "hero-fire-damage-restoration.webp",
-  "file800": "hero-fire-damage-restoration-800.webp",
-  "alt": "Workers clearing charred debris inside a burned home",
-  "body": "body-fire-damage-restoration.webp",
-  "bodyAlt": "Worker removing soot-damaged wall material"
+ "/water-heater-leak-cleanup/": {
+  "file": "water-heater-leak-midvale-basement.jpg",
+  "file800": "water-heater-leak-midvale-basement-800.jpg",
+  "alt": "Rusted water heater leaking onto wet cardboard in a Midvale basement"
  },
- "/crime-scene-biohazard-cleanup/": {
-  "file": "hero-crime-scene-biohazard-cleanup.webp",
-  "file800": "hero-crime-scene-biohazard-cleanup-800.webp",
-  "alt": "Technicians in protective suits disinfecting a room",
-  "body": "body-crime-scene-biohazard-cleanup.webp",
-  "bodyAlt": "Technician holding a disinfectant sprayer indoors"
+ "/ceiling-water-damage/": {
+  "file": "ceiling-water-damage-midvale.jpg",
+  "file800": "ceiling-water-damage-midvale-800.jpg",
+  "alt": "Sagging water-stained ceiling dripping into a bucket in a Midvale living room"
  },
- "/hoarding-cleanup/": {
-  "file": "hero-hoarding-cleanup.webp",
-  "file800": "hero-hoarding-cleanup-800.webp",
-  "alt": "Workers clearing a heavily hoarded kitchen",
-  "body": "body-hoarding-cleanup.webp",
-  "bodyAlt": "Workers sorting and clearing a densely hoarded room"
+ "/areas/south-salt-lake/": {
+  "file": "south-salt-lake-brick-house-warehouse.jpg",
+  "file800": "south-salt-lake-brick-house-warehouse-800.jpg",
+  "alt": "Older brick house and warehouse on a wet South Salt Lake street"
  },
- "/commercial-water-damage/": {
-  "file": "hero-commercial-water-damage.webp",
-  "file800": "hero-commercial-water-damage-800.webp",
-  "alt": "Office interior during water damage mitigation and drywall removal",
-  "body": "body-commercial-water-damage.webp",
-  "bodyAlt": "Plastic containment over office doorways and furniture"
- },
- "/insurance-claims-help/": {
-  "file": "hero-insurance-claims-help.webp",
-  "file800": "hero-insurance-claims-help-800.webp",
-  "alt": "Thermal imaging camera showing moisture in an opened wall",
-  "body": "body-insurance-claims-help.webp",
-  "bodyAlt": "Hands holding a tablet documenting damage and readings"
+ "/areas/park-city/": {
+  "file": "park-city-main-street-winter.jpg",
+  "file800": "park-city-main-street-winter-800.jpg",
+  "alt": "Historic Main Street in Park City, Utah in winter"
  }
 }

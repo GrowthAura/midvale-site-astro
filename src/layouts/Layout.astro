@@ -34,7 +34,7 @@ const current = page.slug;
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="/" aria-label="Water Damage Restoration Midvale, home">
-          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#1d3557"/><path d="M14 44c6-8 12-8 18 0s12 8 18 0" stroke="#e9e2d5" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M14 30c6-8 12-8 18 0s12 8 18 0" stroke="#c1442e" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M32 8v10" stroke="#e9e2d5" stroke-width="5" stroke-linecap="round"/></svg>
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#052e45"/><stop offset=".6" stop-color="#0b7285"/><stop offset="1" stop-color="#12b5b0"/></linearGradient></defs><path d="M32 3C32 3 10 27 10 40a22 22 0 0 0 44 0C54 27 32 3 32 3z" fill="url(#lg)"/><path d="M18 42c5-5 9-5 14 0s9 5 14 0" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M22 30c4-4 7-4 10 0" stroke="#8ff0e4" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg>
           <span class="brand-text">Water Damage<span>Restoration Midvale</span></span>
         </a>
         <nav class="main-nav" aria-label="Main">
@@ -48,12 +48,11 @@ const current = page.slug;
               </ul>
             </li>
             <li class="has-drop">
-              <a href="/service-areas/" aria-haspopup="true">Areas</a>
+              <a href="/areas/sandy/" aria-haspopup="true">Areas</a>
               <ul class="drop">
                 {areaPages.map((s) => (
                   <li><a href={s.slug} aria-current={s.slug === current ? 'page' : undefined}>{labelFor(s)}</a></li>
                 ))}
-                <li><a href="/service-areas/">All Service Areas</a></li>
               </ul>
             </li>
             <li><a href="/about/" aria-current={current === '/about/' ? 'page' : undefined}>About</a></li>
@@ -69,7 +68,6 @@ const current = page.slug;
             <h2>Areas</h2>
             <ul>
               {areaPages.map((s) => <li><a href={s.slug}>{labelFor(s)}</a></li>)}
-              <li><a href="/service-areas/">All Service Areas</a></li>
             </ul>
             <h2>Company</h2>
             <ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul>
@@ -83,7 +81,7 @@ const current = page.slug;
         <div class="footer-top">
           <div class="footer-brand-col">
             <p class="footer-brand">Water Damage<span>Restoration Midvale</span></p>
-            <p class="footer-line">Water, sewage, mold, fire and biohazard cleanup for Midvale and the six cities around it.</p>
+            <p class="footer-line">Water removal, drying and mold cleanup for Midvale and the cities around it.</p>
             <p class="footer-line">IICRC-certified technicians. Open 24 hours a day, 7 days a week.</p>
             <a class="footer-phone" href={SITE.tel}>{SITE.phone}</a>
           </div>
@@ -99,8 +97,9 @@ const current = page.slug;
               <li><a href="/privacy-policy/">Privacy Policy</a></li>
             </ul>
           </div>
+          <div class="footer-van"><img src="/images/branded-van-midvale-800.jpg" alt="Water Damage Restoration Midvale branded van in a Utah driveway" loading="lazy" decoding="async" /></div>
         </div>
-        <p class="footer-base">Water Damage Restoration Midvale · Serving Midvale, Sandy, Murray, West Jordan, South Jordan, Taylorsville and Cottonwood Heights, Utah · <a href={SITE.tel}>{SITE.phone}</a></p>
+        <p class="footer-base">Water Damage Restoration Midvale · Serving Midvale, Sandy, South Jordan, West Jordan, South Salt Lake and Park City, Utah · <a href={SITE.tel}>{SITE.phone}</a></p>
       </div>
     </footer>
     <div class="call-bar"><a href={SITE.tel}>{SITE.phone}</a></div>
