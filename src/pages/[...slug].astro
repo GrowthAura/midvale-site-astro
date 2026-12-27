@@ -16,8 +16,14 @@ const hero = heroes[page.slug];
 const blocks = page.blocks;
 const h1 = blocks.find((b) => b.type === 'h1');
 const h1Idx = blocks.indexOf(h1);
-const intro = blocks[h1Idx + 1]?.type === 'p' ? blocks[h1Idx + 1] : null;
-const intro2 = page.slug === '/' && blocks[h1Idx + 2]?.type === 'p' ? blocks[h1Idx + 2] : null;
+// Hero intro = first TWO paragraphs of the copy on every page (owner order).
+let intro = blocks[h1Idx + 1]?.type === 'p' ? blocks[h1Idx + 1] : null;
+let intro2 = blocks[h1Idx + 2]?.type === 'p' ? blocks[h1Idx + 2] : null;
+if (!intro) { // contact: first paragraph sits after a call line
+  const firstP = blocks.findIndex((b, i) => i > h1Idx && b.type === 'p');
+  const firstH2 = blocks.findIndex((b, i) => i > h1Idx && b.type === 'h2');
+  if (firstP > h1Idx && (firstH2 === -1 || firstP < firstH2)) { intro = blocks[firstP]; intro2 = null; }
+}
 const used = new Set([h1, intro, intro2].filter(Boolean));
 const bodyBlocks = blocks.filter((b) => !used.has(b));
 const isHome = page.slug === '/';

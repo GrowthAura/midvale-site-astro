@@ -123,7 +123,7 @@ const serveAt = serve ? groups.length - 1 : -1;
     if (b.type === 'img') return (
       <figure class="body-photo"><img src={'/images/' + b.file}
         srcset={'/images/' + b.file800 + ' 800w, /images/' + b.file + ' 1400w'}
-        sizes="(max-width: 900px) 100vw, 940px" alt={b.alt} loading="lazy" decoding="async" /></figure>
+        sizes="(max-width: 900px) 100vw, 1256px" alt={b.alt} loading="lazy" decoding="async" /></figure>
     );
     if (b.type === 'cards') return (
       <div class="card-grid">
