@@ -109,7 +109,7 @@ const serveAt = serve ? groups.length - 1 : -1;
       </ul>
     );
     if (b.type === 'ol') return (
-      <ol class="steps">{b.items.map((it) => <li><Segments segments={it} /></li>)}</ol>
+      <ol class="steps">{b.items.map((it) => <li><span><Segments segments={it} /></span></li>)}</ol>
     );
     if (b.type === 'table') return (
       <div class="table-wrap"><table class="doc-table">
